@@ -1,0 +1,949 @@
+OCC_DATE,NEIGHBOURHOOD_158,Predicted_Crime_Count
+2026-07-01,Agincourt North (129),18
+2026-08-01,Agincourt North (129),18
+2026-09-01,Agincourt North (129),18
+2026-10-01,Agincourt North (129),19
+2026-11-01,Agincourt North (129),18
+2026-12-01,Agincourt North (129),17
+2026-07-01,Agincourt South-Malvern West (128),22
+2026-08-01,Agincourt South-Malvern West (128),21
+2026-09-01,Agincourt South-Malvern West (128),21
+2026-10-01,Agincourt South-Malvern West (128),22
+2026-11-01,Agincourt South-Malvern West (128),22
+2026-12-01,Agincourt South-Malvern West (128),21
+2026-07-01,Alderwood (20),9
+2026-08-01,Alderwood (20),9
+2026-09-01,Alderwood (20),9
+2026-10-01,Alderwood (20),8
+2026-11-01,Alderwood (20),9
+2026-12-01,Alderwood (20),8
+2026-07-01,Annex (95),53
+2026-08-01,Annex (95),54
+2026-09-01,Annex (95),54
+2026-10-01,Annex (95),56
+2026-11-01,Annex (95),57
+2026-12-01,Annex (95),56
+2026-07-01,Avondale (153),8
+2026-08-01,Avondale (153),9
+2026-09-01,Avondale (153),9
+2026-10-01,Avondale (153),9
+2026-11-01,Avondale (153),9
+2026-12-01,Avondale (153),8
+2026-07-01,Banbury-Don Mills (42),23
+2026-08-01,Banbury-Don Mills (42),23
+2026-09-01,Banbury-Don Mills (42),23
+2026-10-01,Banbury-Don Mills (42),23
+2026-11-01,Banbury-Don Mills (42),23
+2026-12-01,Banbury-Don Mills (42),21
+2026-07-01,Bathurst Manor (34),12
+2026-08-01,Bathurst Manor (34),11
+2026-09-01,Bathurst Manor (34),12
+2026-10-01,Bathurst Manor (34),12
+2026-11-01,Bathurst Manor (34),11
+2026-12-01,Bathurst Manor (34),10
+2026-07-01,Bay-Cloverhill (169),17
+2026-08-01,Bay-Cloverhill (169),17
+2026-09-01,Bay-Cloverhill (169),17
+2026-10-01,Bay-Cloverhill (169),17
+2026-11-01,Bay-Cloverhill (169),17
+2026-12-01,Bay-Cloverhill (169),16
+2026-07-01,Bayview Village (52),16
+2026-08-01,Bayview Village (52),16
+2026-09-01,Bayview Village (52),16
+2026-10-01,Bayview Village (52),16
+2026-11-01,Bayview Village (52),16
+2026-12-01,Bayview Village (52),16
+2026-07-01,Bayview Woods-Steeles (49),9
+2026-08-01,Bayview Woods-Steeles (49),9
+2026-09-01,Bayview Woods-Steeles (49),9
+2026-10-01,Bayview Woods-Steeles (49),9
+2026-11-01,Bayview Woods-Steeles (49),9
+2026-12-01,Bayview Woods-Steeles (49),8
+2026-07-01,Bedford Park-Nortown (39),17
+2026-08-01,Bedford Park-Nortown (39),16
+2026-09-01,Bedford Park-Nortown (39),16
+2026-10-01,Bedford Park-Nortown (39),16
+2026-11-01,Bedford Park-Nortown (39),16
+2026-12-01,Bedford Park-Nortown (39),16
+2026-07-01,Beechborough-Greenbrook (112),10
+2026-08-01,Beechborough-Greenbrook (112),9
+2026-09-01,Beechborough-Greenbrook (112),9
+2026-10-01,Beechborough-Greenbrook (112),9
+2026-11-01,Beechborough-Greenbrook (112),9
+2026-12-01,Beechborough-Greenbrook (112),9
+2026-07-01,Bendale South (157),10
+2026-08-01,Bendale South (157),10
+2026-09-01,Bendale South (157),10
+2026-10-01,Bendale South (157),10
+2026-11-01,Bendale South (157),10
+2026-12-01,Bendale South (157),10
+2026-07-01,Bendale-Glen Andrew (156),26
+2026-08-01,Bendale-Glen Andrew (156),26
+2026-09-01,Bendale-Glen Andrew (156),26
+2026-10-01,Bendale-Glen Andrew (156),25
+2026-11-01,Bendale-Glen Andrew (156),26
+2026-12-01,Bendale-Glen Andrew (156),25
+2026-07-01,Birchcliffe-Cliffside (122),21
+2026-08-01,Birchcliffe-Cliffside (122),21
+2026-09-01,Birchcliffe-Cliffside (122),21
+2026-10-01,Birchcliffe-Cliffside (122),22
+2026-11-01,Birchcliffe-Cliffside (122),22
+2026-12-01,Birchcliffe-Cliffside (122),21
+2026-07-01,Black Creek (24),27
+2026-08-01,Black Creek (24),28
+2026-09-01,Black Creek (24),27
+2026-10-01,Black Creek (24),27
+2026-11-01,Black Creek (24),27
+2026-12-01,Black Creek (24),26
+2026-07-01,Blake-Jones (69),6
+2026-08-01,Blake-Jones (69),6
+2026-09-01,Blake-Jones (69),6
+2026-10-01,Blake-Jones (69),6
+2026-11-01,Blake-Jones (69),6
+2026-12-01,Blake-Jones (69),6
+2026-07-01,Briar Hill-Belgravia (108),17
+2026-08-01,Briar Hill-Belgravia (108),17
+2026-09-01,Briar Hill-Belgravia (108),17
+2026-10-01,Briar Hill-Belgravia (108),16
+2026-11-01,Briar Hill-Belgravia (108),16
+2026-12-01,Briar Hill-Belgravia (108),16
+2026-07-01,Bridle Path-Sunnybrook-York Mills (41),8
+2026-08-01,Bridle Path-Sunnybrook-York Mills (41),8
+2026-09-01,Bridle Path-Sunnybrook-York Mills (41),8
+2026-10-01,Bridle Path-Sunnybrook-York Mills (41),8
+2026-11-01,Bridle Path-Sunnybrook-York Mills (41),8
+2026-12-01,Bridle Path-Sunnybrook-York Mills (41),7
+2026-07-01,Broadview North (57),8
+2026-08-01,Broadview North (57),8
+2026-09-01,Broadview North (57),8
+2026-10-01,Broadview North (57),9
+2026-11-01,Broadview North (57),9
+2026-12-01,Broadview North (57),8
+2026-07-01,Brookhaven-Amesbury (30),18
+2026-08-01,Brookhaven-Amesbury (30),17
+2026-09-01,Brookhaven-Amesbury (30),17
+2026-10-01,Brookhaven-Amesbury (30),17
+2026-11-01,Brookhaven-Amesbury (30),17
+2026-12-01,Brookhaven-Amesbury (30),17
+2026-07-01,Cabbagetown-South St.James Town (71),15
+2026-08-01,Cabbagetown-South St.James Town (71),15
+2026-09-01,Cabbagetown-South St.James Town (71),15
+2026-10-01,Cabbagetown-South St.James Town (71),14
+2026-11-01,Cabbagetown-South St.James Town (71),14
+2026-12-01,Cabbagetown-South St.James Town (71),14
+2026-07-01,Caledonia-Fairbank (109),8
+2026-08-01,Caledonia-Fairbank (109),8
+2026-09-01,Caledonia-Fairbank (109),8
+2026-10-01,Caledonia-Fairbank (109),8
+2026-11-01,Caledonia-Fairbank (109),8
+2026-12-01,Caledonia-Fairbank (109),7
+2026-07-01,Casa Loma (96),9
+2026-08-01,Casa Loma (96),9
+2026-09-01,Casa Loma (96),9
+2026-10-01,Casa Loma (96),9
+2026-11-01,Casa Loma (96),9
+2026-12-01,Casa Loma (96),8
+2026-07-01,Centennial Scarborough (133),7
+2026-08-01,Centennial Scarborough (133),8
+2026-09-01,Centennial Scarborough (133),8
+2026-10-01,Centennial Scarborough (133),8
+2026-11-01,Centennial Scarborough (133),8
+2026-12-01,Centennial Scarborough (133),7
+2026-07-01,Church-Wellesley (167),41
+2026-08-01,Church-Wellesley (167),41
+2026-09-01,Church-Wellesley (167),39
+2026-10-01,Church-Wellesley (167),39
+2026-11-01,Church-Wellesley (167),38
+2026-12-01,Church-Wellesley (167),35
+2026-07-01,Clairlea-Birchmount (120),44
+2026-08-01,Clairlea-Birchmount (120),45
+2026-09-01,Clairlea-Birchmount (120),46
+2026-10-01,Clairlea-Birchmount (120),46
+2026-11-01,Clairlea-Birchmount (120),46
+2026-12-01,Clairlea-Birchmount (120),45
+2026-07-01,Clanton Park (33),17
+2026-08-01,Clanton Park (33),17
+2026-09-01,Clanton Park (33),17
+2026-10-01,Clanton Park (33),17
+2026-11-01,Clanton Park (33),17
+2026-12-01,Clanton Park (33),16
+2026-07-01,Cliffcrest (123),16
+2026-08-01,Cliffcrest (123),16
+2026-09-01,Cliffcrest (123),16
+2026-10-01,Cliffcrest (123),16
+2026-11-01,Cliffcrest (123),16
+2026-12-01,Cliffcrest (123),16
+2026-07-01,Corso Italia-Davenport (92),15
+2026-08-01,Corso Italia-Davenport (92),14
+2026-09-01,Corso Italia-Davenport (92),14
+2026-10-01,Corso Italia-Davenport (92),14
+2026-11-01,Corso Italia-Davenport (92),14
+2026-12-01,Corso Italia-Davenport (92),13
+2026-07-01,Danforth (66),15
+2026-08-01,Danforth (66),15
+2026-09-01,Danforth (66),16
+2026-10-01,Danforth (66),16
+2026-11-01,Danforth (66),15
+2026-12-01,Danforth (66),15
+2026-07-01,Danforth East York (59),9
+2026-08-01,Danforth East York (59),10
+2026-09-01,Danforth East York (59),10
+2026-10-01,Danforth East York (59),9
+2026-11-01,Danforth East York (59),9
+2026-12-01,Danforth East York (59),9
+2026-07-01,Don Valley Village (47),19
+2026-08-01,Don Valley Village (47),19
+2026-09-01,Don Valley Village (47),19
+2026-10-01,Don Valley Village (47),19
+2026-11-01,Don Valley Village (47),20
+2026-12-01,Don Valley Village (47),18
+2026-07-01,Dorset Park (126),27
+2026-08-01,Dorset Park (126),27
+2026-09-01,Dorset Park (126),26
+2026-10-01,Dorset Park (126),25
+2026-11-01,Dorset Park (126),25
+2026-12-01,Dorset Park (126),25
+2026-07-01,Dovercourt Village (172),15
+2026-08-01,Dovercourt Village (172),16
+2026-09-01,Dovercourt Village (172),14
+2026-10-01,Dovercourt Village (172),14
+2026-11-01,Dovercourt Village (172),14
+2026-12-01,Dovercourt Village (172),14
+2026-07-01,Downsview (155),22
+2026-08-01,Downsview (155),22
+2026-09-01,Downsview (155),21
+2026-10-01,Downsview (155),22
+2026-11-01,Downsview (155),22
+2026-12-01,Downsview (155),21
+2026-07-01,Downtown Yonge East (168),55
+2026-08-01,Downtown Yonge East (168),57
+2026-09-01,Downtown Yonge East (168),58
+2026-10-01,Downtown Yonge East (168),56
+2026-11-01,Downtown Yonge East (168),57
+2026-12-01,Downtown Yonge East (168),56
+2026-07-01,Dufferin Grove (83),17
+2026-08-01,Dufferin Grove (83),17
+2026-09-01,Dufferin Grove (83),16
+2026-10-01,Dufferin Grove (83),16
+2026-11-01,Dufferin Grove (83),16
+2026-12-01,Dufferin Grove (83),15
+2026-07-01,East End-Danforth (62),29
+2026-08-01,East End-Danforth (62),27
+2026-09-01,East End-Danforth (62),28
+2026-10-01,East End-Danforth (62),26
+2026-11-01,East End-Danforth (62),26
+2026-12-01,East End-Danforth (62),26
+2026-07-01,East L'Amoreaux (148),14
+2026-08-01,East L'Amoreaux (148),14
+2026-09-01,East L'Amoreaux (148),14
+2026-10-01,East L'Amoreaux (148),14
+2026-11-01,East L'Amoreaux (148),14
+2026-12-01,East L'Amoreaux (148),14
+2026-07-01,East Willowdale (152),11
+2026-08-01,East Willowdale (152),10
+2026-09-01,East Willowdale (152),10
+2026-10-01,East Willowdale (152),10
+2026-11-01,East Willowdale (152),10
+2026-12-01,East Willowdale (152),10
+2026-07-01,Edenbridge-Humber Valley (9),9
+2026-08-01,Edenbridge-Humber Valley (9),9
+2026-09-01,Edenbridge-Humber Valley (9),9
+2026-10-01,Edenbridge-Humber Valley (9),10
+2026-11-01,Edenbridge-Humber Valley (9),10
+2026-12-01,Edenbridge-Humber Valley (9),9
+2026-07-01,Eglinton East (138),27
+2026-08-01,Eglinton East (138),27
+2026-09-01,Eglinton East (138),27
+2026-10-01,Eglinton East (138),26
+2026-11-01,Eglinton East (138),25
+2026-12-01,Eglinton East (138),25
+2026-07-01,Elms-Old Rexdale (5),12
+2026-08-01,Elms-Old Rexdale (5),12
+2026-09-01,Elms-Old Rexdale (5),13
+2026-10-01,Elms-Old Rexdale (5),12
+2026-11-01,Elms-Old Rexdale (5),13
+2026-12-01,Elms-Old Rexdale (5),13
+2026-07-01,Englemount-Lawrence (32),14
+2026-08-01,Englemount-Lawrence (32),14
+2026-09-01,Englemount-Lawrence (32),14
+2026-10-01,Englemount-Lawrence (32),14
+2026-11-01,Englemount-Lawrence (32),14
+2026-12-01,Englemount-Lawrence (32),14
+2026-07-01,Eringate-Centennial-West Deane (11),12
+2026-08-01,Eringate-Centennial-West Deane (11),12
+2026-09-01,Eringate-Centennial-West Deane (11),13
+2026-10-01,Eringate-Centennial-West Deane (11),13
+2026-11-01,Eringate-Centennial-West Deane (11),14
+2026-12-01,Eringate-Centennial-West Deane (11),13
+2026-07-01,Etobicoke City Centre (159),45
+2026-08-01,Etobicoke City Centre (159),47
+2026-09-01,Etobicoke City Centre (159),44
+2026-10-01,Etobicoke City Centre (159),47
+2026-11-01,Etobicoke City Centre (159),47
+2026-12-01,Etobicoke City Centre (159),46
+2026-07-01,Etobicoke West Mall (13),10
+2026-08-01,Etobicoke West Mall (13),10
+2026-09-01,Etobicoke West Mall (13),10
+2026-10-01,Etobicoke West Mall (13),10
+2026-11-01,Etobicoke West Mall (13),10
+2026-12-01,Etobicoke West Mall (13),9
+2026-07-01,Fenside-Parkwoods (150),16
+2026-08-01,Fenside-Parkwoods (150),16
+2026-09-01,Fenside-Parkwoods (150),16
+2026-10-01,Fenside-Parkwoods (150),15
+2026-11-01,Fenside-Parkwoods (150),15
+2026-12-01,Fenside-Parkwoods (150),15
+2026-07-01,Flemingdon Park (44),17
+2026-08-01,Flemingdon Park (44),17
+2026-09-01,Flemingdon Park (44),17
+2026-10-01,Flemingdon Park (44),17
+2026-11-01,Flemingdon Park (44),17
+2026-12-01,Flemingdon Park (44),16
+2026-07-01,Forest Hill North (102),9
+2026-08-01,Forest Hill North (102),9
+2026-09-01,Forest Hill North (102),9
+2026-10-01,Forest Hill North (102),9
+2026-11-01,Forest Hill North (102),9
+2026-12-01,Forest Hill North (102),9
+2026-07-01,Forest Hill South (101),6
+2026-08-01,Forest Hill South (101),6
+2026-09-01,Forest Hill South (101),6
+2026-10-01,Forest Hill South (101),7
+2026-11-01,Forest Hill South (101),7
+2026-12-01,Forest Hill South (101),6
+2026-07-01,Fort York-Liberty Village (163),21
+2026-08-01,Fort York-Liberty Village (163),20
+2026-09-01,Fort York-Liberty Village (163),20
+2026-10-01,Fort York-Liberty Village (163),19
+2026-11-01,Fort York-Liberty Village (163),18
+2026-12-01,Fort York-Liberty Village (163),18
+2026-07-01,Glenfield-Jane Heights (25),34
+2026-08-01,Glenfield-Jane Heights (25),34
+2026-09-01,Glenfield-Jane Heights (25),33
+2026-10-01,Glenfield-Jane Heights (25),35
+2026-11-01,Glenfield-Jane Heights (25),33
+2026-12-01,Glenfield-Jane Heights (25),33
+2026-07-01,Golfdale-Cedarbrae-Woburn (141),25
+2026-08-01,Golfdale-Cedarbrae-Woburn (141),25
+2026-09-01,Golfdale-Cedarbrae-Woburn (141),25
+2026-10-01,Golfdale-Cedarbrae-Woburn (141),25
+2026-11-01,Golfdale-Cedarbrae-Woburn (141),25
+2026-12-01,Golfdale-Cedarbrae-Woburn (141),24
+2026-07-01,Greenwood-Coxwell (65),13
+2026-08-01,Greenwood-Coxwell (65),14
+2026-09-01,Greenwood-Coxwell (65),13
+2026-10-01,Greenwood-Coxwell (65),14
+2026-11-01,Greenwood-Coxwell (65),14
+2026-12-01,Greenwood-Coxwell (65),13
+2026-07-01,Guildwood (140),5
+2026-08-01,Guildwood (140),5
+2026-09-01,Guildwood (140),5
+2026-10-01,Guildwood (140),5
+2026-11-01,Guildwood (140),5
+2026-12-01,Guildwood (140),5
+2026-07-01,Harbourfront-CityPlace (165),31
+2026-08-01,Harbourfront-CityPlace (165),30
+2026-09-01,Harbourfront-CityPlace (165),30
+2026-10-01,Harbourfront-CityPlace (165),27
+2026-11-01,Harbourfront-CityPlace (165),27
+2026-12-01,Harbourfront-CityPlace (165),26
+2026-07-01,Henry Farm (53),12
+2026-08-01,Henry Farm (53),12
+2026-09-01,Henry Farm (53),12
+2026-10-01,Henry Farm (53),12
+2026-11-01,Henry Farm (53),13
+2026-12-01,Henry Farm (53),12
+2026-07-01,High Park North (88),19
+2026-08-01,High Park North (88),19
+2026-09-01,High Park North (88),19
+2026-10-01,High Park North (88),19
+2026-11-01,High Park North (88),20
+2026-12-01,High Park North (88),20
+2026-07-01,High Park-Swansea (87),14
+2026-08-01,High Park-Swansea (87),15
+2026-09-01,High Park-Swansea (87),15
+2026-10-01,High Park-Swansea (87),15
+2026-11-01,High Park-Swansea (87),15
+2026-12-01,High Park-Swansea (87),15
+2026-07-01,Highland Creek (134),10
+2026-08-01,Highland Creek (134),10
+2026-09-01,Highland Creek (134),10
+2026-10-01,Highland Creek (134),10
+2026-11-01,Highland Creek (134),10
+2026-12-01,Highland Creek (134),10
+2026-07-01,Hillcrest Village (48),14
+2026-08-01,Hillcrest Village (48),14
+2026-09-01,Hillcrest Village (48),14
+2026-10-01,Hillcrest Village (48),14
+2026-11-01,Hillcrest Village (48),14
+2026-12-01,Hillcrest Village (48),14
+2026-07-01,Humber Bay Shores (161),18
+2026-08-01,Humber Bay Shores (161),17
+2026-09-01,Humber Bay Shores (161),17
+2026-10-01,Humber Bay Shores (161),17
+2026-11-01,Humber Bay Shores (161),18
+2026-12-01,Humber Bay Shores (161),17
+2026-07-01,Humber Heights-Westmount (8),8
+2026-08-01,Humber Heights-Westmount (8),9
+2026-09-01,Humber Heights-Westmount (8),9
+2026-10-01,Humber Heights-Westmount (8),9
+2026-11-01,Humber Heights-Westmount (8),9
+2026-12-01,Humber Heights-Westmount (8),8
+2026-07-01,Humber Summit (21),21
+2026-08-01,Humber Summit (21),21
+2026-09-01,Humber Summit (21),21
+2026-10-01,Humber Summit (21),22
+2026-11-01,Humber Summit (21),21
+2026-12-01,Humber Summit (21),20
+2026-07-01,Humbermede (22),25
+2026-08-01,Humbermede (22),25
+2026-09-01,Humbermede (22),25
+2026-10-01,Humbermede (22),25
+2026-11-01,Humbermede (22),24
+2026-12-01,Humbermede (22),23
+2026-07-01,Humewood-Cedarvale (106),10
+2026-08-01,Humewood-Cedarvale (106),10
+2026-09-01,Humewood-Cedarvale (106),10
+2026-10-01,Humewood-Cedarvale (106),10
+2026-11-01,Humewood-Cedarvale (106),10
+2026-12-01,Humewood-Cedarvale (106),10
+2026-07-01,Ionview (125),10
+2026-08-01,Ionview (125),10
+2026-09-01,Ionview (125),10
+2026-10-01,Ionview (125),10
+2026-11-01,Ionview (125),10
+2026-12-01,Ionview (125),10
+2026-07-01,Islington (158),18
+2026-08-01,Islington (158),18
+2026-09-01,Islington (158),18
+2026-10-01,Islington (158),17
+2026-11-01,Islington (158),18
+2026-12-01,Islington (158),17
+2026-07-01,Junction Area (90),17
+2026-08-01,Junction Area (90),17
+2026-09-01,Junction Area (90),17
+2026-10-01,Junction Area (90),17
+2026-11-01,Junction Area (90),17
+2026-12-01,Junction Area (90),16
+2026-07-01,Junction-Wallace Emerson (171),24
+2026-08-01,Junction-Wallace Emerson (171),23
+2026-09-01,Junction-Wallace Emerson (171),23
+2026-10-01,Junction-Wallace Emerson (171),23
+2026-11-01,Junction-Wallace Emerson (171),23
+2026-12-01,Junction-Wallace Emerson (171),22
+2026-07-01,Keelesdale-Eglinton West (110),8
+2026-08-01,Keelesdale-Eglinton West (110),8
+2026-09-01,Keelesdale-Eglinton West (110),8
+2026-10-01,Keelesdale-Eglinton West (110),9
+2026-11-01,Keelesdale-Eglinton West (110),9
+2026-12-01,Keelesdale-Eglinton West (110),8
+2026-07-01,Kennedy Park (124),26
+2026-08-01,Kennedy Park (124),25
+2026-09-01,Kennedy Park (124),25
+2026-10-01,Kennedy Park (124),25
+2026-11-01,Kennedy Park (124),24
+2026-12-01,Kennedy Park (124),24
+2026-07-01,Kensington-Chinatown (78),52
+2026-08-01,Kensington-Chinatown (78),53
+2026-09-01,Kensington-Chinatown (78),52
+2026-10-01,Kensington-Chinatown (78),51
+2026-11-01,Kensington-Chinatown (78),51
+2026-12-01,Kensington-Chinatown (78),48
+2026-07-01,Kingsview Village-The Westway (6),22
+2026-08-01,Kingsview Village-The Westway (6),22
+2026-09-01,Kingsview Village-The Westway (6),22
+2026-10-01,Kingsview Village-The Westway (6),22
+2026-11-01,Kingsview Village-The Westway (6),21
+2026-12-01,Kingsview Village-The Westway (6),21
+2026-07-01,Kingsway South (15),8
+2026-08-01,Kingsway South (15),8
+2026-09-01,Kingsway South (15),8
+2026-10-01,Kingsway South (15),8
+2026-11-01,Kingsway South (15),8
+2026-12-01,Kingsway South (15),7
+2026-07-01,L'Amoreaux West (147),19
+2026-08-01,L'Amoreaux West (147),18
+2026-09-01,L'Amoreaux West (147),19
+2026-10-01,L'Amoreaux West (147),18
+2026-11-01,L'Amoreaux West (147),18
+2026-12-01,L'Amoreaux West (147),17
+2026-07-01,Lambton Baby Point (114),6
+2026-08-01,Lambton Baby Point (114),5
+2026-09-01,Lambton Baby Point (114),5
+2026-10-01,Lambton Baby Point (114),5
+2026-11-01,Lambton Baby Point (114),6
+2026-12-01,Lambton Baby Point (114),5
+2026-07-01,Lansing-Westgate (38),12
+2026-08-01,Lansing-Westgate (38),12
+2026-09-01,Lansing-Westgate (38),12
+2026-10-01,Lansing-Westgate (38),12
+2026-11-01,Lansing-Westgate (38),12
+2026-12-01,Lansing-Westgate (38),11
+2026-07-01,Lawrence Park North (105),7
+2026-08-01,Lawrence Park North (105),7
+2026-09-01,Lawrence Park North (105),7
+2026-10-01,Lawrence Park North (105),8
+2026-11-01,Lawrence Park North (105),8
+2026-12-01,Lawrence Park North (105),7
+2026-07-01,Lawrence Park South (103),10
+2026-08-01,Lawrence Park South (103),10
+2026-09-01,Lawrence Park South (103),10
+2026-10-01,Lawrence Park South (103),10
+2026-11-01,Lawrence Park South (103),10
+2026-12-01,Lawrence Park South (103),10
+2026-07-01,Leaside-Bennington (56),12
+2026-08-01,Leaside-Bennington (56),12
+2026-09-01,Leaside-Bennington (56),12
+2026-10-01,Leaside-Bennington (56),13
+2026-11-01,Leaside-Bennington (56),14
+2026-12-01,Leaside-Bennington (56),13
+2026-07-01,Little Portugal (84),16
+2026-08-01,Little Portugal (84),16
+2026-09-01,Little Portugal (84),15
+2026-10-01,Little Portugal (84),15
+2026-11-01,Little Portugal (84),15
+2026-12-01,Little Portugal (84),14
+2026-07-01,Long Branch (19),9
+2026-08-01,Long Branch (19),9
+2026-09-01,Long Branch (19),9
+2026-10-01,Long Branch (19),9
+2026-11-01,Long Branch (19),9
+2026-12-01,Long Branch (19),9
+2026-07-01,Malvern East (146),17
+2026-08-01,Malvern East (146),17
+2026-09-01,Malvern East (146),17
+2026-10-01,Malvern East (146),17
+2026-11-01,Malvern East (146),17
+2026-12-01,Malvern East (146),15
+2026-07-01,Malvern West (145),16
+2026-08-01,Malvern West (145),16
+2026-09-01,Malvern West (145),17
+2026-10-01,Malvern West (145),17
+2026-11-01,Malvern West (145),17
+2026-12-01,Malvern West (145),16
+2026-07-01,Maple Leaf (29),8
+2026-08-01,Maple Leaf (29),8
+2026-09-01,Maple Leaf (29),8
+2026-10-01,Maple Leaf (29),8
+2026-11-01,Maple Leaf (29),8
+2026-12-01,Maple Leaf (29),7
+2026-07-01,Markland Wood (12),7
+2026-08-01,Markland Wood (12),7
+2026-09-01,Markland Wood (12),7
+2026-10-01,Markland Wood (12),7
+2026-11-01,Markland Wood (12),7
+2026-12-01,Markland Wood (12),7
+2026-07-01,Milliken (130),29
+2026-08-01,Milliken (130),30
+2026-09-01,Milliken (130),29
+2026-10-01,Milliken (130),30
+2026-11-01,Milliken (130),31
+2026-12-01,Milliken (130),28
+2026-07-01,Mimico-Queensway (160),67
+2026-08-01,Mimico-Queensway (160),67
+2026-09-01,Mimico-Queensway (160),67
+2026-10-01,Mimico-Queensway (160),67
+2026-11-01,Mimico-Queensway (160),67
+2026-12-01,Mimico-Queensway (160),63
+2026-07-01,Morningside (135),14
+2026-08-01,Morningside (135),14
+2026-09-01,Morningside (135),14
+2026-10-01,Morningside (135),14
+2026-11-01,Morningside (135),14
+2026-12-01,Morningside (135),14
+2026-07-01,Morningside Heights (144),25
+2026-08-01,Morningside Heights (144),25
+2026-09-01,Morningside Heights (144),25
+2026-10-01,Morningside Heights (144),25
+2026-11-01,Morningside Heights (144),24
+2026-12-01,Morningside Heights (144),24
+2026-07-01,Moss Park (73),61
+2026-08-01,Moss Park (73),61
+2026-09-01,Moss Park (73),60
+2026-10-01,Moss Park (73),60
+2026-11-01,Moss Park (73),60
+2026-12-01,Moss Park (73),60
+2026-07-01,Mount Dennis (115),12
+2026-08-01,Mount Dennis (115),12
+2026-09-01,Mount Dennis (115),12
+2026-10-01,Mount Dennis (115),12
+2026-11-01,Mount Dennis (115),12
+2026-12-01,Mount Dennis (115),12
+2026-07-01,Mount Olive-Silverstone-Jamestown (2),38
+2026-08-01,Mount Olive-Silverstone-Jamestown (2),37
+2026-09-01,Mount Olive-Silverstone-Jamestown (2),35
+2026-10-01,Mount Olive-Silverstone-Jamestown (2),34
+2026-11-01,Mount Olive-Silverstone-Jamestown (2),34
+2026-12-01,Mount Olive-Silverstone-Jamestown (2),33
+2026-07-01,Mount Pleasant East (99),10
+2026-08-01,Mount Pleasant East (99),10
+2026-09-01,Mount Pleasant East (99),10
+2026-10-01,Mount Pleasant East (99),10
+2026-11-01,Mount Pleasant East (99),10
+2026-12-01,Mount Pleasant East (99),10
+2026-07-01,New Toronto (18),16
+2026-08-01,New Toronto (18),16
+2026-09-01,New Toronto (18),16
+2026-10-01,New Toronto (18),16
+2026-11-01,New Toronto (18),15
+2026-12-01,New Toronto (18),15
+2026-07-01,Newtonbrook East (50),14
+2026-08-01,Newtonbrook East (50),14
+2026-09-01,Newtonbrook East (50),14
+2026-10-01,Newtonbrook East (50),14
+2026-11-01,Newtonbrook East (50),14
+2026-12-01,Newtonbrook East (50),14
+2026-07-01,Newtonbrook West (36),28
+2026-08-01,Newtonbrook West (36),27
+2026-09-01,Newtonbrook West (36),27
+2026-10-01,Newtonbrook West (36),27
+2026-11-01,Newtonbrook West (36),27
+2026-12-01,Newtonbrook West (36),28
+2026-07-01,North Riverdale (68),9
+2026-08-01,North Riverdale (68),9
+2026-09-01,North Riverdale (68),9
+2026-10-01,North Riverdale (68),9
+2026-11-01,North Riverdale (68),9
+2026-12-01,North Riverdale (68),9
+2026-07-01,North St.James Town (74),29
+2026-08-01,North St.James Town (74),29
+2026-09-01,North St.James Town (74),27
+2026-10-01,North St.James Town (74),28
+2026-11-01,North St.James Town (74),28
+2026-12-01,North St.James Town (74),27
+2026-07-01,North Toronto (173),12
+2026-08-01,North Toronto (173),13
+2026-09-01,North Toronto (173),13
+2026-10-01,North Toronto (173),14
+2026-11-01,North Toronto (173),14
+2026-12-01,North Toronto (173),13
+2026-07-01,O'Connor-Parkview (54),14
+2026-08-01,O'Connor-Parkview (54),14
+2026-09-01,O'Connor-Parkview (54),14
+2026-10-01,O'Connor-Parkview (54),15
+2026-11-01,O'Connor-Parkview (54),14
+2026-12-01,O'Connor-Parkview (54),14
+2026-07-01,Oakdale-Beverley Heights (154),39
+2026-08-01,Oakdale-Beverley Heights (154),40
+2026-09-01,Oakdale-Beverley Heights (154),37
+2026-10-01,Oakdale-Beverley Heights (154),37
+2026-11-01,Oakdale-Beverley Heights (154),37
+2026-12-01,Oakdale-Beverley Heights (154),36
+2026-07-01,Oakridge (121),19
+2026-08-01,Oakridge (121),19
+2026-09-01,Oakridge (121),19
+2026-10-01,Oakridge (121),18
+2026-11-01,Oakridge (121),17
+2026-12-01,Oakridge (121),17
+2026-07-01,Oakwood Village (107),16
+2026-08-01,Oakwood Village (107),16
+2026-09-01,Oakwood Village (107),16
+2026-10-01,Oakwood Village (107),16
+2026-11-01,Oakwood Village (107),16
+2026-12-01,Oakwood Village (107),15
+2026-07-01,Old East York (58),7
+2026-08-01,Old East York (58),8
+2026-09-01,Old East York (58),8
+2026-10-01,Old East York (58),7
+2026-11-01,Old East York (58),8
+2026-12-01,Old East York (58),7
+2026-07-01,Palmerston-Little Italy (80),15
+2026-08-01,Palmerston-Little Italy (80),14
+2026-09-01,Palmerston-Little Italy (80),13
+2026-10-01,Palmerston-Little Italy (80),14
+2026-11-01,Palmerston-Little Italy (80),14
+2026-12-01,Palmerston-Little Italy (80),13
+2026-07-01,Parkwoods-O'Connor Hills (149),11
+2026-08-01,Parkwoods-O'Connor Hills (149),11
+2026-09-01,Parkwoods-O'Connor Hills (149),11
+2026-10-01,Parkwoods-O'Connor Hills (149),12
+2026-11-01,Parkwoods-O'Connor Hills (149),12
+2026-12-01,Parkwoods-O'Connor Hills (149),11
+2026-07-01,Pelmo Park-Humberlea (23),14
+2026-08-01,Pelmo Park-Humberlea (23),14
+2026-09-01,Pelmo Park-Humberlea (23),14
+2026-10-01,Pelmo Park-Humberlea (23),14
+2026-11-01,Pelmo Park-Humberlea (23),14
+2026-12-01,Pelmo Park-Humberlea (23),14
+2026-07-01,Playter Estates-Danforth (67),11
+2026-08-01,Playter Estates-Danforth (67),10
+2026-09-01,Playter Estates-Danforth (67),10
+2026-10-01,Playter Estates-Danforth (67),11
+2026-11-01,Playter Estates-Danforth (67),10
+2026-12-01,Playter Estates-Danforth (67),10
+2026-07-01,Pleasant View (46),9
+2026-08-01,Pleasant View (46),9
+2026-09-01,Pleasant View (46),8
+2026-10-01,Pleasant View (46),9
+2026-11-01,Pleasant View (46),9
+2026-12-01,Pleasant View (46),8
+2026-07-01,Princess-Rosethorn (10),8
+2026-08-01,Princess-Rosethorn (10),9
+2026-09-01,Princess-Rosethorn (10),9
+2026-10-01,Princess-Rosethorn (10),9
+2026-11-01,Princess-Rosethorn (10),9
+2026-12-01,Princess-Rosethorn (10),9
+2026-07-01,Regent Park (72),17
+2026-08-01,Regent Park (72),16
+2026-09-01,Regent Park (72),16
+2026-10-01,Regent Park (72),16
+2026-11-01,Regent Park (72),16
+2026-12-01,Regent Park (72),16
+2026-07-01,Rexdale-Kipling (4),13
+2026-08-01,Rexdale-Kipling (4),12
+2026-09-01,Rexdale-Kipling (4),12
+2026-10-01,Rexdale-Kipling (4),12
+2026-11-01,Rexdale-Kipling (4),12
+2026-12-01,Rexdale-Kipling (4),12
+2026-07-01,Rockcliffe-Smythe (111),18
+2026-08-01,Rockcliffe-Smythe (111),18
+2026-09-01,Rockcliffe-Smythe (111),19
+2026-10-01,Rockcliffe-Smythe (111),19
+2026-11-01,Rockcliffe-Smythe (111),18
+2026-12-01,Rockcliffe-Smythe (111),17
+2026-07-01,Roncesvalles (86),16
+2026-08-01,Roncesvalles (86),16
+2026-09-01,Roncesvalles (86),15
+2026-10-01,Roncesvalles (86),15
+2026-11-01,Roncesvalles (86),15
+2026-12-01,Roncesvalles (86),15
+2026-07-01,Rosedale-Moore Park (98),29
+2026-08-01,Rosedale-Moore Park (98),31
+2026-09-01,Rosedale-Moore Park (98),31
+2026-10-01,Rosedale-Moore Park (98),32
+2026-11-01,Rosedale-Moore Park (98),31
+2026-12-01,Rosedale-Moore Park (98),31
+2026-07-01,Runnymede-Bloor West Village (89),10
+2026-08-01,Runnymede-Bloor West Village (89),10
+2026-09-01,Runnymede-Bloor West Village (89),10
+2026-10-01,Runnymede-Bloor West Village (89),10
+2026-11-01,Runnymede-Bloor West Village (89),10
+2026-12-01,Runnymede-Bloor West Village (89),10
+2026-07-01,Rustic (28),9
+2026-08-01,Rustic (28),9
+2026-09-01,Rustic (28),10
+2026-10-01,Rustic (28),10
+2026-11-01,Rustic (28),10
+2026-12-01,Rustic (28),9
+2026-07-01,Scarborough Village (139),18
+2026-08-01,Scarborough Village (139),18
+2026-09-01,Scarborough Village (139),18
+2026-10-01,Scarborough Village (139),17
+2026-11-01,Scarborough Village (139),17
+2026-12-01,Scarborough Village (139),16
+2026-07-01,South Eglinton-Davisville (174),12
+2026-08-01,South Eglinton-Davisville (174),12
+2026-09-01,South Eglinton-Davisville (174),12
+2026-10-01,South Eglinton-Davisville (174),13
+2026-11-01,South Eglinton-Davisville (174),13
+2026-12-01,South Eglinton-Davisville (174),13
+2026-07-01,South Parkdale (85),29
+2026-08-01,South Parkdale (85),30
+2026-09-01,South Parkdale (85),27
+2026-10-01,South Parkdale (85),28
+2026-11-01,South Parkdale (85),28
+2026-12-01,South Parkdale (85),27
+2026-07-01,South Riverdale (70),40
+2026-08-01,South Riverdale (70),38
+2026-09-01,South Riverdale (70),37
+2026-10-01,South Riverdale (70),38
+2026-11-01,South Riverdale (70),35
+2026-12-01,South Riverdale (70),34
+2026-07-01,St Lawrence-East Bayfront-The Islands (166),49
+2026-08-01,St Lawrence-East Bayfront-The Islands (166),48
+2026-09-01,St Lawrence-East Bayfront-The Islands (166),48
+2026-10-01,St Lawrence-East Bayfront-The Islands (166),47
+2026-11-01,St Lawrence-East Bayfront-The Islands (166),46
+2026-12-01,St Lawrence-East Bayfront-The Islands (166),45
+2026-07-01,St.Andrew-Windfields (40),15
+2026-08-01,St.Andrew-Windfields (40),15
+2026-09-01,St.Andrew-Windfields (40),14
+2026-10-01,St.Andrew-Windfields (40),14
+2026-11-01,St.Andrew-Windfields (40),15
+2026-12-01,St.Andrew-Windfields (40),14
+2026-07-01,Steeles (116),14
+2026-08-01,Steeles (116),14
+2026-09-01,Steeles (116),14
+2026-10-01,Steeles (116),14
+2026-11-01,Steeles (116),14
+2026-12-01,Steeles (116),13
+2026-07-01,Stonegate-Queensway (16),18
+2026-08-01,Stonegate-Queensway (16),18
+2026-09-01,Stonegate-Queensway (16),18
+2026-10-01,Stonegate-Queensway (16),19
+2026-11-01,Stonegate-Queensway (16),18
+2026-12-01,Stonegate-Queensway (16),17
+2026-07-01,Tam O'Shanter-Sullivan (118),22
+2026-08-01,Tam O'Shanter-Sullivan (118),22
+2026-09-01,Tam O'Shanter-Sullivan (118),22
+2026-10-01,Tam O'Shanter-Sullivan (118),21
+2026-11-01,Tam O'Shanter-Sullivan (118),22
+2026-12-01,Tam O'Shanter-Sullivan (118),20
+2026-07-01,Taylor-Massey (61),15
+2026-08-01,Taylor-Massey (61),16
+2026-09-01,Taylor-Massey (61),16
+2026-10-01,Taylor-Massey (61),15
+2026-11-01,Taylor-Massey (61),15
+2026-12-01,Taylor-Massey (61),14
+2026-07-01,The Beaches (63),20
+2026-08-01,The Beaches (63),19
+2026-09-01,The Beaches (63),18
+2026-10-01,The Beaches (63),18
+2026-11-01,The Beaches (63),18
+2026-12-01,The Beaches (63),17
+2026-07-01,Thistletown-Beaumond Heights (3),10
+2026-08-01,Thistletown-Beaumond Heights (3),10
+2026-09-01,Thistletown-Beaumond Heights (3),10
+2026-10-01,Thistletown-Beaumond Heights (3),10
+2026-11-01,Thistletown-Beaumond Heights (3),10
+2026-12-01,Thistletown-Beaumond Heights (3),10
+2026-07-01,Thorncliffe Park (55),20
+2026-08-01,Thorncliffe Park (55),21
+2026-09-01,Thorncliffe Park (55),20
+2026-10-01,Thorncliffe Park (55),21
+2026-11-01,Thorncliffe Park (55),20
+2026-12-01,Thorncliffe Park (55),19
+2026-07-01,Trinity-Bellwoods (81),23
+2026-08-01,Trinity-Bellwoods (81),22
+2026-09-01,Trinity-Bellwoods (81),22
+2026-10-01,Trinity-Bellwoods (81),20
+2026-11-01,Trinity-Bellwoods (81),21
+2026-12-01,Trinity-Bellwoods (81),20
+2026-07-01,University (79),20
+2026-08-01,University (79),21
+2026-09-01,University (79),20
+2026-10-01,University (79),20
+2026-11-01,University (79),21
+2026-12-01,University (79),20
+2026-07-01,Victoria Village (43),17
+2026-08-01,Victoria Village (43),17
+2026-09-01,Victoria Village (43),16
+2026-10-01,Victoria Village (43),16
+2026-11-01,Victoria Village (43),15
+2026-12-01,Victoria Village (43),15
+2026-07-01,Wellington Place (164),55
+2026-08-01,Wellington Place (164),55
+2026-09-01,Wellington Place (164),55
+2026-10-01,Wellington Place (164),54
+2026-11-01,Wellington Place (164),52
+2026-12-01,Wellington Place (164),50
+2026-07-01,West Hill (136),38
+2026-08-01,West Hill (136),39
+2026-09-01,West Hill (136),39
+2026-10-01,West Hill (136),38
+2026-11-01,West Hill (136),36
+2026-12-01,West Hill (136),35
+2026-07-01,West Humber-Clairville (1),74
+2026-08-01,West Humber-Clairville (1),72
+2026-09-01,West Humber-Clairville (1),71
+2026-10-01,West Humber-Clairville (1),71
+2026-11-01,West Humber-Clairville (1),71
+2026-12-01,West Humber-Clairville (1),71
+2026-07-01,West Queen West (162),13
+2026-08-01,West Queen West (162),13
+2026-09-01,West Queen West (162),12
+2026-10-01,West Queen West (162),12
+2026-11-01,West Queen West (162),12
+2026-12-01,West Queen West (162),12
+2026-07-01,West Rouge (143),14
+2026-08-01,West Rouge (143),15
+2026-09-01,West Rouge (143),14
+2026-10-01,West Rouge (143),14
+2026-11-01,West Rouge (143),14
+2026-12-01,West Rouge (143),14
+2026-07-01,Westminster-Branson (35),16
+2026-08-01,Westminster-Branson (35),15
+2026-09-01,Westminster-Branson (35),15
+2026-10-01,Westminster-Branson (35),15
+2026-11-01,Westminster-Branson (35),15
+2026-12-01,Westminster-Branson (35),15
+2026-07-01,Weston (113),23
+2026-08-01,Weston (113),22
+2026-09-01,Weston (113),22
+2026-10-01,Weston (113),22
+2026-11-01,Weston (113),21
+2026-12-01,Weston (113),21
+2026-07-01,Weston-Pelham Park (91),9
+2026-08-01,Weston-Pelham Park (91),9
+2026-09-01,Weston-Pelham Park (91),9
+2026-10-01,Weston-Pelham Park (91),10
+2026-11-01,Weston-Pelham Park (91),10
+2026-12-01,Weston-Pelham Park (91),10
+2026-07-01,Wexford/Maryvale (119),47
+2026-08-01,Wexford/Maryvale (119),46
+2026-09-01,Wexford/Maryvale (119),47
+2026-10-01,Wexford/Maryvale (119),46
+2026-11-01,Wexford/Maryvale (119),47
+2026-12-01,Wexford/Maryvale (119),47
+2026-07-01,Willowdale West (37),13
+2026-08-01,Willowdale West (37),13
+2026-09-01,Willowdale West (37),14
+2026-10-01,Willowdale West (37),14
+2026-11-01,Willowdale West (37),14
+2026-12-01,Willowdale West (37),14
+2026-07-01,Willowridge-Martingrove-Richview (7),16
+2026-08-01,Willowridge-Martingrove-Richview (7),16
+2026-09-01,Willowridge-Martingrove-Richview (7),16
+2026-10-01,Willowridge-Martingrove-Richview (7),16
+2026-11-01,Willowridge-Martingrove-Richview (7),16
+2026-12-01,Willowridge-Martingrove-Richview (7),16
+2026-07-01,Woburn North (142),30
+2026-08-01,Woburn North (142),30
+2026-09-01,Woburn North (142),30
+2026-10-01,Woburn North (142),30
+2026-11-01,Woburn North (142),30
+2026-12-01,Woburn North (142),29
+2026-07-01,Woodbine Corridor (64),11
+2026-08-01,Woodbine Corridor (64),10
+2026-09-01,Woodbine Corridor (64),10
+2026-10-01,Woodbine Corridor (64),10
+2026-11-01,Woodbine Corridor (64),10
+2026-12-01,Woodbine Corridor (64),10
+2026-07-01,Woodbine-Lumsden (60),7
+2026-08-01,Woodbine-Lumsden (60),8
+2026-09-01,Woodbine-Lumsden (60),8
+2026-10-01,Woodbine-Lumsden (60),8
+2026-11-01,Woodbine-Lumsden (60),8
+2026-12-01,Woodbine-Lumsden (60),7
+2026-07-01,Wychwood (94),13
+2026-08-01,Wychwood (94),13
+2026-09-01,Wychwood (94),14
+2026-10-01,Wychwood (94),14
+2026-11-01,Wychwood (94),13
+2026-12-01,Wychwood (94),12
+2026-07-01,Yonge-Bay Corridor (170),57
+2026-08-01,Yonge-Bay Corridor (170),56
+2026-09-01,Yonge-Bay Corridor (170),55
+2026-10-01,Yonge-Bay Corridor (170),56
+2026-11-01,Yonge-Bay Corridor (170),57
+2026-12-01,Yonge-Bay Corridor (170),55
+2026-07-01,Yonge-Doris (151),12
+2026-08-01,Yonge-Doris (151),13
+2026-09-01,Yonge-Doris (151),13
+2026-10-01,Yonge-Doris (151),13
+2026-11-01,Yonge-Doris (151),12
+2026-12-01,Yonge-Doris (151),12
+2026-07-01,Yonge-Eglinton (100),12
+2026-08-01,Yonge-Eglinton (100),12
+2026-09-01,Yonge-Eglinton (100),12
+2026-10-01,Yonge-Eglinton (100),12
+2026-11-01,Yonge-Eglinton (100),13
+2026-12-01,Yonge-Eglinton (100),12
+2026-07-01,Yonge-St.Clair (97),8
+2026-08-01,Yonge-St.Clair (97),8
+2026-09-01,Yonge-St.Clair (97),9
+2026-10-01,Yonge-St.Clair (97),8
+2026-11-01,Yonge-St.Clair (97),8
+2026-12-01,Yonge-St.Clair (97),8
+2026-07-01,York University Heights (27),62
+2026-08-01,York University Heights (27),62
+2026-09-01,York University Heights (27),61
+2026-10-01,York University Heights (27),60
+2026-11-01,York University Heights (27),60
+2026-12-01,York University Heights (27),60
+2026-07-01,Yorkdale-Glen Park (31),35
+2026-08-01,Yorkdale-Glen Park (31),34
+2026-09-01,Yorkdale-Glen Park (31),34
+2026-10-01,Yorkdale-Glen Park (31),33
+2026-11-01,Yorkdale-Glen Park (31),34
+2026-12-01,Yorkdale-Glen Park (31),34

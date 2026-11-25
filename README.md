@@ -1,39 +1,32 @@
-# Toronto Crime Forecasting
+# Toronto Neighbourhood Crime Forecasting
 
 ## Project Overview
 
-The **Toronto Crime Forecasting Project** is a machine learning and time-series forecasting project that analyses historical crime patterns across Toronto.
+This project uses historical Toronto police-reported crime data to analyse crime patterns and forecast monthly recorded crime counts across Toronto's 158 neighbourhoods.
 
-The objective is to investigate whether historical crime data can be used to forecast monthly crime counts across different Toronto neighbourhoods and crime categories.
+The objective is to explore how machine learning can identify historical patterns and generate neighbourhood-level forecasts using time-based features.
 
-The project explores statistical forecasting techniques and machine learning algorithms, with an emphasis on reliable model evaluation and responsible use of public safety data.
+The project covers data preparation, exploratory data analysis, feature engineering, model development, chronological evaluation, and recursive forecasting.
 
 ## Objectives
 
 - Analyse historical crime patterns across Toronto.
-- Identify trends and seasonal variations.
-- Develop monthly crime forecasting models.
-- Compare statistical forecasting methods with machine learning algorithms.
-- Evaluate models using chronological validation.
-- Investigate forecasting errors and model limitations.
-- Explore responsible and ethical applications of crime data.
+- Identify long-term trends and seasonal variations.
+- Develop monthly neighbourhood-level forecasting models.
+- Compare baseline forecasting methods with machine learning algorithms.
+- Evaluate model performance using chronological data splits.
+- Analyse prediction errors and neighbourhood-level model limitations.
+- Explore responsible applications of public safety data.
 
 ## Data Source
 
 **Toronto Open Data – Major Crime Indicators / Community Safety Indicators**
 
-Official dataset:
-https://open.toronto.ca/dataset/major-crime-indicators/
+Official dataset: https://open.toronto.ca/dataset/major-crime-indicators/
 
-The dataset includes information such as:
+The dataset contains police-reported crime information, including occurrence dates, crime categories, offence types, and neighbourhood information.
 
-- Occurrence date and time.
-- Crime category.
-- Offence type.
-- Toronto neighbourhood.
-- Geographic coordinates.
-
-The five crime categories currently being investigated are:
+The five crime categories include:
 
 1. Assault
 2. Auto Theft
@@ -41,7 +34,18 @@ The five crime categories currently being investigated are:
 4. Robbery
 5. Theft Over
 
-Raw datasets are not included in this repository. Refer to the official Toronto Open Data source for access.
+### Data Preparation
+
+- Analysed the original dataset containing 486,204 records.
+- Filtered records from January 2014 onward.
+- Excluded records with an unspecified neighbourhood (`NSA`).
+- Aggregated distinct crime event IDs by neighbourhood and month.
+- Created a complete monthly dataset covering 158 neighbourhoods.
+- Generated 23,700 neighbourhood-month records from January 2014 to June 2026.
+
+The forecasting target is the monthly count of distinct recorded crime events per neighbourhood.
+
+Raw datasets are not included in this repository. Refer to the official Toronto Open Data source.
 
 ## Technologies
 
@@ -52,7 +56,7 @@ Raw datasets are not included in this repository. Refer to the official Toronto 
 - Scikit-learn
 - SciPy
 - Statsmodels
-- JupyterLab
+- Jupyter Notebook
 - Git and GitHub
 
 ## Methodology
@@ -61,76 +65,88 @@ The project follows these stages:
 
 1. Data acquisition and exploration.
 2. Data cleaning and preparation.
-3. Exploratory data analysis.
-4. Feature engineering.
-5. Baseline forecasting.
-6. Statistical time-series modelling.
-7. Machine learning model development.
-8. Chronological model validation.
-9. Error analysis and model comparison.
-10. Documentation and responsible AI considerations.
+3. Monthly neighbourhood-level crime aggregation.
+4. Exploratory data analysis.
+5. Trend and seasonality analysis.
+6. Feature engineering using historical crime counts.
+7. Chronological training, validation, and test splits.
+8. Baseline forecasting.
+9. Machine learning model development.
+10. Model evaluation and error analysis.
+11. Recursive six-month neighbourhood forecasting.
 
 ## Forecasting Approaches
 
-Methods explored or planned include:
+### Baseline and Statistical Methods
 
-**Baseline methods**
 - Naive forecasting.
 - Seasonal naive forecasting.
 - Moving averages.
+- Holt-Winters exponential smoothing.
+- SARIMA.
 
-**Statistical forecasting**
-- Simple Exponential Smoothing.
-- Holt's Linear Trend Method.
-- Holt-Winters.
-- ARIMA and SARIMA.
+### Machine Learning
 
-**Machine learning**
-- Linear Regression.
-- Random Forest.
-- Gradient Boosting / LightGBM.
+- Random Forest Regressor.
+- Gradient Boosting Regressor.
 
-## Current Progress
+Gradient Boosting was selected for the final neighbourhood-level forecasting model.
 
-Completed:
-- Python development environment setup.
-- Initial ML foundations and model experiments.
-- Toronto crime dataset acquisition and exploration.
-- Neighbourhood-level monthly crime aggregation.
-- Crime-category-level monthly aggregation.
-- Historical feature engineering.
-- Chronological training and testing splits.
-- Initial Random Forest experiments.
-- Baseline forecasting comparisons.
-- Simple Exponential Smoothing experiment.
+## Feature Engineering
 
-Currently working on:
-- Classical time-series forecasting.
-- Understanding trend and seasonality.
-- Improving forecasting methodology.
-- Comparing statistical and machine learning approaches.
+The selected model uses seven features:
 
-## Evaluation Metrics
+| Feature | Description |
+|---|---|
+| `lag_1` | Previous month's crime count |
+| `lag_2` | Crime count from two months earlier |
+| `lag_3` | Crime count from three months earlier |
+| `lag_12` | Crime count from the same month in the previous year |
+| `rolling_mean_3` | Average crime count over the previous three months |
+| `rolling_mean_12` | Average crime count over the previous twelve months |
+| `month` | Calendar month |
 
-The project uses:
+Rolling averages use historical values only to prevent future-data leakage.
 
-- Mean Absolute Error (MAE).
-- Root Mean Squared Error (RMSE).
+## Model Evaluation
 
-Chronological validation is used to respect the temporal ordering of observations and reduce future-data leakage.
+The selected Gradient Boosting model uses chronological data splits:
 
-## Data Limitations and Ethical Considerations
+| Dataset | Period |
+|---|---|
+| Training | January 2015 – December 2020 |
+| Validation | January 2021 – December 2023 |
+| Testing | January 2024 – December 2025 |
 
-This project uses police-recorded crime indicators. Recorded incidents do not represent all crime or the true underlying level of criminal activity.
+### Final Test Results
 
-Potential limitations include:
-- Under-reporting of incidents.
-- Changes in reporting practices.
-- Missing or incomplete geographic information.
-- Changes in crime patterns over time.
-- Potential bias in recorded crime data.
+| Metric | Result |
+|---|---:|
+| Mean Absolute Error (MAE) | 4.214 |
+| Root Mean Squared Error (RMSE) | 5.648 |
 
-The intended application is aggregate area-level forecasting and research. Predictions should not be used to label individuals, justify discriminatory policing, or make decisions about individuals.
+The model was evaluated using rolling one-step-ahead predictions: actual historical observations become available as each subsequent month is predicted, while model weights remain fixed.
+
+These results should not be interpreted as the expected error of a six-month recursive forecast.
+
+## Neighbourhood-Level Forecasting
+
+The final model was retrained using all prepared historical records through June 2026.
+
+It generated six monthly predictions for each of the 158 neighbourhoods:
+
+- Forecast period: July–December 2026.
+- Total predictions: 948.
+- Forecast approach: Recursive multi-step forecasting.
+
+The forecast outputs are saved in:
+
+- `data/processed/neighbourhood_crime_forecasts_2026.csv`
+- `data/processed/neighbourhood_crime_forecast_summary_2026.csv`
+
+The summary ranks neighbourhoods by their predicted six-month recorded crime totals.
+
+**Important:** These projections use data only through June 2026. They are not updated forecasts based on information available after that date.
 
 ## Repository Structure
 
@@ -140,8 +156,15 @@ toronto-crime-forecasting/
 ├── data/
 │   ├── raw/
 │   └── processed/
+│       ├── monthly_neighbourhood_crime.csv
+│       ├── neighbourhood_crime_forecasts_2026.csv
+│       └── neighbourhood_crime_forecast_summary_2026.csv
 │
 ├── notebooks/
+│   ├── 01_toronto_crime_data_exploration.ipynb
+│   ├── 02_exploratory_data_analysis.ipynb
+│   └── 03_neighbourhood_crime_forecasting.ipynb
+│
 ├── src/
 │
 ├── README.md
@@ -149,15 +172,48 @@ toronto-crime-forecasting/
 └── .gitignore
 ```
 
+## How to Run the Project
+
+1. Clone the repository.
+2. Create and activate a Python virtual environment.
+3. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Download the official Toronto crime dataset.
+5. Place the raw dataset in the appropriate local data directory.
+6. Run the notebooks in numerical order.
+
+Raw data is excluded from Git tracking. The processed data and forecast outputs are included in the project workflow.
+
+## Data Limitations and Ethical Considerations
+
+This project uses police-recorded crime incidents. Recorded incidents do not represent all crime or the true underlying level of criminal activity.
+
+Potential limitations include:
+
+- Under-reporting of incidents.
+- Changes in reporting practices.
+- Missing or incomplete geographic information.
+- Changes in crime patterns over time.
+- Bias in recorded crime data.
+- Increasing uncertainty in recursive multi-step forecasts.
+
+The forecasts represent aggregate recorded crime counts, not individual risk or neighbourhood safety scores.
+
+Predictions should not be used to label individuals or communities, justify discriminatory policing, or make decisions about individuals.
+
 ## Future Improvements
 
-- Evaluate additional statistical forecasting models.
-- Develop neighbourhood × crime category forecasting.
-- Explore additional public datasets.
-- Investigate geospatial patterns.
-- Improve model explainability and evaluation.
-- Develop a forecasting dashboard as a future extension.
+- Update the dataset and generate forecasts using the latest available observations.
+- Develop neighbourhood and crime-category-specific forecasting models.
+- Incorporate relevant demographic and socioeconomic indicators.
+- Explore geospatial analysis.
+- Improve forecast uncertainty estimation.
+- Develop an interactive forecasting dashboard.
 
 ## Author
 
-An independent machine learning and data science learning project.
+An independent machine learning and data science project by Ankit Sharma.
