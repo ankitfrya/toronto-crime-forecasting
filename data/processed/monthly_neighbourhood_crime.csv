@@ -668,7 +668,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2014-05-01,Dovercourt Village (172),14
 2014-05-01,Downsview (155),10
 2014-05-01,Downtown Yonge East (168),50
-2014-05-01,Dufferin Grove (83),13
+2014-05-01,Dufferin Grove (83),14
 2014-05-01,East End-Danforth (62),29
 2014-05-01,East L'Amoreaux (148),6
 2014-05-01,East Willowdale (152),16
@@ -3325,7 +3325,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2015-10-01,Banbury-Don Mills (42),18
 2015-10-01,Bathurst Manor (34),3
 2015-10-01,Bay-Cloverhill (169),13
-2015-10-01,Bayview Village (52),14
+2015-10-01,Bayview Village (52),15
 2015-10-01,Bayview Woods-Steeles (49),11
 2015-10-01,Bedford Park-Nortown (39),15
 2015-10-01,Beechborough-Greenbrook (112),12
@@ -3914,7 +3914,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2016-01-01,Rustic (28),9
 2016-01-01,Scarborough Village (139),10
 2016-01-01,South Eglinton-Davisville (174),2
-2016-01-01,South Parkdale (85),29
+2016-01-01,South Parkdale (85),30
 2016-01-01,South Riverdale (70),28
 2016-01-01,St Lawrence-East Bayfront-The Islands (166),25
 2016-01-01,St.Andrew-Windfields (40),14
@@ -3927,7 +3927,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2016-01-01,Thorncliffe Park (55),7
 2016-01-01,Trinity-Bellwoods (81),14
 2016-01-01,University (79),15
-2016-01-01,Victoria Village (43),14
+2016-01-01,Victoria Village (43),15
 2016-01-01,Wellington Place (164),47
 2016-01-01,West Hill (136),40
 2016-01-01,West Humber-Clairville (1),54
@@ -3941,10 +3941,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2016-01-01,Willowridge-Martingrove-Richview (7),7
 2016-01-01,Woburn North (142),30
 2016-01-01,Woodbine Corridor (64),17
-2016-01-01,Woodbine-Lumsden (60),10
+2016-01-01,Woodbine-Lumsden (60),11
 2016-01-01,Wychwood (94),10
 2016-01-01,Yonge-Bay Corridor (170),39
-2016-01-01,Yonge-Doris (151),8
+2016-01-01,Yonge-Doris (151),9
 2016-01-01,Yonge-Eglinton (100),2
 2016-01-01,Yonge-St.Clair (97),4
 2016-01-01,York University Heights (27),42
@@ -4675,7 +4675,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2016-06-01,Morningside (135),8
 2016-06-01,Morningside Heights (144),21
 2016-06-01,Moss Park (73),58
-2016-06-01,Mount Dennis (115),13
+2016-06-01,Mount Dennis (115),14
 2016-06-01,Mount Olive-Silverstone-Jamestown (2),27
 2016-06-01,Mount Pleasant East (99),5
 2016-06-01,New Toronto (18),24
@@ -4814,7 +4814,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2016-07-01,Keelesdale-Eglinton West (110),10
 2016-07-01,Kennedy Park (124),14
 2016-07-01,Kensington-Chinatown (78),37
-2016-07-01,Kingsview Village-The Westway (6),18
+2016-07-01,Kingsview Village-The Westway (6),19
 2016-07-01,Kingsway South (15),7
 2016-07-01,L'Amoreaux West (147),8
 2016-07-01,Lambton Baby Point (114),6
@@ -5788,7 +5788,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2017-01-01,Newtonbrook East (50),18
 2017-01-01,Newtonbrook West (36),33
 2017-01-01,North Riverdale (68),9
-2017-01-01,North St.James Town (74),18
+2017-01-01,North St.James Town (74),19
 2017-01-01,North Toronto (173),7
 2017-01-01,O'Connor-Parkview (54),19
 2017-01-01,Oakdale-Beverley Heights (154),32
@@ -6410,7 +6410,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2017-05-01,Markland Wood (12),8
 2017-05-01,Milliken (130),19
 2017-05-01,Mimico-Queensway (160),42
-2017-05-01,Morningside (135),11
+2017-05-01,Morningside (135),12
 2017-05-01,Morningside Heights (144),13
 2017-05-01,Moss Park (73),61
 2017-05-01,Mount Dennis (115),11
@@ -7589,7 +7589,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-01-01,Annex (95),44
 2018-01-01,Avondale (153),6
 2018-01-01,Banbury-Don Mills (42),21
-2018-01-01,Bathurst Manor (34),10
+2018-01-01,Bathurst Manor (34),11
 2018-01-01,Bay-Cloverhill (169),22
 2018-01-01,Bayview Village (52),11
 2018-01-01,Bayview Woods-Steeles (49),7
@@ -7623,7 +7623,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-01-01,Dufferin Grove (83),16
 2018-01-01,East End-Danforth (62),37
 2018-01-01,East L'Amoreaux (148),10
-2018-01-01,East Willowdale (152),18
+2018-01-01,East Willowdale (152),19
 2018-01-01,Edenbridge-Humber Valley (9),12
 2018-01-01,Eglinton East (138),26
 2018-01-01,Elms-Old Rexdale (5),8
@@ -7645,7 +7645,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-01-01,High Park North (88),13
 2018-01-01,High Park-Swansea (87),14
 2018-01-01,Highland Creek (134),10
-2018-01-01,Hillcrest Village (48),10
+2018-01-01,Hillcrest Village (48),11
 2018-01-01,Humber Bay Shores (161),5
 2018-01-01,Humber Heights-Westmount (8),4
 2018-01-01,Humber Summit (21),27
@@ -7656,7 +7656,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-01-01,Junction Area (90),17
 2018-01-01,Junction-Wallace Emerson (171),20
 2018-01-01,Keelesdale-Eglinton West (110),12
-2018-01-01,Kennedy Park (124),20
+2018-01-01,Kennedy Park (124),21
 2018-01-01,Kensington-Chinatown (78),49
 2018-01-01,Kingsview Village-The Westway (6),16
 2018-01-01,Kingsway South (15),5
@@ -7880,7 +7880,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-02-01,Victoria Village (43),7
 2018-02-01,Wellington Place (164),54
 2018-02-01,West Hill (136),27
-2018-02-01,West Humber-Clairville (1),62
+2018-02-01,West Humber-Clairville (1),63
 2018-02-01,West Queen West (162),9
 2018-02-01,West Rouge (143),8
 2018-02-01,Westminster-Branson (35),8
@@ -8211,7 +8211,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-04-01,Wychwood (94),13
 2018-04-01,Yonge-Bay Corridor (170),57
 2018-04-01,Yonge-Doris (151),7
-2018-04-01,Yonge-Eglinton (100),11
+2018-04-01,Yonge-Eglinton (100),12
 2018-04-01,Yonge-St.Clair (97),3
 2018-04-01,York University Heights (27),43
 2018-04-01,Yorkdale-Glen Park (31),21
@@ -8359,7 +8359,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-05-01,West Rouge (143),9
 2018-05-01,Westminster-Branson (35),13
 2018-05-01,Weston (113),27
-2018-05-01,Weston-Pelham Park (91),10
+2018-05-01,Weston-Pelham Park (91),11
 2018-05-01,Wexford/Maryvale (119),28
 2018-05-01,Willowdale West (37),14
 2018-05-01,Willowridge-Martingrove-Richview (7),17
@@ -9078,7 +9078,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2018-10-01,Junction Area (90),23
 2018-10-01,Junction-Wallace Emerson (171),24
 2018-10-01,Keelesdale-Eglinton West (110),12
-2018-10-01,Kennedy Park (124),29
+2018-10-01,Kennedy Park (124),30
 2018-10-01,Kensington-Chinatown (78),88
 2018-10-01,Kingsview Village-The Westway (6),19
 2018-10-01,Kingsway South (15),6
@@ -9492,7 +9492,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-01-01,Bedford Park-Nortown (39),13
 2019-01-01,Beechborough-Greenbrook (112),6
 2019-01-01,Bendale South (157),4
-2019-01-01,Bendale-Glen Andrew (156),23
+2019-01-01,Bendale-Glen Andrew (156),24
 2019-01-01,Birchcliffe-Cliffside (122),23
 2019-01-01,Black Creek (24),31
 2019-01-01,Blake-Jones (69),5
@@ -9553,7 +9553,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-01-01,Junction-Wallace Emerson (171),20
 2019-01-01,Keelesdale-Eglinton West (110),6
 2019-01-01,Kennedy Park (124),13
-2019-01-01,Kensington-Chinatown (78),59
+2019-01-01,Kensington-Chinatown (78),60
 2019-01-01,Kingsview Village-The Westway (6),17
 2019-01-01,Kingsway South (15),7
 2019-01-01,L'Amoreaux West (147),15
@@ -9583,7 +9583,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-01-01,North St.James Town (74),17
 2019-01-01,North Toronto (173),11
 2019-01-01,O'Connor-Parkview (54),13
-2019-01-01,Oakdale-Beverley Heights (154),29
+2019-01-01,Oakdale-Beverley Heights (154),30
 2019-01-01,Oakridge (121),15
 2019-01-01,Oakwood Village (107),14
 2019-01-01,Old East York (58),9
@@ -9601,7 +9601,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-01-01,Runnymede-Bloor West Village (89),10
 2019-01-01,Rustic (28),9
 2019-01-01,Scarborough Village (139),16
-2019-01-01,South Eglinton-Davisville (174),13
+2019-01-01,South Eglinton-Davisville (174),14
 2019-01-01,South Parkdale (85),23
 2019-01-01,South Riverdale (70),19
 2019-01-01,St Lawrence-East Bayfront-The Islands (166),20
@@ -10196,7 +10196,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-05-01,Leaside-Bennington (56),8
 2019-05-01,Little Portugal (84),12
 2019-05-01,Long Branch (19),14
-2019-05-01,Malvern East (146),14
+2019-05-01,Malvern East (146),15
 2019-05-01,Malvern West (145),11
 2019-05-01,Maple Leaf (29),6
 2019-05-01,Markland Wood (12),7
@@ -10825,7 +10825,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-09-01,Lansing-Westgate (38),9
 2019-09-01,Lawrence Park North (105),7
 2019-09-01,Lawrence Park South (103),10
-2019-09-01,Leaside-Bennington (56),7
+2019-09-01,Leaside-Bennington (56),8
 2019-09-01,Little Portugal (84),15
 2019-09-01,Long Branch (19),7
 2019-09-01,Malvern East (146),22
@@ -11316,7 +11316,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-12-01,Mount Pleasant East (99),6
 2019-12-01,New Toronto (18),11
 2019-12-01,Newtonbrook East (50),16
-2019-12-01,Newtonbrook West (36),14
+2019-12-01,Newtonbrook West (36),15
 2019-12-01,North Riverdale (68),6
 2019-12-01,North St.James Town (74),28
 2019-12-01,North Toronto (173),14
@@ -11329,7 +11329,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2019-12-01,Parkwoods-O'Connor Hills (149),9
 2019-12-01,Pelmo Park-Humberlea (23),15
 2019-12-01,Playter Estates-Danforth (67),12
-2019-12-01,Pleasant View (46),5
+2019-12-01,Pleasant View (46),6
 2019-12-01,Princess-Rosethorn (10),5
 2019-12-01,Regent Park (72),18
 2019-12-01,Rexdale-Kipling (4),8
@@ -11444,7 +11444,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-01-01,Humbermede (22),11
 2020-01-01,Humewood-Cedarvale (106),10
 2020-01-01,Ionview (125),2
-2020-01-01,Islington (158),16
+2020-01-01,Islington (158),17
 2020-01-01,Junction Area (90),20
 2020-01-01,Junction-Wallace Emerson (171),36
 2020-01-01,Keelesdale-Eglinton West (110),12
@@ -11467,7 +11467,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-01-01,Milliken (130),25
 2020-01-01,Mimico-Queensway (160),20
 2020-01-01,Morningside (135),22
-2020-01-01,Morningside Heights (144),12
+2020-01-01,Morningside Heights (144),13
 2020-01-01,Moss Park (73),88
 2020-01-01,Mount Dennis (115),14
 2020-01-01,Mount Olive-Silverstone-Jamestown (2),28
@@ -11513,7 +11513,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-01-01,University (79),15
 2020-01-01,Victoria Village (43),12
 2020-01-01,Wellington Place (164),49
-2020-01-01,West Hill (136),37
+2020-01-01,West Hill (136),38
 2020-01-01,West Humber-Clairville (1),77
 2020-01-01,West Queen West (162),9
 2020-01-01,West Rouge (143),6
@@ -11878,7 +11878,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-04-01,Clairlea-Birchmount (120),18
 2020-04-01,Clanton Park (33),13
 2020-04-01,Cliffcrest (123),7
-2020-04-01,Corso Italia-Davenport (92),8
+2020-04-01,Corso Italia-Davenport (92),9
 2020-04-01,Danforth (66),9
 2020-04-01,Danforth East York (59),5
 2020-04-01,Don Valley Village (47),4
@@ -11991,7 +11991,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-04-01,West Humber-Clairville (1),56
 2020-04-01,West Queen West (162),12
 2020-04-01,West Rouge (143),6
-2020-04-01,Westminster-Branson (35),10
+2020-04-01,Westminster-Branson (35),11
 2020-04-01,Weston (113),19
 2020-04-01,Weston-Pelham Park (91),11
 2020-04-01,Wexford/Maryvale (119),23
@@ -12590,7 +12590,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-08-01,Oakwood Village (107),16
 2020-08-01,Old East York (58),12
 2020-08-01,Palmerston-Little Italy (80),17
-2020-08-01,Parkwoods-O'Connor Hills (149),11
+2020-08-01,Parkwoods-O'Connor Hills (149),12
 2020-08-01,Pelmo Park-Humberlea (23),8
 2020-08-01,Playter Estates-Danforth (67),19
 2020-08-01,Pleasant View (46),9
@@ -12755,7 +12755,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-09-01,Princess-Rosethorn (10),8
 2020-09-01,Regent Park (72),11
 2020-09-01,Rexdale-Kipling (4),13
-2020-09-01,Rockcliffe-Smythe (111),12
+2020-09-01,Rockcliffe-Smythe (111),13
 2020-09-01,Roncesvalles (86),18
 2020-09-01,Rosedale-Moore Park (98),23
 2020-09-01,Runnymede-Bloor West Village (89),5
@@ -12920,7 +12920,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-10-01,Rustic (28),7
 2020-10-01,Scarborough Village (139),13
 2020-10-01,South Eglinton-Davisville (174),15
-2020-10-01,South Parkdale (85),32
+2020-10-01,South Parkdale (85),33
 2020-10-01,South Riverdale (70),26
 2020-10-01,St Lawrence-East Bayfront-The Islands (166),23
 2020-10-01,St.Andrew-Windfields (40),16
@@ -13036,7 +13036,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-11-01,Lambton Baby Point (114),2
 2020-11-01,Lansing-Westgate (38),11
 2020-11-01,Lawrence Park North (105),4
-2020-11-01,Lawrence Park South (103),9
+2020-11-01,Lawrence Park South (103),10
 2020-11-01,Leaside-Bennington (56),7
 2020-11-01,Little Portugal (84),18
 2020-11-01,Long Branch (19),9
@@ -13145,7 +13145,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-12-01,Corso Italia-Davenport (92),10
 2020-12-01,Danforth (66),14
 2020-12-01,Danforth East York (59),6
-2020-12-01,Don Valley Village (47),12
+2020-12-01,Don Valley Village (47),13
 2020-12-01,Dorset Park (126),19
 2020-12-01,Dovercourt Village (172),12
 2020-12-01,Downsview (155),25
@@ -13273,7 +13273,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2020-12-01,Yorkdale-Glen Park (31),29
 2021-01-01,Agincourt North (129),1
 2021-01-01,Agincourt South-Malvern West (128),20
-2021-01-01,Alderwood (20),5
+2021-01-01,Alderwood (20),6
 2021-01-01,Annex (95),33
 2021-01-01,Avondale (153),7
 2021-01-01,Banbury-Don Mills (42),11
@@ -13291,7 +13291,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-01-01,Briar Hill-Belgravia (108),9
 2021-01-01,Bridle Path-Sunnybrook-York Mills (41),12
 2021-01-01,Broadview North (57),10
-2021-01-01,Brookhaven-Amesbury (30),17
+2021-01-01,Brookhaven-Amesbury (30),18
 2021-01-01,Cabbagetown-South St.James Town (71),15
 2021-01-01,Caledonia-Fairbank (109),3
 2021-01-01,Casa Loma (96),8
@@ -13308,7 +13308,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-01-01,Dovercourt Village (172),8
 2021-01-01,Downsview (155),12
 2021-01-01,Downtown Yonge East (168),53
-2021-01-01,Dufferin Grove (83),7
+2021-01-01,Dufferin Grove (83),8
 2021-01-01,East End-Danforth (62),18
 2021-01-01,East L'Amoreaux (148),6
 2021-01-01,East Willowdale (152),11
@@ -13356,7 +13356,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-01-01,Leaside-Bennington (56),13
 2021-01-01,Little Portugal (84),15
 2021-01-01,Long Branch (19),7
-2021-01-01,Malvern East (146),12
+2021-01-01,Malvern East (146),13
 2021-01-01,Malvern West (145),7
 2021-01-01,Maple Leaf (29),4
 2021-01-01,Markland Wood (12),8
@@ -13364,10 +13364,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-01-01,Mimico-Queensway (160),6
 2021-01-01,Morningside (135),5
 2021-01-01,Morningside Heights (144),23
-2021-01-01,Moss Park (73),60
+2021-01-01,Moss Park (73),61
 2021-01-01,Mount Dennis (115),10
 2021-01-01,Mount Olive-Silverstone-Jamestown (2),21
-2021-01-01,Mount Pleasant East (99),6
+2021-01-01,Mount Pleasant East (99),7
 2021-01-01,New Toronto (18),8
 2021-01-01,Newtonbrook East (50),9
 2021-01-01,Newtonbrook West (36),29
@@ -13414,7 +13414,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-01-01,West Queen West (162),12
 2021-01-01,West Rouge (143),25
 2021-01-01,Westminster-Branson (35),18
-2021-01-01,Weston (113),21
+2021-01-01,Weston (113),22
 2021-01-01,Weston-Pelham Park (91),11
 2021-01-01,Wexford/Maryvale (119),27
 2021-01-01,Willowdale West (37),9
@@ -13424,7 +13424,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-01-01,Woodbine-Lumsden (60),5
 2021-01-01,Wychwood (94),8
 2021-01-01,Yonge-Bay Corridor (170),29
-2021-01-01,Yonge-Doris (151),13
+2021-01-01,Yonge-Doris (151),14
 2021-01-01,Yonge-Eglinton (100),7
 2021-01-01,Yonge-St.Clair (97),8
 2021-01-01,York University Heights (27),39
@@ -14156,7 +14156,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-06-01,Morningside Heights (144),15
 2021-06-01,Moss Park (73),75
 2021-06-01,Mount Dennis (115),13
-2021-06-01,Mount Olive-Silverstone-Jamestown (2),23
+2021-06-01,Mount Olive-Silverstone-Jamestown (2),24
 2021-06-01,Mount Pleasant East (99),8
 2021-06-01,New Toronto (18),13
 2021-06-01,Newtonbrook East (50),11
@@ -14200,7 +14200,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-06-01,Victoria Village (43),11
 2021-06-01,Wellington Place (164),48
 2021-06-01,West Hill (136),36
-2021-06-01,West Humber-Clairville (1),56
+2021-06-01,West Humber-Clairville (1),57
 2021-06-01,West Queen West (162),12
 2021-06-01,West Rouge (143),14
 2021-06-01,Westminster-Branson (35),14
@@ -14268,7 +14268,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-07-01,Etobicoke City Centre (159),30
 2021-07-01,Etobicoke West Mall (13),11
 2021-07-01,Fenside-Parkwoods (150),14
-2021-07-01,Flemingdon Park (44),4
+2021-07-01,Flemingdon Park (44),3
 2021-07-01,Forest Hill North (102),7
 2021-07-01,Forest Hill South (101),13
 2021-07-01,Fort York-Liberty Village (163),21
@@ -14276,7 +14276,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-07-01,Golfdale-Cedarbrae-Woburn (141),25
 2021-07-01,Greenwood-Coxwell (65),20
 2021-07-01,Guildwood (140),6
-2021-07-01,Harbourfront-CityPlace (165),22
+2021-07-01,Harbourfront-CityPlace (165),23
 2021-07-01,Henry Farm (53),13
 2021-07-01,High Park North (88),11
 2021-07-01,High Park-Swansea (87),6
@@ -14546,7 +14546,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-09-01,Bayview Village (52),16
 2021-09-01,Bayview Woods-Steeles (49),3
 2021-09-01,Bedford Park-Nortown (39),14
-2021-09-01,Beechborough-Greenbrook (112),5
+2021-09-01,Beechborough-Greenbrook (112),6
 2021-09-01,Bendale South (157),7
 2021-09-01,Bendale-Glen Andrew (156),22
 2021-09-01,Birchcliffe-Cliffside (122),12
@@ -14696,7 +14696,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-10-01,Agincourt North (129),14
 2021-10-01,Agincourt South-Malvern West (128),22
 2021-10-01,Alderwood (20),7
-2021-10-01,Annex (95),41
+2021-10-01,Annex (95),40
 2021-10-01,Avondale (153),5
 2021-10-01,Banbury-Don Mills (42),17
 2021-10-01,Bathurst Manor (34),13
@@ -14754,7 +14754,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-10-01,Henry Farm (53),9
 2021-10-01,High Park North (88),9
 2021-10-01,High Park-Swansea (87),11
-2021-10-01,Highland Creek (134),1
+2021-10-01,Highland Creek (134),2
 2021-10-01,Hillcrest Village (48),9
 2021-10-01,Humber Bay Shores (161),17
 2021-10-01,Humber Heights-Westmount (8),13
@@ -14988,7 +14988,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2021-11-01,Trinity-Bellwoods (81),22
 2021-11-01,University (79),12
 2021-11-01,Victoria Village (43),14
-2021-11-01,Wellington Place (164),37
+2021-11-01,Wellington Place (164),38
 2021-11-01,West Hill (136),41
 2021-11-01,West Humber-Clairville (1),88
 2021-11-01,West Queen West (162),12
@@ -15194,7 +15194,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Centennial Scarborough (133),7
 2022-01-01,Church-Wellesley (167),32
 2022-01-01,Clairlea-Birchmount (120),19
-2022-01-01,Clanton Park (33),14
+2022-01-01,Clanton Park (33),15
 2022-01-01,Cliffcrest (123),8
 2022-01-01,Corso Italia-Davenport (92),6
 2022-01-01,Danforth (66),12
@@ -15220,7 +15220,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Forest Hill North (102),5
 2022-01-01,Forest Hill South (101),8
 2022-01-01,Fort York-Liberty Village (163),14
-2022-01-01,Glenfield-Jane Heights (25),24
+2022-01-01,Glenfield-Jane Heights (25),25
 2022-01-01,Golfdale-Cedarbrae-Woburn (141),27
 2022-01-01,Greenwood-Coxwell (65),12
 2022-01-01,Guildwood (140),1
@@ -15250,7 +15250,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Lawrence Park North (105),9
 2022-01-01,Lawrence Park South (103),10
 2022-01-01,Leaside-Bennington (56),10
-2022-01-01,Little Portugal (84),10
+2022-01-01,Little Portugal (84),11
 2022-01-01,Long Branch (19),5
 2022-01-01,Malvern East (146),15
 2022-01-01,Malvern West (145),7
@@ -15258,7 +15258,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Markland Wood (12),8
 2022-01-01,Milliken (130),21
 2022-01-01,Mimico-Queensway (160),21
-2022-01-01,Morningside (135),7
+2022-01-01,Morningside (135),8
 2022-01-01,Morningside Heights (144),15
 2022-01-01,Moss Park (73),51
 2022-01-01,Mount Dennis (115),10
@@ -15269,7 +15269,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Newtonbrook West (36),24
 2022-01-01,North Riverdale (68),10
 2022-01-01,North St.James Town (74),30
-2022-01-01,North Toronto (173),22
+2022-01-01,North Toronto (173),23
 2022-01-01,O'Connor-Parkview (54),11
 2022-01-01,Oakdale-Beverley Heights (154),26
 2022-01-01,Oakridge (121),16
@@ -15304,7 +15304,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Trinity-Bellwoods (81),23
 2022-01-01,University (79),6
 2022-01-01,Victoria Village (43),13
-2022-01-01,Wellington Place (164),27
+2022-01-01,Wellington Place (164),28
 2022-01-01,West Hill (136),25
 2022-01-01,West Humber-Clairville (1),84
 2022-01-01,West Queen West (162),8
@@ -15320,7 +15320,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-01-01,Woodbine-Lumsden (60),4
 2022-01-01,Wychwood (94),12
 2022-01-01,Yonge-Bay Corridor (170),42
-2022-01-01,Yonge-Doris (151),7
+2022-01-01,Yonge-Doris (151),8
 2022-01-01,Yonge-Eglinton (100),14
 2022-01-01,Yonge-St.Clair (97),6
 2022-01-01,York University Heights (27),51
@@ -15344,7 +15344,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-02-01,Blake-Jones (69),6
 2022-02-01,Briar Hill-Belgravia (108),8
 2022-02-01,Bridle Path-Sunnybrook-York Mills (41),8
-2022-02-01,Broadview North (57),8
+2022-02-01,Broadview North (57),9
 2022-02-01,Brookhaven-Amesbury (30),9
 2022-02-01,Cabbagetown-South St.James Town (71),15
 2022-02-01,Caledonia-Fairbank (109),9
@@ -15482,7 +15482,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-02-01,Yonge-Eglinton (100),15
 2022-02-01,Yonge-St.Clair (97),9
 2022-02-01,York University Heights (27),67
-2022-02-01,Yorkdale-Glen Park (31),32
+2022-02-01,Yorkdale-Glen Park (31),33
 2022-03-01,Agincourt North (129),9
 2022-03-01,Agincourt South-Malvern West (128),28
 2022-03-01,Alderwood (20),14
@@ -15546,7 +15546,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-03-01,High Park-Swansea (87),18
 2022-03-01,Highland Creek (134),10
 2022-03-01,Hillcrest Village (48),4
-2022-03-01,Humber Bay Shores (161),13
+2022-03-01,Humber Bay Shores (161),14
 2022-03-01,Humber Heights-Westmount (8),8
 2022-03-01,Humber Summit (21),33
 2022-03-01,Humbermede (22),22
@@ -16136,7 +16136,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-07-01,Bridle Path-Sunnybrook-York Mills (41),8
 2022-07-01,Broadview North (57),7
 2022-07-01,Brookhaven-Amesbury (30),18
-2022-07-01,Cabbagetown-South St.James Town (71),22
+2022-07-01,Cabbagetown-South St.James Town (71),23
 2022-07-01,Caledonia-Fairbank (109),10
 2022-07-01,Casa Loma (96),7
 2022-07-01,Centennial Scarborough (133),6
@@ -16583,7 +16583,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-09-01,Woodbine Corridor (64),8
 2022-09-01,Woodbine-Lumsden (60),5
 2022-09-01,Wychwood (94),13
-2022-09-01,Yonge-Bay Corridor (170),54
+2022-09-01,Yonge-Bay Corridor (170),55
 2022-09-01,Yonge-Doris (151),9
 2022-09-01,Yonge-Eglinton (100),12
 2022-09-01,Yonge-St.Clair (97),7
@@ -16713,7 +16713,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-10-01,Scarborough Village (139),20
 2022-10-01,South Eglinton-Davisville (174),11
 2022-10-01,South Parkdale (85),28
-2022-10-01,South Riverdale (70),30
+2022-10-01,South Riverdale (70),31
 2022-10-01,St Lawrence-East Bayfront-The Islands (166),41
 2022-10-01,St.Andrew-Windfields (40),22
 2022-10-01,Steeles (116),14
@@ -17036,7 +17036,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2022-12-01,Stonegate-Queensway (16),19
 2022-12-01,Tam O'Shanter-Sullivan (118),23
 2022-12-01,Taylor-Massey (61),19
-2022-12-01,The Beaches (63),19
+2022-12-01,The Beaches (63),20
 2022-12-01,Thistletown-Beaumond Heights (3),16
 2022-12-01,Thorncliffe Park (55),9
 2022-12-01,Trinity-Bellwoods (81),15
@@ -17091,7 +17091,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,Church-Wellesley (167),32
 2023-01-01,Clairlea-Birchmount (120),33
 2023-01-01,Clanton Park (33),19
-2023-01-01,Cliffcrest (123),29
+2023-01-01,Cliffcrest (123),30
 2023-01-01,Corso Italia-Davenport (92),14
 2023-01-01,Danforth (66),12
 2023-01-01,Danforth East York (59),9
@@ -17099,7 +17099,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,Dorset Park (126),28
 2023-01-01,Dovercourt Village (172),7
 2023-01-01,Downsview (155),26
-2023-01-01,Downtown Yonge East (168),57
+2023-01-01,Downtown Yonge East (168),58
 2023-01-01,Dufferin Grove (83),11
 2023-01-01,East End-Danforth (62),27
 2023-01-01,East L'Amoreaux (148),15
@@ -17116,7 +17116,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,Forest Hill North (102),13
 2023-01-01,Forest Hill South (101),17
 2023-01-01,Fort York-Liberty Village (163),6
-2023-01-01,Glenfield-Jane Heights (25),29
+2023-01-01,Glenfield-Jane Heights (25),30
 2023-01-01,Golfdale-Cedarbrae-Woburn (141),25
 2023-01-01,Greenwood-Coxwell (65),16
 2023-01-01,Guildwood (140),9
@@ -17140,7 +17140,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,Kensington-Chinatown (78),48
 2023-01-01,Kingsview Village-The Westway (6),17
 2023-01-01,Kingsway South (15),13
-2023-01-01,L'Amoreaux West (147),8
+2023-01-01,L'Amoreaux West (147),9
 2023-01-01,Lambton Baby Point (114),7
 2023-01-01,Lansing-Westgate (38),25
 2023-01-01,Lawrence Park North (105),16
@@ -17156,9 +17156,9 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,Mimico-Queensway (160),31
 2023-01-01,Morningside (135),14
 2023-01-01,Morningside Heights (144),32
-2023-01-01,Moss Park (73),61
+2023-01-01,Moss Park (73),62
 2023-01-01,Mount Dennis (115),13
-2023-01-01,Mount Olive-Silverstone-Jamestown (2),36
+2023-01-01,Mount Olive-Silverstone-Jamestown (2),37
 2023-01-01,Mount Pleasant East (99),7
 2023-01-01,New Toronto (18),28
 2023-01-01,Newtonbrook East (50),12
@@ -17191,8 +17191,8 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,St Lawrence-East Bayfront-The Islands (166),51
 2023-01-01,St.Andrew-Windfields (40),20
 2023-01-01,Steeles (116),7
-2023-01-01,Stonegate-Queensway (16),31
-2023-01-01,Tam O'Shanter-Sullivan (118),20
+2023-01-01,Stonegate-Queensway (16),32
+2023-01-01,Tam O'Shanter-Sullivan (118),21
 2023-01-01,Taylor-Massey (61),21
 2023-01-01,The Beaches (63),19
 2023-01-01,Thistletown-Beaumond Heights (3),12
@@ -17211,10 +17211,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-01-01,Wexford/Maryvale (119),30
 2023-01-01,Willowdale West (37),17
 2023-01-01,Willowridge-Martingrove-Richview (7),28
-2023-01-01,Woburn North (142),26
-2023-01-01,Woodbine Corridor (64),9
+2023-01-01,Woburn North (142),27
+2023-01-01,Woodbine Corridor (64),10
 2023-01-01,Woodbine-Lumsden (60),4
-2023-01-01,Wychwood (94),12
+2023-01-01,Wychwood (94),13
 2023-01-01,Yonge-Bay Corridor (170),54
 2023-01-01,Yonge-Doris (151),13
 2023-01-01,Yonge-Eglinton (100),20
@@ -17392,7 +17392,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-03-01,Bedford Park-Nortown (39),27
 2023-03-01,Beechborough-Greenbrook (112),7
 2023-03-01,Bendale South (157),8
-2023-03-01,Bendale-Glen Andrew (156),38
+2023-03-01,Bendale-Glen Andrew (156),37
 2023-03-01,Birchcliffe-Cliffside (122),28
 2023-03-01,Black Creek (24),26
 2023-03-01,Blake-Jones (69),8
@@ -17418,7 +17418,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-03-01,Downtown Yonge East (168),61
 2023-03-01,Dufferin Grove (83),10
 2023-03-01,East End-Danforth (62),32
-2023-03-01,East L'Amoreaux (148),12
+2023-03-01,East L'Amoreaux (148),11
 2023-03-01,East Willowdale (152),17
 2023-03-01,Edenbridge-Humber Valley (9),9
 2023-03-01,Eglinton East (138),35
@@ -17432,7 +17432,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-03-01,Forest Hill North (102),14
 2023-03-01,Forest Hill South (101),13
 2023-03-01,Fort York-Liberty Village (163),11
-2023-03-01,Glenfield-Jane Heights (25),37
+2023-03-01,Glenfield-Jane Heights (25),38
 2023-03-01,Golfdale-Cedarbrae-Woburn (141),35
 2023-03-01,Greenwood-Coxwell (65),13
 2023-03-01,Guildwood (140),5
@@ -17737,7 +17737,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-05-01,East L'Amoreaux (148),21
 2023-05-01,East Willowdale (152),14
 2023-05-01,Edenbridge-Humber Valley (9),21
-2023-05-01,Eglinton East (138),25
+2023-05-01,Eglinton East (138),26
 2023-05-01,Elms-Old Rexdale (5),8
 2023-05-01,Englemount-Lawrence (32),26
 2023-05-01,Eringate-Centennial-West Deane (11),13
@@ -17793,7 +17793,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-05-01,Mount Olive-Silverstone-Jamestown (2),40
 2023-05-01,Mount Pleasant East (99),13
 2023-05-01,New Toronto (18),20
-2023-05-01,Newtonbrook East (50),24
+2023-05-01,Newtonbrook East (50),25
 2023-05-01,Newtonbrook West (36),34
 2023-05-01,North Riverdale (68),21
 2023-05-01,North St.James Town (74),36
@@ -17968,7 +17968,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-06-01,Pleasant View (46),10
 2023-06-01,Princess-Rosethorn (10),18
 2023-06-01,Regent Park (72),20
-2023-06-01,Rexdale-Kipling (4),11
+2023-06-01,Rexdale-Kipling (4),12
 2023-06-01,Rockcliffe-Smythe (111),24
 2023-06-01,Roncesvalles (86),19
 2023-06-01,Rosedale-Moore Park (98),44
@@ -18007,7 +18007,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-06-01,Wychwood (94),11
 2023-06-01,Yonge-Bay Corridor (170),60
 2023-06-01,Yonge-Doris (151),11
-2023-06-01,Yonge-Eglinton (100),17
+2023-06-01,Yonge-Eglinton (100),18
 2023-06-01,Yonge-St.Clair (97),11
 2023-06-01,York University Heights (27),67
 2023-06-01,Yorkdale-Glen Park (31),38
@@ -18098,7 +18098,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-07-01,Long Branch (19),12
 2023-07-01,Malvern East (146),17
 2023-07-01,Malvern West (145),13
-2023-07-01,Maple Leaf (29),4
+2023-07-01,Maple Leaf (29),5
 2023-07-01,Markland Wood (12),5
 2023-07-01,Milliken (130),43
 2023-07-01,Mimico-Queensway (160),63
@@ -18150,7 +18150,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-07-01,Victoria Village (43),18
 2023-07-01,Wellington Place (164),45
 2023-07-01,West Hill (136),56
-2023-07-01,West Humber-Clairville (1),108
+2023-07-01,West Humber-Clairville (1),109
 2023-07-01,West Queen West (162),15
 2023-07-01,West Rouge (143),19
 2023-07-01,Westminster-Branson (35),14
@@ -18219,7 +18219,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-08-01,Etobicoke West Mall (13),9
 2023-08-01,Fenside-Parkwoods (150),25
 2023-08-01,Flemingdon Park (44),20
-2023-08-01,Forest Hill North (102),12
+2023-08-01,Forest Hill North (102),13
 2023-08-01,Forest Hill South (101),28
 2023-08-01,Fort York-Liberty Village (163),28
 2023-08-01,Glenfield-Jane Heights (25),40
@@ -18232,7 +18232,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-08-01,High Park-Swansea (87),23
 2023-08-01,Highland Creek (134),9
 2023-08-01,Hillcrest Village (48),12
-2023-08-01,Humber Bay Shores (161),30
+2023-08-01,Humber Bay Shores (161),31
 2023-08-01,Humber Heights-Westmount (8),11
 2023-08-01,Humber Summit (21),32
 2023-08-01,Humbermede (22),26
@@ -18290,11 +18290,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-08-01,Rosedale-Moore Park (98),62
 2023-08-01,Runnymede-Bloor West Village (89),16
 2023-08-01,Rustic (28),10
-2023-08-01,Scarborough Village (139),14
+2023-08-01,Scarborough Village (139),15
 2023-08-01,South Eglinton-Davisville (174),7
 2023-08-01,South Parkdale (85),46
 2023-08-01,South Riverdale (70),64
-2023-08-01,St Lawrence-East Bayfront-The Islands (166),50
+2023-08-01,St Lawrence-East Bayfront-The Islands (166),51
 2023-08-01,St.Andrew-Windfields (40),18
 2023-08-01,Steeles (116),8
 2023-08-01,Stonegate-Queensway (16),24
@@ -18306,7 +18306,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-08-01,Trinity-Bellwoods (81),19
 2023-08-01,University (79),11
 2023-08-01,Victoria Village (43),21
-2023-08-01,Wellington Place (164),59
+2023-08-01,Wellington Place (164),60
 2023-08-01,West Hill (136),60
 2023-08-01,West Humber-Clairville (1),117
 2023-08-01,West Queen West (162),21
@@ -18325,7 +18325,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-08-01,Yonge-Doris (151),10
 2023-08-01,Yonge-Eglinton (100),14
 2023-08-01,Yonge-St.Clair (97),11
-2023-08-01,York University Heights (27),86
+2023-08-01,York University Heights (27),87
 2023-08-01,Yorkdale-Glen Park (31),53
 2023-09-01,Agincourt North (129),16
 2023-09-01,Agincourt South-Malvern West (128),31
@@ -18554,7 +18554,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-10-01,Humbermede (22),28
 2023-10-01,Humewood-Cedarvale (106),7
 2023-10-01,Ionview (125),13
-2023-10-01,Islington (158),31
+2023-10-01,Islington (158),33
 2023-10-01,Junction Area (90),21
 2023-10-01,Junction-Wallace Emerson (171),25
 2023-10-01,Keelesdale-Eglinton West (110),14
@@ -18624,7 +18624,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-10-01,Victoria Village (43),18
 2023-10-01,Wellington Place (164),65
 2023-10-01,West Hill (136),40
-2023-10-01,West Humber-Clairville (1),115
+2023-10-01,West Humber-Clairville (1),116
 2023-10-01,West Queen West (162),20
 2023-10-01,West Rouge (143),22
 2023-10-01,Westminster-Branson (35),17
@@ -18689,7 +18689,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-11-01,Elms-Old Rexdale (5),15
 2023-11-01,Englemount-Lawrence (32),22
 2023-11-01,Eringate-Centennial-West Deane (11),18
-2023-11-01,Etobicoke City Centre (159),58
+2023-11-01,Etobicoke City Centre (159),59
 2023-11-01,Etobicoke West Mall (13),17
 2023-11-01,Fenside-Parkwoods (150),20
 2023-11-01,Flemingdon Park (44),18
@@ -18797,7 +18797,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-11-01,Wychwood (94),12
 2023-11-01,Yonge-Bay Corridor (170),75
 2023-11-01,Yonge-Doris (151),18
-2023-11-01,Yonge-Eglinton (100),22
+2023-11-01,Yonge-Eglinton (100),23
 2023-11-01,Yonge-St.Clair (97),18
 2023-11-01,York University Heights (27),86
 2023-11-01,Yorkdale-Glen Park (31),70
@@ -18896,7 +18896,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2023-12-01,Morningside Heights (144),28
 2023-12-01,Moss Park (73),53
 2023-12-01,Mount Dennis (115),15
-2023-12-01,Mount Olive-Silverstone-Jamestown (2),36
+2023-12-01,Mount Olive-Silverstone-Jamestown (2),37
 2023-12-01,Mount Pleasant East (99),7
 2023-12-01,New Toronto (18),21
 2023-12-01,Newtonbrook East (50),14
@@ -18972,9 +18972,9 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-01-01,Bedford Park-Nortown (39),30
 2024-01-01,Beechborough-Greenbrook (112),16
 2024-01-01,Bendale South (157),7
-2024-01-01,Bendale-Glen Andrew (156),39
+2024-01-01,Bendale-Glen Andrew (156),40
 2024-01-01,Birchcliffe-Cliffside (122),35
-2024-01-01,Black Creek (24),21
+2024-01-01,Black Creek (24),22
 2024-01-01,Blake-Jones (69),5
 2024-01-01,Briar Hill-Belgravia (108),14
 2024-01-01,Bridle Path-Sunnybrook-York Mills (41),13
@@ -18991,7 +18991,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-01-01,Corso Italia-Davenport (92),30
 2024-01-01,Danforth (66),16
 2024-01-01,Danforth East York (59),14
-2024-01-01,Don Valley Village (47),23
+2024-01-01,Don Valley Village (47),24
 2024-01-01,Dorset Park (126),28
 2024-01-01,Dovercourt Village (172),21
 2024-01-01,Downsview (155),22
@@ -19022,7 +19022,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-01-01,High Park-Swansea (87),19
 2024-01-01,Highland Creek (134),17
 2024-01-01,Hillcrest Village (48),12
-2024-01-01,Humber Bay Shores (161),17
+2024-01-01,Humber Bay Shores (161),18
 2024-01-01,Humber Heights-Westmount (8),8
 2024-01-01,Humber Summit (21),26
 2024-01-01,Humbermede (22),24
@@ -19046,7 +19046,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-01-01,Long Branch (19),10
 2024-01-01,Malvern East (146),17
 2024-01-01,Malvern West (145),13
-2024-01-01,Maple Leaf (29),10
+2024-01-01,Maple Leaf (29),11
 2024-01-01,Markland Wood (12),7
 2024-01-01,Milliken (130),39
 2024-01-01,Mimico-Queensway (160),68
@@ -19084,7 +19084,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-01-01,South Eglinton-Davisville (174),21
 2024-01-01,South Parkdale (85),40
 2024-01-01,South Riverdale (70),38
-2024-01-01,St Lawrence-East Bayfront-The Islands (166),48
+2024-01-01,St Lawrence-East Bayfront-The Islands (166),49
 2024-01-01,St.Andrew-Windfields (40),31
 2024-01-01,Steeles (116),7
 2024-01-01,Stonegate-Queensway (16),30
@@ -19110,7 +19110,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-01-01,Woburn North (142),33
 2024-01-01,Woodbine Corridor (64),14
 2024-01-01,Woodbine-Lumsden (60),6
-2024-01-01,Wychwood (94),16
+2024-01-01,Wychwood (94),17
 2024-01-01,Yonge-Bay Corridor (170),49
 2024-01-01,Yonge-Doris (151),22
 2024-01-01,Yonge-Eglinton (100),18
@@ -19273,7 +19273,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-02-01,Yonge-Doris (151),15
 2024-02-01,Yonge-Eglinton (100),15
 2024-02-01,Yonge-St.Clair (97),5
-2024-02-01,York University Heights (27),60
+2024-02-01,York University Heights (27),61
 2024-02-01,Yorkdale-Glen Park (31),48
 2024-03-01,Agincourt North (129),27
 2024-03-01,Agincourt South-Malvern West (128),25
@@ -19435,7 +19435,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-03-01,Yorkdale-Glen Park (31),40
 2024-04-01,Agincourt North (129),16
 2024-04-01,Agincourt South-Malvern West (128),34
-2024-04-01,Alderwood (20),12
+2024-04-01,Alderwood (20),13
 2024-04-01,Annex (95),48
 2024-04-01,Avondale (153),2
 2024-04-01,Banbury-Don Mills (42),32
@@ -19459,7 +19459,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-04-01,Casa Loma (96),11
 2024-04-01,Centennial Scarborough (133),7
 2024-04-01,Church-Wellesley (167),35
-2024-04-01,Clairlea-Birchmount (120),39
+2024-04-01,Clairlea-Birchmount (120),40
 2024-04-01,Clanton Park (33),24
 2024-04-01,Cliffcrest (123),19
 2024-04-01,Corso Italia-Davenport (92),12
@@ -19471,7 +19471,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-04-01,Downsview (155),23
 2024-04-01,Downtown Yonge East (168),55
 2024-04-01,Dufferin Grove (83),25
-2024-04-01,East End-Danforth (62),13
+2024-04-01,East End-Danforth (62),14
 2024-04-01,East L'Amoreaux (148),21
 2024-04-01,East Willowdale (152),12
 2024-04-01,Edenbridge-Humber Valley (9),11
@@ -19502,7 +19502,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-04-01,Humbermede (22),21
 2024-04-01,Humewood-Cedarvale (106),5
 2024-04-01,Ionview (125),5
-2024-04-01,Islington (158),28
+2024-04-01,Islington (158),29
 2024-04-01,Junction Area (90),24
 2024-04-01,Junction-Wallace Emerson (171),27
 2024-04-01,Keelesdale-Eglinton West (110),8
@@ -19581,7 +19581,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-04-01,Wexford/Maryvale (119),49
 2024-04-01,Willowdale West (37),17
 2024-04-01,Willowridge-Martingrove-Richview (7),28
-2024-04-01,Woburn North (142),27
+2024-04-01,Woburn North (142),28
 2024-04-01,Woodbine Corridor (64),15
 2024-04-01,Woodbine-Lumsden (60),7
 2024-04-01,Wychwood (94),11
@@ -19619,7 +19619,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-05-01,Church-Wellesley (167),36
 2024-05-01,Clairlea-Birchmount (120),47
 2024-05-01,Clanton Park (33),21
-2024-05-01,Cliffcrest (123),14
+2024-05-01,Cliffcrest (123),15
 2024-05-01,Corso Italia-Davenport (92),20
 2024-05-01,Danforth (66),14
 2024-05-01,Danforth East York (59),12
@@ -19629,7 +19629,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-05-01,Downsview (155),27
 2024-05-01,Downtown Yonge East (168),63
 2024-05-01,Dufferin Grove (83),23
-2024-05-01,East End-Danforth (62),30
+2024-05-01,East End-Danforth (62),29
 2024-05-01,East L'Amoreaux (148),14
 2024-05-01,East Willowdale (152),19
 2024-05-01,Edenbridge-Humber Valley (9),13
@@ -19644,7 +19644,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-05-01,Forest Hill North (102),5
 2024-05-01,Forest Hill South (101),8
 2024-05-01,Fort York-Liberty Village (163),31
-2024-05-01,Glenfield-Jane Heights (25),53
+2024-05-01,Glenfield-Jane Heights (25),54
 2024-05-01,Golfdale-Cedarbrae-Woburn (141),26
 2024-05-01,Greenwood-Coxwell (65),19
 2024-05-01,Guildwood (140),10
@@ -19662,7 +19662,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-05-01,Ionview (125),14
 2024-05-01,Islington (158),29
 2024-05-01,Junction Area (90),27
-2024-05-01,Junction-Wallace Emerson (171),25
+2024-05-01,Junction-Wallace Emerson (171),26
 2024-05-01,Keelesdale-Eglinton West (110),10
 2024-05-01,Kennedy Park (124),24
 2024-05-01,Kensington-Chinatown (78),75
@@ -19707,7 +19707,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-05-01,Princess-Rosethorn (10),10
 2024-05-01,Regent Park (72),22
 2024-05-01,Rexdale-Kipling (4),11
-2024-05-01,Rockcliffe-Smythe (111),18
+2024-05-01,Rockcliffe-Smythe (111),19
 2024-05-01,Roncesvalles (86),22
 2024-05-01,Rosedale-Moore Park (98),45
 2024-05-01,Runnymede-Bloor West Village (89),11
@@ -19824,7 +19824,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-06-01,Keelesdale-Eglinton West (110),13
 2024-06-01,Kennedy Park (124),29
 2024-06-01,Kensington-Chinatown (78),60
-2024-06-01,Kingsview Village-The Westway (6),24
+2024-06-01,Kingsview Village-The Westway (6),25
 2024-06-01,Kingsway South (15),6
 2024-06-01,L'Amoreaux West (147),22
 2024-06-01,Lambton Baby Point (114),6
@@ -19891,7 +19891,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-06-01,West Humber-Clairville (1),93
 2024-06-01,West Queen West (162),14
 2024-06-01,West Rouge (143),21
-2024-06-01,Westminster-Branson (35),13
+2024-06-01,Westminster-Branson (35),14
 2024-06-01,Weston (113),35
 2024-06-01,Weston-Pelham Park (91),14
 2024-06-01,Wexford/Maryvale (119),56
@@ -19953,7 +19953,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-07-01,Elms-Old Rexdale (5),10
 2024-07-01,Englemount-Lawrence (32),11
 2024-07-01,Eringate-Centennial-West Deane (11),14
-2024-07-01,Etobicoke City Centre (159),53
+2024-07-01,Etobicoke City Centre (159),52
 2024-07-01,Etobicoke West Mall (13),11
 2024-07-01,Fenside-Parkwoods (150),13
 2024-07-01,Flemingdon Park (44),10
@@ -19999,7 +19999,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-07-01,Milliken (130),30
 2024-07-01,Mimico-Queensway (160),102
 2024-07-01,Morningside (135),11
-2024-07-01,Morningside Heights (144),22
+2024-07-01,Morningside Heights (144),23
 2024-07-01,Moss Park (73),69
 2024-07-01,Mount Dennis (115),20
 2024-07-01,Mount Olive-Silverstone-Jamestown (2),37
@@ -20050,7 +20050,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-07-01,West Queen West (162),9
 2024-07-01,West Rouge (143),18
 2024-07-01,Westminster-Branson (35),23
-2024-07-01,Weston (113),38
+2024-07-01,Weston (113),39
 2024-07-01,Weston-Pelham Park (91),11
 2024-07-01,Wexford/Maryvale (119),38
 2024-07-01,Willowdale West (37),14
@@ -20078,7 +20078,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-08-01,Bedford Park-Nortown (39),22
 2024-08-01,Beechborough-Greenbrook (112),6
 2024-08-01,Bendale South (157),6
-2024-08-01,Bendale-Glen Andrew (156),32
+2024-08-01,Bendale-Glen Andrew (156),33
 2024-08-01,Birchcliffe-Cliffside (122),20
 2024-08-01,Black Creek (24),29
 2024-08-01,Blake-Jones (69),7
@@ -20111,13 +20111,13 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-08-01,Elms-Old Rexdale (5),7
 2024-08-01,Englemount-Lawrence (32),16
 2024-08-01,Eringate-Centennial-West Deane (11),15
-2024-08-01,Etobicoke City Centre (159),60
+2024-08-01,Etobicoke City Centre (159),61
 2024-08-01,Etobicoke West Mall (13),9
 2024-08-01,Fenside-Parkwoods (150),18
 2024-08-01,Flemingdon Park (44),14
-2024-08-01,Forest Hill North (102),6
+2024-08-01,Forest Hill North (102),7
 2024-08-01,Forest Hill South (101),9
-2024-08-01,Fort York-Liberty Village (163),46
+2024-08-01,Fort York-Liberty Village (163),47
 2024-08-01,Glenfield-Jane Heights (25),39
 2024-08-01,Golfdale-Cedarbrae-Woburn (141),27
 2024-08-01,Greenwood-Coxwell (65),13
@@ -20144,7 +20144,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-08-01,Kingsway South (15),8
 2024-08-01,L'Amoreaux West (147),20
 2024-08-01,Lambton Baby Point (114),4
-2024-08-01,Lansing-Westgate (38),17
+2024-08-01,Lansing-Westgate (38),18
 2024-08-01,Lawrence Park North (105),13
 2024-08-01,Lawrence Park South (103),12
 2024-08-01,Leaside-Bennington (56),5
@@ -20162,8 +20162,8 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-08-01,Mount Dennis (115),19
 2024-08-01,Mount Olive-Silverstone-Jamestown (2),46
 2024-08-01,Mount Pleasant East (99),9
-2024-08-01,New Toronto (18),14
-2024-08-01,Newtonbrook East (50),22
+2024-08-01,New Toronto (18),15
+2024-08-01,Newtonbrook East (50),23
 2024-08-01,Newtonbrook West (36),38
 2024-08-01,North Riverdale (68),11
 2024-08-01,North St.James Town (74),28
@@ -20204,7 +20204,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-08-01,Victoria Village (43),20
 2024-08-01,Wellington Place (164),52
 2024-08-01,West Hill (136),55
-2024-08-01,West Humber-Clairville (1),92
+2024-08-01,West Humber-Clairville (1),93
 2024-08-01,West Queen West (162),15
 2024-08-01,West Rouge (143),18
 2024-08-01,Westminster-Branson (35),14
@@ -20218,7 +20218,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-08-01,Woodbine-Lumsden (60),6
 2024-08-01,Wychwood (94),18
 2024-08-01,Yonge-Bay Corridor (170),59
-2024-08-01,Yonge-Doris (151),9
+2024-08-01,Yonge-Doris (151),10
 2024-08-01,Yonge-Eglinton (100),19
 2024-08-01,Yonge-St.Clair (97),10
 2024-08-01,York University Heights (27),60
@@ -20236,7 +20236,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-09-01,Bedford Park-Nortown (39),20
 2024-09-01,Beechborough-Greenbrook (112),28
 2024-09-01,Bendale South (157),12
-2024-09-01,Bendale-Glen Andrew (156),24
+2024-09-01,Bendale-Glen Andrew (156),25
 2024-09-01,Birchcliffe-Cliffside (122),19
 2024-09-01,Black Creek (24),24
 2024-09-01,Blake-Jones (69),7
@@ -20252,7 +20252,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-09-01,Clairlea-Birchmount (120),34
 2024-09-01,Clanton Park (33),21
 2024-09-01,Cliffcrest (123),26
-2024-09-01,Corso Italia-Davenport (92),17
+2024-09-01,Corso Italia-Davenport (92),18
 2024-09-01,Danforth (66),13
 2024-09-01,Danforth East York (59),20
 2024-09-01,Don Valley Village (47),22
@@ -20466,7 +20466,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-10-01,Leaside-Bennington (56),15
 2024-10-01,Little Portugal (84),12
 2024-10-01,Long Branch (19),12
-2024-10-01,Malvern East (146),18
+2024-10-01,Malvern East (146),19
 2024-10-01,Malvern West (145),14
 2024-10-01,Maple Leaf (29),4
 2024-10-01,Markland Wood (12),6
@@ -20497,7 +20497,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-10-01,Princess-Rosethorn (10),7
 2024-10-01,Regent Park (72),17
 2024-10-01,Rexdale-Kipling (4),9
-2024-10-01,Rockcliffe-Smythe (111),15
+2024-10-01,Rockcliffe-Smythe (111),16
 2024-10-01,Roncesvalles (86),28
 2024-10-01,Rosedale-Moore Park (98),32
 2024-10-01,Runnymede-Bloor West Village (89),7
@@ -20514,7 +20514,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-10-01,Taylor-Massey (61),10
 2024-10-01,The Beaches (63),15
 2024-10-01,Thistletown-Beaumond Heights (3),8
-2024-10-01,Thorncliffe Park (55),14
+2024-10-01,Thorncliffe Park (55),15
 2024-10-01,Trinity-Bellwoods (81),25
 2024-10-01,University (79),27
 2024-10-01,Victoria Village (43),22
@@ -20591,7 +20591,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-11-01,Flemingdon Park (44),16
 2024-11-01,Forest Hill North (102),9
 2024-11-01,Forest Hill South (101),19
-2024-11-01,Fort York-Liberty Village (163),11
+2024-11-01,Fort York-Liberty Village (163),12
 2024-11-01,Glenfield-Jane Heights (25),31
 2024-11-01,Golfdale-Cedarbrae-Woburn (141),22
 2024-11-01,Greenwood-Coxwell (65),18
@@ -20606,7 +20606,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-11-01,Humber Heights-Westmount (8),9
 2024-11-01,Humber Summit (21),29
 2024-11-01,Humbermede (22),17
-2024-11-01,Humewood-Cedarvale (106),10
+2024-11-01,Humewood-Cedarvale (106),11
 2024-11-01,Ionview (125),10
 2024-11-01,Islington (158),20
 2024-11-01,Junction Area (90),24
@@ -20625,10 +20625,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-11-01,Little Portugal (84),32
 2024-11-01,Long Branch (19),6
 2024-11-01,Malvern East (146),23
-2024-11-01,Malvern West (145),18
+2024-11-01,Malvern West (145),19
 2024-11-01,Maple Leaf (29),7
 2024-11-01,Markland Wood (12),17
-2024-11-01,Milliken (130),31
+2024-11-01,Milliken (130),32
 2024-11-01,Mimico-Queensway (160),89
 2024-11-01,Morningside (135),17
 2024-11-01,Morningside Heights (144),19
@@ -20676,11 +20676,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-11-01,Trinity-Bellwoods (81),27
 2024-11-01,University (79),25
 2024-11-01,Victoria Village (43),16
-2024-11-01,Wellington Place (164),46
+2024-11-01,Wellington Place (164),45
 2024-11-01,West Hill (136),38
-2024-11-01,West Humber-Clairville (1),99
+2024-11-01,West Humber-Clairville (1),100
 2024-11-01,West Queen West (162),9
-2024-11-01,West Rouge (143),10
+2024-11-01,West Rouge (143),11
 2024-11-01,Westminster-Branson (35),15
 2024-11-01,Weston (113),24
 2024-11-01,Weston-Pelham Park (91),13
@@ -20725,7 +20725,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,Church-Wellesley (167),34
 2024-12-01,Clairlea-Birchmount (120),35
 2024-12-01,Clanton Park (33),27
-2024-12-01,Cliffcrest (123),24
+2024-12-01,Cliffcrest (123),25
 2024-12-01,Corso Italia-Davenport (92),20
 2024-12-01,Danforth (66),10
 2024-12-01,Danforth East York (59),9
@@ -20751,7 +20751,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,Forest Hill South (101),10
 2024-12-01,Fort York-Liberty Village (163),11
 2024-12-01,Glenfield-Jane Heights (25),42
-2024-12-01,Golfdale-Cedarbrae-Woburn (141),30
+2024-12-01,Golfdale-Cedarbrae-Woburn (141),31
 2024-12-01,Greenwood-Coxwell (65),14
 2024-12-01,Guildwood (140),5
 2024-12-01,Harbourfront-CityPlace (165),24
@@ -20780,7 +20780,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,Lawrence Park North (105),12
 2024-12-01,Lawrence Park South (103),10
 2024-12-01,Leaside-Bennington (56),10
-2024-12-01,Little Portugal (84),26
+2024-12-01,Little Portugal (84),27
 2024-12-01,Long Branch (19),7
 2024-12-01,Malvern East (146),20
 2024-12-01,Malvern West (145),6
@@ -20797,7 +20797,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,New Toronto (18),13
 2024-12-01,Newtonbrook East (50),17
 2024-12-01,Newtonbrook West (36),24
-2024-12-01,North Riverdale (68),10
+2024-12-01,North Riverdale (68),11
 2024-12-01,North St.James Town (74),28
 2024-12-01,North Toronto (173),11
 2024-12-01,O'Connor-Parkview (54),16
@@ -20834,10 +20834,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,Trinity-Bellwoods (81),18
 2024-12-01,University (79),15
 2024-12-01,Victoria Village (43),20
-2024-12-01,Wellington Place (164),37
+2024-12-01,Wellington Place (164),38
 2024-12-01,West Hill (136),36
 2024-12-01,West Humber-Clairville (1),87
-2024-12-01,West Queen West (162),12
+2024-12-01,West Queen West (162),13
 2024-12-01,West Rouge (143),10
 2024-12-01,Westminster-Branson (35),18
 2024-12-01,Weston (113),34
@@ -20845,7 +20845,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,Wexford/Maryvale (119),40
 2024-12-01,Willowdale West (37),18
 2024-12-01,Willowridge-Martingrove-Richview (7),14
-2024-12-01,Woburn North (142),28
+2024-12-01,Woburn North (142),29
 2024-12-01,Woodbine Corridor (64),12
 2024-12-01,Woodbine-Lumsden (60),10
 2024-12-01,Wychwood (94),9
@@ -20856,8 +20856,8 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2024-12-01,York University Heights (27),57
 2024-12-01,Yorkdale-Glen Park (31),40
 2025-01-01,Agincourt North (129),17
-2025-01-01,Agincourt South-Malvern West (128),32
-2025-01-01,Alderwood (20),14
+2025-01-01,Agincourt South-Malvern West (128),33
+2025-01-01,Alderwood (20),13
 2025-01-01,Annex (95),40
 2025-01-01,Avondale (153),8
 2025-01-01,Banbury-Don Mills (42),19
@@ -20868,7 +20868,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-01-01,Bedford Park-Nortown (39),19
 2025-01-01,Beechborough-Greenbrook (112),7
 2025-01-01,Bendale South (157),8
-2025-01-01,Bendale-Glen Andrew (156),22
+2025-01-01,Bendale-Glen Andrew (156),24
 2025-01-01,Birchcliffe-Cliffside (122),10
 2025-01-01,Black Creek (24),20
 2025-01-01,Blake-Jones (69),7
@@ -20881,7 +20881,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-01-01,Casa Loma (96),13
 2025-01-01,Centennial Scarborough (133),7
 2025-01-01,Church-Wellesley (167),28
-2025-01-01,Clairlea-Birchmount (120),46
+2025-01-01,Clairlea-Birchmount (120),47
 2025-01-01,Clanton Park (33),15
 2025-01-01,Cliffcrest (123),19
 2025-01-01,Corso Italia-Davenport (92),9
@@ -20893,7 +20893,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-01-01,Downsview (155),27
 2025-01-01,Downtown Yonge East (168),49
 2025-01-01,Dufferin Grove (83),13
-2025-01-01,East End-Danforth (62),16
+2025-01-01,East End-Danforth (62),17
 2025-01-01,East L'Amoreaux (148),18
 2025-01-01,East Willowdale (152),13
 2025-01-01,Edenbridge-Humber Valley (9),12
@@ -20918,10 +20918,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-01-01,High Park-Swansea (87),23
 2025-01-01,Highland Creek (134),6
 2025-01-01,Hillcrest Village (48),16
-2025-01-01,Humber Bay Shores (161),12
+2025-01-01,Humber Bay Shores (161),13
 2025-01-01,Humber Heights-Westmount (8),4
 2025-01-01,Humber Summit (21),19
-2025-01-01,Humbermede (22),17
+2025-01-01,Humbermede (22),18
 2025-01-01,Humewood-Cedarvale (106),11
 2025-01-01,Ionview (125),15
 2025-01-01,Islington (158),18
@@ -20948,12 +20948,12 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-01-01,Mimico-Queensway (160),106
 2025-01-01,Morningside (135),11
 2025-01-01,Morningside Heights (144),24
-2025-01-01,Moss Park (73),54
+2025-01-01,Moss Park (73),55
 2025-01-01,Mount Dennis (115),8
 2025-01-01,Mount Olive-Silverstone-Jamestown (2),22
 2025-01-01,Mount Pleasant East (99),11
 2025-01-01,New Toronto (18),7
-2025-01-01,Newtonbrook East (50),17
+2025-01-01,Newtonbrook East (50),18
 2025-01-01,Newtonbrook West (36),41
 2025-01-01,North Riverdale (68),11
 2025-01-01,North St.James Town (74),19
@@ -20976,7 +20976,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-01-01,Rosedale-Moore Park (98),38
 2025-01-01,Runnymede-Bloor West Village (89),5
 2025-01-01,Rustic (28),12
-2025-01-01,Scarborough Village (139),11
+2025-01-01,Scarborough Village (139),12
 2025-01-01,South Eglinton-Davisville (174),16
 2025-01-01,South Parkdale (85),23
 2025-01-01,South Riverdale (70),23
@@ -21049,7 +21049,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-02-01,Dorset Park (126),33
 2025-02-01,Dovercourt Village (172),18
 2025-02-01,Downsview (155),16
-2025-02-01,Downtown Yonge East (168),40
+2025-02-01,Downtown Yonge East (168),41
 2025-02-01,Dufferin Grove (83),12
 2025-02-01,East End-Danforth (62),15
 2025-02-01,East L'Amoreaux (148),22
@@ -21059,7 +21059,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-02-01,Elms-Old Rexdale (5),7
 2025-02-01,Englemount-Lawrence (32),20
 2025-02-01,Eringate-Centennial-West Deane (11),7
-2025-02-01,Etobicoke City Centre (159),40
+2025-02-01,Etobicoke City Centre (159),41
 2025-02-01,Etobicoke West Mall (13),4
 2025-02-01,Fenside-Parkwoods (150),13
 2025-02-01,Flemingdon Park (44),18
@@ -21114,7 +21114,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-02-01,Newtonbrook East (50),18
 2025-02-01,Newtonbrook West (36),24
 2025-02-01,North Riverdale (68),5
-2025-02-01,North St.James Town (74),20
+2025-02-01,North St.James Town (74),21
 2025-02-01,North Toronto (173),10
 2025-02-01,O'Connor-Parkview (54),17
 2025-02-01,Oakdale-Beverley Heights (154),28
@@ -21183,10 +21183,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-03-01,Bayview Woods-Steeles (49),7
 2025-03-01,Bedford Park-Nortown (39),16
 2025-03-01,Beechborough-Greenbrook (112),10
-2025-03-01,Bendale South (157),13
+2025-03-01,Bendale South (157),14
 2025-03-01,Bendale-Glen Andrew (156),25
 2025-03-01,Birchcliffe-Cliffside (122),19
-2025-03-01,Black Creek (24),27
+2025-03-01,Black Creek (24),28
 2025-03-01,Blake-Jones (69),7
 2025-03-01,Briar Hill-Belgravia (108),15
 2025-03-01,Bridle Path-Sunnybrook-York Mills (41),5
@@ -21221,11 +21221,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-03-01,Etobicoke West Mall (13),6
 2025-03-01,Fenside-Parkwoods (150),11
 2025-03-01,Flemingdon Park (44),13
-2025-03-01,Forest Hill North (102),6
+2025-03-01,Forest Hill North (102),7
 2025-03-01,Forest Hill South (101),7
 2025-03-01,Fort York-Liberty Village (163),16
-2025-03-01,Glenfield-Jane Heights (25),19
-2025-03-01,Golfdale-Cedarbrae-Woburn (141),23
+2025-03-01,Glenfield-Jane Heights (25),20
+2025-03-01,Golfdale-Cedarbrae-Woburn (141),24
 2025-03-01,Greenwood-Coxwell (65),5
 2025-03-01,Guildwood (140),5
 2025-03-01,Harbourfront-CityPlace (165),28
@@ -21276,7 +21276,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-03-01,North Toronto (173),16
 2025-03-01,O'Connor-Parkview (54),14
 2025-03-01,Oakdale-Beverley Heights (154),36
-2025-03-01,Oakridge (121),18
+2025-03-01,Oakridge (121),19
 2025-03-01,Oakwood Village (107),14
 2025-03-01,Old East York (58),6
 2025-03-01,Palmerston-Little Italy (80),13
@@ -21305,10 +21305,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-03-01,The Beaches (63),20
 2025-03-01,Thistletown-Beaumond Heights (3),3
 2025-03-01,Thorncliffe Park (55),21
-2025-03-01,Trinity-Bellwoods (81),17
+2025-03-01,Trinity-Bellwoods (81),18
 2025-03-01,University (79),16
 2025-03-01,Victoria Village (43),16
-2025-03-01,Wellington Place (164),46
+2025-03-01,Wellington Place (164),45
 2025-03-01,West Hill (136),33
 2025-03-01,West Humber-Clairville (1),93
 2025-03-01,West Queen West (162),17
@@ -21316,7 +21316,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-03-01,Westminster-Branson (35),18
 2025-03-01,Weston (113),25
 2025-03-01,Weston-Pelham Park (91),11
-2025-03-01,Wexford/Maryvale (119),45
+2025-03-01,Wexford/Maryvale (119),46
 2025-03-01,Willowdale West (37),6
 2025-03-01,Willowridge-Martingrove-Richview (7),16
 2025-03-01,Woburn North (142),16
@@ -21324,10 +21324,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-03-01,Woodbine-Lumsden (60),9
 2025-03-01,Wychwood (94),16
 2025-03-01,Yonge-Bay Corridor (170),62
-2025-03-01,Yonge-Doris (151),6
+2025-03-01,Yonge-Doris (151),7
 2025-03-01,Yonge-Eglinton (100),15
 2025-03-01,Yonge-St.Clair (97),7
-2025-03-01,York University Heights (27),72
+2025-03-01,York University Heights (27),73
 2025-03-01,Yorkdale-Glen Park (31),45
 2025-04-01,Agincourt North (129),19
 2025-04-01,Agincourt South-Malvern West (128),20
@@ -21339,7 +21339,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-04-01,Bay-Cloverhill (169),24
 2025-04-01,Bayview Village (52),25
 2025-04-01,Bayview Woods-Steeles (49),9
-2025-04-01,Bedford Park-Nortown (39),8
+2025-04-01,Bedford Park-Nortown (39),9
 2025-04-01,Beechborough-Greenbrook (112),4
 2025-04-01,Bendale South (157),4
 2025-04-01,Bendale-Glen Andrew (156),24
@@ -21389,7 +21389,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-04-01,Harbourfront-CityPlace (165),24
 2025-04-01,Henry Farm (53),7
 2025-04-01,High Park North (88),23
-2025-04-01,High Park-Swansea (87),15
+2025-04-01,High Park-Swansea (87),16
 2025-04-01,Highland Creek (134),12
 2025-04-01,Hillcrest Village (48),14
 2025-04-01,Humber Bay Shores (161),7
@@ -21398,7 +21398,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-04-01,Humbermede (22),24
 2025-04-01,Humewood-Cedarvale (106),13
 2025-04-01,Ionview (125),13
-2025-04-01,Islington (158),26
+2025-04-01,Islington (158),27
 2025-04-01,Junction Area (90),25
 2025-04-01,Junction-Wallace Emerson (171),16
 2025-04-01,Keelesdale-Eglinton West (110),4
@@ -21416,7 +21416,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-04-01,Long Branch (19),8
 2025-04-01,Malvern East (146),13
 2025-04-01,Malvern West (145),10
-2025-04-01,Maple Leaf (29),6
+2025-04-01,Maple Leaf (29),7
 2025-04-01,Markland Wood (12),8
 2025-04-01,Milliken (130),26
 2025-04-01,Mimico-Queensway (160),68
@@ -21485,7 +21485,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-04-01,Yonge-Doris (151),11
 2025-04-01,Yonge-Eglinton (100),10
 2025-04-01,Yonge-St.Clair (97),3
-2025-04-01,York University Heights (27),57
+2025-04-01,York University Heights (27),58
 2025-04-01,Yorkdale-Glen Park (31),29
 2025-05-01,Agincourt North (129),14
 2025-05-01,Agincourt South-Malvern West (128),22
@@ -21512,7 +21512,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-05-01,Caledonia-Fairbank (109),5
 2025-05-01,Casa Loma (96),12
 2025-05-01,Centennial Scarborough (133),7
-2025-05-01,Church-Wellesley (167),39
+2025-05-01,Church-Wellesley (167),40
 2025-05-01,Clairlea-Birchmount (120),43
 2025-05-01,Clanton Park (33),13
 2025-05-01,Cliffcrest (123),18
@@ -21553,7 +21553,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-05-01,Humber Bay Shores (161),7
 2025-05-01,Humber Heights-Westmount (8),3
 2025-05-01,Humber Summit (21),24
-2025-05-01,Humbermede (22),28
+2025-05-01,Humbermede (22),29
 2025-05-01,Humewood-Cedarvale (106),13
 2025-05-01,Ionview (125),14
 2025-05-01,Islington (158),22
@@ -21589,10 +21589,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-05-01,Newtonbrook West (36),29
 2025-05-01,North Riverdale (68),9
 2025-05-01,North St.James Town (74),38
-2025-05-01,North Toronto (173),10
+2025-05-01,North Toronto (173),11
 2025-05-01,O'Connor-Parkview (54),22
 2025-05-01,Oakdale-Beverley Heights (154),31
-2025-05-01,Oakridge (121),15
+2025-05-01,Oakridge (121),16
 2025-05-01,Oakwood Village (107),19
 2025-05-01,Old East York (58),9
 2025-05-01,Palmerston-Little Italy (80),21
@@ -21641,7 +21641,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-05-01,Wychwood (94),14
 2025-05-01,Yonge-Bay Corridor (170),41
 2025-05-01,Yonge-Doris (151),12
-2025-05-01,Yonge-Eglinton (100),17
+2025-05-01,Yonge-Eglinton (100),18
 2025-05-01,Yonge-St.Clair (97),14
 2025-05-01,York University Heights (27),65
 2025-05-01,Yorkdale-Glen Park (31),40
@@ -21653,7 +21653,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Banbury-Don Mills (42),28
 2025-06-01,Bathurst Manor (34),13
 2025-06-01,Bay-Cloverhill (169),17
-2025-06-01,Bayview Village (52),19
+2025-06-01,Bayview Village (52),20
 2025-06-01,Bayview Woods-Steeles (49),3
 2025-06-01,Bedford Park-Nortown (39),8
 2025-06-01,Beechborough-Greenbrook (112),7
@@ -21664,7 +21664,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Blake-Jones (69),6
 2025-06-01,Briar Hill-Belgravia (108),22
 2025-06-01,Bridle Path-Sunnybrook-York Mills (41),4
-2025-06-01,Broadview North (57),8
+2025-06-01,Broadview North (57),9
 2025-06-01,Brookhaven-Amesbury (30),17
 2025-06-01,Cabbagetown-South St.James Town (71),7
 2025-06-01,Caledonia-Fairbank (109),11
@@ -21673,11 +21673,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Church-Wellesley (167),44
 2025-06-01,Clairlea-Birchmount (120),48
 2025-06-01,Clanton Park (33),13
-2025-06-01,Cliffcrest (123),23
+2025-06-01,Cliffcrest (123),24
 2025-06-01,Corso Italia-Davenport (92),12
 2025-06-01,Danforth (66),14
 2025-06-01,Danforth East York (59),18
-2025-06-01,Don Valley Village (47),22
+2025-06-01,Don Valley Village (47),23
 2025-06-01,Dorset Park (126),24
 2025-06-01,Dovercourt Village (172),17
 2025-06-01,Downsview (155),32
@@ -21689,17 +21689,17 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Edenbridge-Humber Valley (9),13
 2025-06-01,Eglinton East (138),28
 2025-06-01,Elms-Old Rexdale (5),17
-2025-06-01,Englemount-Lawrence (32),16
+2025-06-01,Englemount-Lawrence (32),17
 2025-06-01,Eringate-Centennial-West Deane (11),10
 2025-06-01,Etobicoke City Centre (159),37
 2025-06-01,Etobicoke West Mall (13),9
-2025-06-01,Fenside-Parkwoods (150),19
+2025-06-01,Fenside-Parkwoods (150),20
 2025-06-01,Flemingdon Park (44),21
-2025-06-01,Forest Hill North (102),7
+2025-06-01,Forest Hill North (102),8
 2025-06-01,Forest Hill South (101),5
 2025-06-01,Fort York-Liberty Village (163),27
 2025-06-01,Glenfield-Jane Heights (25),39
-2025-06-01,Golfdale-Cedarbrae-Woburn (141),19
+2025-06-01,Golfdale-Cedarbrae-Woburn (141),20
 2025-06-01,Greenwood-Coxwell (65),16
 2025-06-01,Guildwood (140),4
 2025-06-01,Harbourfront-CityPlace (165),28
@@ -21724,7 +21724,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Kingsway South (15),5
 2025-06-01,L'Amoreaux West (147),16
 2025-06-01,Lambton Baby Point (114),5
-2025-06-01,Lansing-Westgate (38),12
+2025-06-01,Lansing-Westgate (38),13
 2025-06-01,Lawrence Park North (105),7
 2025-06-01,Lawrence Park South (103),10
 2025-06-01,Leaside-Bennington (56),6
@@ -21738,8 +21738,8 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Mimico-Queensway (160),83
 2025-06-01,Morningside (135),22
 2025-06-01,Morningside Heights (144),20
-2025-06-01,Moss Park (73),57
-2025-06-01,Mount Dennis (115),6
+2025-06-01,Moss Park (73),58
+2025-06-01,Mount Dennis (115),7
 2025-06-01,Mount Olive-Silverstone-Jamestown (2),48
 2025-06-01,Mount Pleasant East (99),7
 2025-06-01,New Toronto (18),10
@@ -21779,7 +21779,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,The Beaches (63),16
 2025-06-01,Thistletown-Beaumond Heights (3),10
 2025-06-01,Thorncliffe Park (55),27
-2025-06-01,Trinity-Bellwoods (81),29
+2025-06-01,Trinity-Bellwoods (81),30
 2025-06-01,University (79),18
 2025-06-01,Victoria Village (43),11
 2025-06-01,Wellington Place (164),59
@@ -21801,7 +21801,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-06-01,Yonge-Doris (151),10
 2025-06-01,Yonge-Eglinton (100),6
 2025-06-01,Yonge-St.Clair (97),6
-2025-06-01,York University Heights (27),49
+2025-06-01,York University Heights (27),50
 2025-06-01,Yorkdale-Glen Park (31),28
 2025-07-01,Agincourt North (129),14
 2025-07-01,Agincourt South-Malvern West (128),19
@@ -21826,21 +21826,21 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Brookhaven-Amesbury (30),18
 2025-07-01,Cabbagetown-South St.James Town (71),14
 2025-07-01,Caledonia-Fairbank (109),9
-2025-07-01,Casa Loma (96),15
+2025-07-01,Casa Loma (96),16
 2025-07-01,Centennial Scarborough (133),8
 2025-07-01,Church-Wellesley (167),34
-2025-07-01,Clairlea-Birchmount (120),40
+2025-07-01,Clairlea-Birchmount (120),41
 2025-07-01,Clanton Park (33),18
 2025-07-01,Cliffcrest (123),22
 2025-07-01,Corso Italia-Davenport (92),23
 2025-07-01,Danforth (66),11
 2025-07-01,Danforth East York (59),7
 2025-07-01,Don Valley Village (47),19
-2025-07-01,Dorset Park (126),34
+2025-07-01,Dorset Park (126),35
 2025-07-01,Dovercourt Village (172),19
 2025-07-01,Downsview (155),23
 2025-07-01,Downtown Yonge East (168),62
-2025-07-01,Dufferin Grove (83),22
+2025-07-01,Dufferin Grove (83),23
 2025-07-01,East End-Danforth (62),31
 2025-07-01,East L'Amoreaux (148),10
 2025-07-01,East Willowdale (152),13
@@ -21849,10 +21849,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Elms-Old Rexdale (5),12
 2025-07-01,Englemount-Lawrence (32),12
 2025-07-01,Eringate-Centennial-West Deane (11),8
-2025-07-01,Etobicoke City Centre (159),47
+2025-07-01,Etobicoke City Centre (159),48
 2025-07-01,Etobicoke West Mall (13),9
 2025-07-01,Fenside-Parkwoods (150),12
-2025-07-01,Flemingdon Park (44),16
+2025-07-01,Flemingdon Park (44),17
 2025-07-01,Forest Hill North (102),7
 2025-07-01,Forest Hill South (101),7
 2025-07-01,Fort York-Liberty Village (163),22
@@ -21864,7 +21864,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Henry Farm (53),21
 2025-07-01,High Park North (88),13
 2025-07-01,High Park-Swansea (87),12
-2025-07-01,Highland Creek (134),11
+2025-07-01,Highland Creek (134),12
 2025-07-01,Hillcrest Village (48),13
 2025-07-01,Humber Bay Shores (161),27
 2025-07-01,Humber Heights-Westmount (8),6
@@ -21876,7 +21876,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Junction Area (90),24
 2025-07-01,Junction-Wallace Emerson (171),29
 2025-07-01,Keelesdale-Eglinton West (110),5
-2025-07-01,Kennedy Park (124),38
+2025-07-01,Kennedy Park (124),39
 2025-07-01,Kensington-Chinatown (78),51
 2025-07-01,Kingsview Village-The Westway (6),14
 2025-07-01,Kingsway South (15),10
@@ -21884,7 +21884,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Lambton Baby Point (114),5
 2025-07-01,Lansing-Westgate (38),19
 2025-07-01,Lawrence Park North (105),5
-2025-07-01,Lawrence Park South (103),3
+2025-07-01,Lawrence Park South (103),4
 2025-07-01,Leaside-Bennington (56),11
 2025-07-01,Little Portugal (84),14
 2025-07-01,Long Branch (19),8
@@ -21896,7 +21896,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Mimico-Queensway (160),83
 2025-07-01,Morningside (135),15
 2025-07-01,Morningside Heights (144),26
-2025-07-01,Moss Park (73),72
+2025-07-01,Moss Park (73),73
 2025-07-01,Mount Dennis (115),13
 2025-07-01,Mount Olive-Silverstone-Jamestown (2),31
 2025-07-01,Mount Pleasant East (99),13
@@ -21916,7 +21916,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Pelmo Park-Humberlea (23),13
 2025-07-01,Playter Estates-Danforth (67),17
 2025-07-01,Pleasant View (46),12
-2025-07-01,Princess-Rosethorn (10),8
+2025-07-01,Princess-Rosethorn (10),9
 2025-07-01,Regent Park (72),24
 2025-07-01,Rexdale-Kipling (4),20
 2025-07-01,Rockcliffe-Smythe (111),12
@@ -21942,11 +21942,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Victoria Village (43),17
 2025-07-01,Wellington Place (164),45
 2025-07-01,West Hill (136),35
-2025-07-01,West Humber-Clairville (1),83
+2025-07-01,West Humber-Clairville (1),84
 2025-07-01,West Queen West (162),19
 2025-07-01,West Rouge (143),11
 2025-07-01,Westminster-Branson (35),16
-2025-07-01,Weston (113),31
+2025-07-01,Weston (113),32
 2025-07-01,Weston-Pelham Park (91),9
 2025-07-01,Wexford/Maryvale (119),44
 2025-07-01,Willowdale West (37),16
@@ -21959,23 +21959,23 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-07-01,Yonge-Doris (151),7
 2025-07-01,Yonge-Eglinton (100),18
 2025-07-01,Yonge-St.Clair (97),8
-2025-07-01,York University Heights (27),80
+2025-07-01,York University Heights (27),81
 2025-07-01,Yorkdale-Glen Park (31),41
 2025-08-01,Agincourt North (129),19
 2025-08-01,Agincourt South-Malvern West (128),21
 2025-08-01,Alderwood (20),9
-2025-08-01,Annex (95),55
+2025-08-01,Annex (95),56
 2025-08-01,Avondale (153),9
 2025-08-01,Banbury-Don Mills (42),25
 2025-08-01,Bathurst Manor (34),7
 2025-08-01,Bay-Cloverhill (169),16
-2025-08-01,Bayview Village (52),19
+2025-08-01,Bayview Village (52),20
 2025-08-01,Bayview Woods-Steeles (49),6
 2025-08-01,Bedford Park-Nortown (39),14
 2025-08-01,Beechborough-Greenbrook (112),4
 2025-08-01,Bendale South (157),8
 2025-08-01,Bendale-Glen Andrew (156),26
-2025-08-01,Birchcliffe-Cliffside (122),11
+2025-08-01,Birchcliffe-Cliffside (122),12
 2025-08-01,Black Creek (24),30
 2025-08-01,Blake-Jones (69),1
 2025-08-01,Briar Hill-Belgravia (108),13
@@ -22005,7 +22005,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,Edenbridge-Humber Valley (9),7
 2025-08-01,Eglinton East (138),23
 2025-08-01,Elms-Old Rexdale (5),9
-2025-08-01,Englemount-Lawrence (32),14
+2025-08-01,Englemount-Lawrence (32),15
 2025-08-01,Eringate-Centennial-West Deane (11),9
 2025-08-01,Etobicoke City Centre (159),51
 2025-08-01,Etobicoke West Mall (13),9
@@ -22027,7 +22027,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,Humber Bay Shores (161),19
 2025-08-01,Humber Heights-Westmount (8),10
 2025-08-01,Humber Summit (21),21
-2025-08-01,Humbermede (22),18
+2025-08-01,Humbermede (22),19
 2025-08-01,Humewood-Cedarvale (106),11
 2025-08-01,Ionview (125),13
 2025-08-01,Islington (158),14
@@ -22035,7 +22035,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,Junction-Wallace Emerson (171),17
 2025-08-01,Keelesdale-Eglinton West (110),7
 2025-08-01,Kennedy Park (124),25
-2025-08-01,Kensington-Chinatown (78),61
+2025-08-01,Kensington-Chinatown (78),62
 2025-08-01,Kingsview Village-The Westway (6),27
 2025-08-01,Kingsway South (15),7
 2025-08-01,L'Amoreaux West (147),16
@@ -22053,19 +22053,19 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,Milliken (130),29
 2025-08-01,Mimico-Queensway (160),79
 2025-08-01,Morningside (135),14
-2025-08-01,Morningside Heights (144),30
+2025-08-01,Morningside Heights (144),31
 2025-08-01,Moss Park (73),71
 2025-08-01,Mount Dennis (115),7
 2025-08-01,Mount Olive-Silverstone-Jamestown (2),42
 2025-08-01,Mount Pleasant East (99),9
 2025-08-01,New Toronto (18),21
 2025-08-01,Newtonbrook East (50),13
-2025-08-01,Newtonbrook West (36),25
+2025-08-01,Newtonbrook West (36),26
 2025-08-01,North Riverdale (68),8
 2025-08-01,North St.James Town (74),37
 2025-08-01,North Toronto (173),13
 2025-08-01,O'Connor-Parkview (54),14
-2025-08-01,Oakdale-Beverley Heights (154),41
+2025-08-01,Oakdale-Beverley Heights (154),42
 2025-08-01,Oakridge (121),18
 2025-08-01,Oakwood Village (107),16
 2025-08-01,Old East York (58),5
@@ -22084,7 +22084,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,Rustic (28),7
 2025-08-01,Scarborough Village (139),18
 2025-08-01,South Eglinton-Davisville (174),16
-2025-08-01,South Parkdale (85),40
+2025-08-01,South Parkdale (85),41
 2025-08-01,South Riverdale (70),38
 2025-08-01,St Lawrence-East Bayfront-The Islands (166),46
 2025-08-01,St.Andrew-Windfields (40),18
@@ -22103,7 +22103,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,West Humber-Clairville (1),81
 2025-08-01,West Queen West (162),13
 2025-08-01,West Rouge (143),18
-2025-08-01,Westminster-Branson (35),15
+2025-08-01,Westminster-Branson (35),16
 2025-08-01,Weston (113),18
 2025-08-01,Weston-Pelham Park (91),7
 2025-08-01,Wexford/Maryvale (119),55
@@ -22113,7 +22113,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-08-01,Woodbine Corridor (64),9
 2025-08-01,Woodbine-Lumsden (60),8
 2025-08-01,Wychwood (94),11
-2025-08-01,Yonge-Bay Corridor (170),73
+2025-08-01,Yonge-Bay Corridor (170),72
 2025-08-01,Yonge-Doris (151),17
 2025-08-01,Yonge-Eglinton (100),10
 2025-08-01,Yonge-St.Clair (97),7
@@ -22133,7 +22133,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Beechborough-Greenbrook (112),9
 2025-09-01,Bendale South (157),13
 2025-09-01,Bendale-Glen Andrew (156),28
-2025-09-01,Birchcliffe-Cliffside (122),16
+2025-09-01,Birchcliffe-Cliffside (122),17
 2025-09-01,Black Creek (24),24
 2025-09-01,Blake-Jones (69),6
 2025-09-01,Briar Hill-Belgravia (108),9
@@ -22148,7 +22148,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Clairlea-Birchmount (120),42
 2025-09-01,Clanton Park (33),17
 2025-09-01,Cliffcrest (123),13
-2025-09-01,Corso Italia-Davenport (92),12
+2025-09-01,Corso Italia-Davenport (92),13
 2025-09-01,Danforth (66),17
 2025-09-01,Danforth East York (59),15
 2025-09-01,Don Valley Village (47),18
@@ -22160,14 +22160,14 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,East End-Danforth (62),31
 2025-09-01,East L'Amoreaux (148),10
 2025-09-01,East Willowdale (152),12
-2025-09-01,Edenbridge-Humber Valley (9),12
+2025-09-01,Edenbridge-Humber Valley (9),11
 2025-09-01,Eglinton East (138),35
 2025-09-01,Elms-Old Rexdale (5),14
 2025-09-01,Englemount-Lawrence (32),13
 2025-09-01,Eringate-Centennial-West Deane (11),8
 2025-09-01,Etobicoke City Centre (159),35
 2025-09-01,Etobicoke West Mall (13),11
-2025-09-01,Fenside-Parkwoods (150),12
+2025-09-01,Fenside-Parkwoods (150),13
 2025-09-01,Flemingdon Park (44),19
 2025-09-01,Forest Hill North (102),9
 2025-09-01,Forest Hill South (101),5
@@ -22179,10 +22179,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Harbourfront-CityPlace (165),40
 2025-09-01,Henry Farm (53),10
 2025-09-01,High Park North (88),17
-2025-09-01,High Park-Swansea (87),16
+2025-09-01,High Park-Swansea (87),17
 2025-09-01,Highland Creek (134),11
 2025-09-01,Hillcrest Village (48),18
-2025-09-01,Humber Bay Shores (161),12
+2025-09-01,Humber Bay Shores (161),13
 2025-09-01,Humber Heights-Westmount (8),11
 2025-09-01,Humber Summit (21),20
 2025-09-01,Humbermede (22),38
@@ -22195,13 +22195,13 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Kennedy Park (124),36
 2025-09-01,Kensington-Chinatown (78),45
 2025-09-01,Kingsview Village-The Westway (6),29
-2025-09-01,Kingsway South (15),12
+2025-09-01,Kingsway South (15),11
 2025-09-01,L'Amoreaux West (147),19
 2025-09-01,Lambton Baby Point (114),3
 2025-09-01,Lansing-Westgate (38),12
 2025-09-01,Lawrence Park North (105),8
 2025-09-01,Lawrence Park South (103),8
-2025-09-01,Leaside-Bennington (56),5
+2025-09-01,Leaside-Bennington (56),6
 2025-09-01,Little Portugal (84),13
 2025-09-01,Long Branch (19),10
 2025-09-01,Malvern East (146),17
@@ -22224,7 +22224,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,North Toronto (173),15
 2025-09-01,O'Connor-Parkview (54),13
 2025-09-01,Oakdale-Beverley Heights (154),36
-2025-09-01,Oakridge (121),28
+2025-09-01,Oakridge (121),29
 2025-09-01,Oakwood Village (107),20
 2025-09-01,Old East York (58),15
 2025-09-01,Palmerston-Little Italy (80),11
@@ -22232,7 +22232,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Pelmo Park-Humberlea (23),8
 2025-09-01,Playter Estates-Danforth (67),8
 2025-09-01,Pleasant View (46),5
-2025-09-01,Princess-Rosethorn (10),12
+2025-09-01,Princess-Rosethorn (10),11
 2025-09-01,Regent Park (72),11
 2025-09-01,Rexdale-Kipling (4),14
 2025-09-01,Rockcliffe-Smythe (111),18
@@ -22243,7 +22243,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Scarborough Village (139),23
 2025-09-01,South Eglinton-Davisville (174),6
 2025-09-01,South Parkdale (85),31
-2025-09-01,South Riverdale (70),32
+2025-09-01,South Riverdale (70),33
 2025-09-01,St Lawrence-East Bayfront-The Islands (166),41
 2025-09-01,St.Andrew-Windfields (40),13
 2025-09-01,Steeles (116),8
@@ -22256,7 +22256,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Trinity-Bellwoods (81),24
 2025-09-01,University (79),21
 2025-09-01,Victoria Village (43),22
-2025-09-01,Wellington Place (164),51
+2025-09-01,Wellington Place (164),52
 2025-09-01,West Hill (136),55
 2025-09-01,West Humber-Clairville (1),65
 2025-09-01,West Queen West (162),6
@@ -22266,21 +22266,21 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-09-01,Weston-Pelham Park (91),10
 2025-09-01,Wexford/Maryvale (119),41
 2025-09-01,Willowdale West (37),16
-2025-09-01,Willowridge-Martingrove-Richview (7),18
+2025-09-01,Willowridge-Martingrove-Richview (7),19
 2025-09-01,Woburn North (142),25
 2025-09-01,Woodbine Corridor (64),8
-2025-09-01,Woodbine-Lumsden (60),10
+2025-09-01,Woodbine-Lumsden (60),11
 2025-09-01,Wychwood (94),14
 2025-09-01,Yonge-Bay Corridor (170),40
 2025-09-01,Yonge-Doris (151),17
 2025-09-01,Yonge-Eglinton (100),12
 2025-09-01,Yonge-St.Clair (97),11
 2025-09-01,York University Heights (27),49
-2025-09-01,Yorkdale-Glen Park (31),30
+2025-09-01,Yorkdale-Glen Park (31),31
 2025-10-01,Agincourt North (129),27
 2025-10-01,Agincourt South-Malvern West (128),17
 2025-10-01,Alderwood (20),8
-2025-10-01,Annex (95),55
+2025-10-01,Annex (95),54
 2025-10-01,Avondale (153),11
 2025-10-01,Banbury-Don Mills (42),22
 2025-10-01,Bathurst Manor (34),13
@@ -22293,7 +22293,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,Bendale-Glen Andrew (156),24
 2025-10-01,Birchcliffe-Cliffside (122),21
 2025-10-01,Black Creek (24),23
-2025-10-01,Blake-Jones (69),5
+2025-10-01,Blake-Jones (69),4
 2025-10-01,Briar Hill-Belgravia (108),14
 2025-10-01,Bridle Path-Sunnybrook-York Mills (41),10
 2025-10-01,Broadview North (57),8
@@ -22337,22 +22337,22 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,Harbourfront-CityPlace (165),29
 2025-10-01,Henry Farm (53),9
 2025-10-01,High Park North (88),12
-2025-10-01,High Park-Swansea (87),13
+2025-10-01,High Park-Swansea (87),14
 2025-10-01,Highland Creek (134),10
 2025-10-01,Hillcrest Village (48),19
 2025-10-01,Humber Bay Shores (161),14
 2025-10-01,Humber Heights-Westmount (8),10
-2025-10-01,Humber Summit (21),31
+2025-10-01,Humber Summit (21),32
 2025-10-01,Humbermede (22),23
-2025-10-01,Humewood-Cedarvale (106),8
+2025-10-01,Humewood-Cedarvale (106),9
 2025-10-01,Ionview (125),14
 2025-10-01,Islington (158),13
 2025-10-01,Junction Area (90),13
 2025-10-01,Junction-Wallace Emerson (171),24
 2025-10-01,Keelesdale-Eglinton West (110),8
 2025-10-01,Kennedy Park (124),30
-2025-10-01,Kensington-Chinatown (78),57
-2025-10-01,Kingsview Village-The Westway (6),23
+2025-10-01,Kensington-Chinatown (78),60
+2025-10-01,Kingsview Village-The Westway (6),25
 2025-10-01,Kingsway South (15),9
 2025-10-01,L'Amoreaux West (147),18
 2025-10-01,Lambton Baby Point (114),3
@@ -22367,10 +22367,10 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,Maple Leaf (29),4
 2025-10-01,Markland Wood (12),5
 2025-10-01,Milliken (130),31
-2025-10-01,Mimico-Queensway (160),76
+2025-10-01,Mimico-Queensway (160),77
 2025-10-01,Morningside (135),12
 2025-10-01,Morningside Heights (144),19
-2025-10-01,Moss Park (73),65
+2025-10-01,Moss Park (73),66
 2025-10-01,Mount Dennis (115),5
 2025-10-01,Mount Olive-Silverstone-Jamestown (2),29
 2025-10-01,Mount Pleasant East (99),10
@@ -22381,7 +22381,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,North St.James Town (74),35
 2025-10-01,North Toronto (173),13
 2025-10-01,O'Connor-Parkview (54),22
-2025-10-01,Oakdale-Beverley Heights (154),25
+2025-10-01,Oakdale-Beverley Heights (154),26
 2025-10-01,Oakridge (121),20
 2025-10-01,Oakwood Village (107),24
 2025-10-01,Old East York (58),6
@@ -22391,7 +22391,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,Playter Estates-Danforth (67),22
 2025-10-01,Pleasant View (46),9
 2025-10-01,Princess-Rosethorn (10),4
-2025-10-01,Regent Park (72),10
+2025-10-01,Regent Park (72),11
 2025-10-01,Rexdale-Kipling (4),12
 2025-10-01,Rockcliffe-Smythe (111),29
 2025-10-01,Roncesvalles (86),11
@@ -22414,7 +22414,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,Trinity-Bellwoods (81),19
 2025-10-01,University (79),12
 2025-10-01,Victoria Village (43),23
-2025-10-01,Wellington Place (164),43
+2025-10-01,Wellington Place (164),45
 2025-10-01,West Hill (136),41
 2025-10-01,West Humber-Clairville (1),71
 2025-10-01,West Queen West (162),13
@@ -22434,24 +22434,24 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-10-01,Yonge-Eglinton (100),7
 2025-10-01,Yonge-St.Clair (97),10
 2025-10-01,York University Heights (27),64
-2025-10-01,Yorkdale-Glen Park (31),28
+2025-10-01,Yorkdale-Glen Park (31),29
 2025-11-01,Agincourt North (129),26
 2025-11-01,Agincourt South-Malvern West (128),26
 2025-11-01,Alderwood (20),6
 2025-11-01,Annex (95),60
 2025-11-01,Avondale (153),9
-2025-11-01,Banbury-Don Mills (42),27
+2025-11-01,Banbury-Don Mills (42),26
 2025-11-01,Bathurst Manor (34),11
 2025-11-01,Bay-Cloverhill (169),16
-2025-11-01,Bayview Village (52),14
+2025-11-01,Bayview Village (52),15
 2025-11-01,Bayview Woods-Steeles (49),12
-2025-11-01,Bedford Park-Nortown (39),10
+2025-11-01,Bedford Park-Nortown (39),11
 2025-11-01,Beechborough-Greenbrook (112),8
 2025-11-01,Bendale South (157),10
 2025-11-01,Bendale-Glen Andrew (156),28
 2025-11-01,Birchcliffe-Cliffside (122),31
 2025-11-01,Black Creek (24),32
-2025-11-01,Blake-Jones (69),3
+2025-11-01,Blake-Jones (69),4
 2025-11-01,Briar Hill-Belgravia (108),16
 2025-11-01,Bridle Path-Sunnybrook-York Mills (41),7
 2025-11-01,Broadview North (57),10
@@ -22476,14 +22476,14 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-11-01,East End-Danforth (62),26
 2025-11-01,East L'Amoreaux (148),15
 2025-11-01,East Willowdale (152),10
-2025-11-01,Edenbridge-Humber Valley (9),12
+2025-11-01,Edenbridge-Humber Valley (9),13
 2025-11-01,Eglinton East (138),19
 2025-11-01,Elms-Old Rexdale (5),13
 2025-11-01,Englemount-Lawrence (32),14
 2025-11-01,Eringate-Centennial-West Deane (11),14
 2025-11-01,Etobicoke City Centre (159),52
 2025-11-01,Etobicoke West Mall (13),12
-2025-11-01,Fenside-Parkwoods (150),16
+2025-11-01,Fenside-Parkwoods (150),17
 2025-11-01,Flemingdon Park (44),22
 2025-11-01,Forest Hill North (102),8
 2025-11-01,Forest Hill South (101),11
@@ -22506,40 +22506,40 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-11-01,Ionview (125),4
 2025-11-01,Islington (158),18
 2025-11-01,Junction Area (90),17
-2025-11-01,Junction-Wallace Emerson (171),26
+2025-11-01,Junction-Wallace Emerson (171),27
 2025-11-01,Keelesdale-Eglinton West (110),6
 2025-11-01,Kennedy Park (124),14
-2025-11-01,Kensington-Chinatown (78),45
+2025-11-01,Kensington-Chinatown (78),46
 2025-11-01,Kingsview Village-The Westway (6),9
 2025-11-01,Kingsway South (15),7
 2025-11-01,L'Amoreaux West (147),23
-2025-11-01,Lambton Baby Point (114),4
-2025-11-01,Lansing-Westgate (38),15
+2025-11-01,Lambton Baby Point (114),5
+2025-11-01,Lansing-Westgate (38),16
 2025-11-01,Lawrence Park North (105),8
 2025-11-01,Lawrence Park South (103),13
 2025-11-01,Leaside-Bennington (56),13
 2025-11-01,Little Portugal (84),13
 2025-11-01,Long Branch (19),10
 2025-11-01,Malvern East (146),22
-2025-11-01,Malvern West (145),27
+2025-11-01,Malvern West (145),28
 2025-11-01,Maple Leaf (29),8
 2025-11-01,Markland Wood (12),10
 2025-11-01,Milliken (130),47
 2025-11-01,Mimico-Queensway (160),93
 2025-11-01,Morningside (135),17
-2025-11-01,Morningside Heights (144),38
+2025-11-01,Morningside Heights (144),39
 2025-11-01,Moss Park (73),63
 2025-11-01,Mount Dennis (115),8
 2025-11-01,Mount Olive-Silverstone-Jamestown (2),25
 2025-11-01,Mount Pleasant East (99),13
 2025-11-01,New Toronto (18),9
 2025-11-01,Newtonbrook East (50),14
-2025-11-01,Newtonbrook West (36),22
+2025-11-01,Newtonbrook West (36),23
 2025-11-01,North Riverdale (68),11
 2025-11-01,North St.James Town (74),26
 2025-11-01,North Toronto (173),14
 2025-11-01,O'Connor-Parkview (54),15
-2025-11-01,Oakdale-Beverley Heights (154),43
+2025-11-01,Oakdale-Beverley Heights (154),44
 2025-11-01,Oakridge (121),12
 2025-11-01,Oakwood Village (107),25
 2025-11-01,Old East York (58),7
@@ -22551,7 +22551,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-11-01,Princess-Rosethorn (10),10
 2025-11-01,Regent Park (72),16
 2025-11-01,Rexdale-Kipling (4),7
-2025-11-01,Rockcliffe-Smythe (111),25
+2025-11-01,Rockcliffe-Smythe (111),24
 2025-11-01,Roncesvalles (86),16
 2025-11-01,Rosedale-Moore Park (98),33
 2025-11-01,Runnymede-Bloor West Village (89),16
@@ -22568,7 +22568,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-11-01,Taylor-Massey (61),20
 2025-11-01,The Beaches (63),15
 2025-11-01,Thistletown-Beaumond Heights (3),9
-2025-11-01,Thorncliffe Park (55),19
+2025-11-01,Thorncliffe Park (55),20
 2025-11-01,Trinity-Bellwoods (81),12
 2025-11-01,University (79),17
 2025-11-01,Victoria Village (43),14
@@ -22577,17 +22577,17 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-11-01,West Humber-Clairville (1),87
 2025-11-01,West Queen West (162),9
 2025-11-01,West Rouge (143),12
-2025-11-01,Westminster-Branson (35),13
+2025-11-01,Westminster-Branson (35),14
 2025-11-01,Weston (113),18
 2025-11-01,Weston-Pelham Park (91),5
 2025-11-01,Wexford/Maryvale (119),45
-2025-11-01,Willowdale West (37),12
+2025-11-01,Willowdale West (37),13
 2025-11-01,Willowridge-Martingrove-Richview (7),19
-2025-11-01,Woburn North (142),35
+2025-11-01,Woburn North (142),36
 2025-11-01,Woodbine Corridor (64),10
 2025-11-01,Woodbine-Lumsden (60),6
 2025-11-01,Wychwood (94),16
-2025-11-01,Yonge-Bay Corridor (170),53
+2025-11-01,Yonge-Bay Corridor (170),54
 2025-11-01,Yonge-Doris (151),10
 2025-11-01,Yonge-Eglinton (100),15
 2025-11-01,Yonge-St.Clair (97),11
@@ -22595,50 +22595,50 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-11-01,Yorkdale-Glen Park (31),42
 2025-12-01,Agincourt North (129),23
 2025-12-01,Agincourt South-Malvern West (128),16
-2025-12-01,Alderwood (20),13
+2025-12-01,Alderwood (20),14
 2025-12-01,Annex (95),64
 2025-12-01,Avondale (153),9
 2025-12-01,Banbury-Don Mills (42),24
 2025-12-01,Bathurst Manor (34),7
 2025-12-01,Bay-Cloverhill (169),10
-2025-12-01,Bayview Village (52),13
+2025-12-01,Bayview Village (52),14
 2025-12-01,Bayview Woods-Steeles (49),7
 2025-12-01,Bedford Park-Nortown (39),12
 2025-12-01,Beechborough-Greenbrook (112),4
 2025-12-01,Bendale South (157),10
-2025-12-01,Bendale-Glen Andrew (156),33
+2025-12-01,Bendale-Glen Andrew (156),34
 2025-12-01,Birchcliffe-Cliffside (122),17
 2025-12-01,Black Creek (24),30
 2025-12-01,Blake-Jones (69),7
 2025-12-01,Briar Hill-Belgravia (108),12
 2025-12-01,Bridle Path-Sunnybrook-York Mills (41),7
 2025-12-01,Broadview North (57),15
-2025-12-01,Brookhaven-Amesbury (30),17
+2025-12-01,Brookhaven-Amesbury (30),18
 2025-12-01,Cabbagetown-South St.James Town (71),13
 2025-12-01,Caledonia-Fairbank (109),2
 2025-12-01,Casa Loma (96),7
-2025-12-01,Centennial Scarborough (133),9
+2025-12-01,Centennial Scarborough (133),10
 2025-12-01,Church-Wellesley (167),34
 2025-12-01,Clairlea-Birchmount (120),35
 2025-12-01,Clanton Park (33),20
-2025-12-01,Cliffcrest (123),15
+2025-12-01,Cliffcrest (123),17
 2025-12-01,Corso Italia-Davenport (92),12
 2025-12-01,Danforth (66),10
 2025-12-01,Danforth East York (59),10
 2025-12-01,Don Valley Village (47),22
 2025-12-01,Dorset Park (126),25
-2025-12-01,Dovercourt Village (172),12
+2025-12-01,Dovercourt Village (172),13
 2025-12-01,Downsview (155),23
-2025-12-01,Downtown Yonge East (168),51
+2025-12-01,Downtown Yonge East (168),53
 2025-12-01,Dufferin Grove (83),15
 2025-12-01,East End-Danforth (62),16
 2025-12-01,East L'Amoreaux (148),15
 2025-12-01,East Willowdale (152),14
 2025-12-01,Edenbridge-Humber Valley (9),6
-2025-12-01,Eglinton East (138),20
+2025-12-01,Eglinton East (138),21
 2025-12-01,Elms-Old Rexdale (5),13
 2025-12-01,Englemount-Lawrence (32),20
-2025-12-01,Eringate-Centennial-West Deane (11),13
+2025-12-01,Eringate-Centennial-West Deane (11),14
 2025-12-01,Etobicoke City Centre (159),42
 2025-12-01,Etobicoke West Mall (13),11
 2025-12-01,Fenside-Parkwoods (150),20
@@ -22654,19 +22654,19 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-12-01,Henry Farm (53),8
 2025-12-01,High Park North (88),16
 2025-12-01,High Park-Swansea (87),10
-2025-12-01,Highland Creek (134),9
+2025-12-01,Highland Creek (134),10
 2025-12-01,Hillcrest Village (48),16
 2025-12-01,Humber Bay Shores (161),26
 2025-12-01,Humber Heights-Westmount (8),8
 2025-12-01,Humber Summit (21),18
 2025-12-01,Humbermede (22),20
-2025-12-01,Humewood-Cedarvale (106),8
+2025-12-01,Humewood-Cedarvale (106),9
 2025-12-01,Ionview (125),5
 2025-12-01,Islington (158),23
 2025-12-01,Junction Area (90),18
 2025-12-01,Junction-Wallace Emerson (171),18
 2025-12-01,Keelesdale-Eglinton West (110),5
-2025-12-01,Kennedy Park (124),21
+2025-12-01,Kennedy Park (124),20
 2025-12-01,Kensington-Chinatown (78),31
 2025-12-01,Kingsview Village-The Westway (6),13
 2025-12-01,Kingsway South (15),3
@@ -22674,7 +22674,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-12-01,Lambton Baby Point (114),4
 2025-12-01,Lansing-Westgate (38),13
 2025-12-01,Lawrence Park North (105),9
-2025-12-01,Lawrence Park South (103),8
+2025-12-01,Lawrence Park South (103),9
 2025-12-01,Leaside-Bennington (56),13
 2025-12-01,Little Portugal (84),12
 2025-12-01,Long Branch (19),11
@@ -22684,11 +22684,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-12-01,Markland Wood (12),8
 2025-12-01,Milliken (130),33
 2025-12-01,Mimico-Queensway (160),74
-2025-12-01,Morningside (135),5
+2025-12-01,Morningside (135),6
 2025-12-01,Morningside Heights (144),13
 2025-12-01,Moss Park (73),54
 2025-12-01,Mount Dennis (115),14
-2025-12-01,Mount Olive-Silverstone-Jamestown (2),25
+2025-12-01,Mount Olive-Silverstone-Jamestown (2),26
 2025-12-01,Mount Pleasant East (99),15
 2025-12-01,New Toronto (18),12
 2025-12-01,Newtonbrook East (50),21
@@ -22721,18 +22721,18 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-12-01,St Lawrence-East Bayfront-The Islands (166),34
 2025-12-01,St.Andrew-Windfields (40),15
 2025-12-01,Steeles (116),10
-2025-12-01,Stonegate-Queensway (16),16
+2025-12-01,Stonegate-Queensway (16),17
 2025-12-01,Tam O'Shanter-Sullivan (118),27
 2025-12-01,Taylor-Massey (61),13
 2025-12-01,The Beaches (63),9
-2025-12-01,Thistletown-Beaumond Heights (3),14
+2025-12-01,Thistletown-Beaumond Heights (3),15
 2025-12-01,Thorncliffe Park (55),18
-2025-12-01,Trinity-Bellwoods (81),8
+2025-12-01,Trinity-Bellwoods (81),7
 2025-12-01,University (79),19
 2025-12-01,Victoria Village (43),11
 2025-12-01,Wellington Place (164),32
 2025-12-01,West Hill (136),35
-2025-12-01,West Humber-Clairville (1),85
+2025-12-01,West Humber-Clairville (1),86
 2025-12-01,West Queen West (162),9
 2025-12-01,West Rouge (143),17
 2025-12-01,Westminster-Branson (35),14
@@ -22745,14 +22745,14 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2025-12-01,Woodbine Corridor (64),10
 2025-12-01,Woodbine-Lumsden (60),4
 2025-12-01,Wychwood (94),13
-2025-12-01,Yonge-Bay Corridor (170),56
+2025-12-01,Yonge-Bay Corridor (170),57
 2025-12-01,Yonge-Doris (151),14
 2025-12-01,Yonge-Eglinton (100),13
 2025-12-01,Yonge-St.Clair (97),14
-2025-12-01,York University Heights (27),47
+2025-12-01,York University Heights (27),48
 2025-12-01,Yorkdale-Glen Park (31),44
 2026-01-01,Agincourt North (129),12
-2026-01-01,Agincourt South-Malvern West (128),17
+2026-01-01,Agincourt South-Malvern West (128),20
 2026-01-01,Alderwood (20),7
 2026-01-01,Annex (95),62
 2026-01-01,Avondale (153),7
@@ -22760,13 +22760,13 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-01-01,Bathurst Manor (34),8
 2026-01-01,Bay-Cloverhill (169),17
 2026-01-01,Bayview Village (52),23
-2026-01-01,Bayview Woods-Steeles (49),11
+2026-01-01,Bayview Woods-Steeles (49),12
 2026-01-01,Bedford Park-Nortown (39),17
 2026-01-01,Beechborough-Greenbrook (112),6
 2026-01-01,Bendale South (157),10
-2026-01-01,Bendale-Glen Andrew (156),18
+2026-01-01,Bendale-Glen Andrew (156),19
 2026-01-01,Birchcliffe-Cliffside (122),26
-2026-01-01,Black Creek (24),21
+2026-01-01,Black Creek (24),23
 2026-01-01,Blake-Jones (69),2
 2026-01-01,Briar Hill-Belgravia (108),11
 2026-01-01,Bridle Path-Sunnybrook-York Mills (41),6
@@ -22804,12 +22804,12 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-01-01,Forest Hill North (102),10
 2026-01-01,Forest Hill South (101),6
 2026-01-01,Fort York-Liberty Village (163),13
-2026-01-01,Glenfield-Jane Heights (25),21
+2026-01-01,Glenfield-Jane Heights (25),23
 2026-01-01,Golfdale-Cedarbrae-Woburn (141),18
 2026-01-01,Greenwood-Coxwell (65),16
 2026-01-01,Guildwood (140),5
-2026-01-01,Harbourfront-CityPlace (165),22
-2026-01-01,Henry Farm (53),9
+2026-01-01,Harbourfront-CityPlace (165),24
+2026-01-01,Henry Farm (53),11
 2026-01-01,High Park North (88),19
 2026-01-01,High Park-Swansea (87),12
 2026-01-01,Highland Creek (134),3
@@ -22826,37 +22826,37 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-01-01,Keelesdale-Eglinton West (110),7
 2026-01-01,Kennedy Park (124),16
 2026-01-01,Kensington-Chinatown (78),50
-2026-01-01,Kingsview Village-The Westway (6),23
+2026-01-01,Kingsview Village-The Westway (6),24
 2026-01-01,Kingsway South (15),7
-2026-01-01,L'Amoreaux West (147),16
+2026-01-01,L'Amoreaux West (147),17
 2026-01-01,Lambton Baby Point (114),5
 2026-01-01,Lansing-Westgate (38),8
 2026-01-01,Lawrence Park North (105),6
 2026-01-01,Lawrence Park South (103),13
 2026-01-01,Leaside-Bennington (56),16
-2026-01-01,Little Portugal (84),13
+2026-01-01,Little Portugal (84),14
 2026-01-01,Long Branch (19),6
-2026-01-01,Malvern East (146),16
+2026-01-01,Malvern East (146),18
 2026-01-01,Malvern West (145),11
 2026-01-01,Maple Leaf (29),4
 2026-01-01,Markland Wood (12),8
-2026-01-01,Milliken (130),16
+2026-01-01,Milliken (130),17
 2026-01-01,Mimico-Queensway (160),95
 2026-01-01,Morningside (135),15
 2026-01-01,Morningside Heights (144),26
-2026-01-01,Moss Park (73),76
+2026-01-01,Moss Park (73),77
 2026-01-01,Mount Dennis (115),14
-2026-01-01,Mount Olive-Silverstone-Jamestown (2),29
+2026-01-01,Mount Olive-Silverstone-Jamestown (2),30
 2026-01-01,Mount Pleasant East (99),7
 2026-01-01,New Toronto (18),18
 2026-01-01,Newtonbrook East (50),14
-2026-01-01,Newtonbrook West (36),20
+2026-01-01,Newtonbrook West (36),21
 2026-01-01,North Riverdale (68),9
 2026-01-01,North St.James Town (74),28
 2026-01-01,North Toronto (173),14
 2026-01-01,O'Connor-Parkview (54),11
-2026-01-01,Oakdale-Beverley Heights (154),46
-2026-01-01,Oakridge (121),17
+2026-01-01,Oakdale-Beverley Heights (154),47
+2026-01-01,Oakridge (121),18
 2026-01-01,Oakwood Village (107),8
 2026-01-01,Old East York (58),7
 2026-01-01,Palmerston-Little Italy (80),3
@@ -22864,7 +22864,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-01-01,Pelmo Park-Humberlea (23),11
 2026-01-01,Playter Estates-Danforth (67),10
 2026-01-01,Pleasant View (46),6
-2026-01-01,Princess-Rosethorn (10),9
+2026-01-01,Princess-Rosethorn (10),10
 2026-01-01,Regent Park (72),12
 2026-01-01,Rexdale-Kipling (4),8
 2026-01-01,Rockcliffe-Smythe (111),12
@@ -22872,11 +22872,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-01-01,Rosedale-Moore Park (98),35
 2026-01-01,Runnymede-Bloor West Village (89),5
 2026-01-01,Rustic (28),5
-2026-01-01,Scarborough Village (139),22
-2026-01-01,South Eglinton-Davisville (174),8
+2026-01-01,Scarborough Village (139),23
+2026-01-01,South Eglinton-Davisville (174),9
 2026-01-01,South Parkdale (85),30
 2026-01-01,South Riverdale (70),33
-2026-01-01,St Lawrence-East Bayfront-The Islands (166),44
+2026-01-01,St Lawrence-East Bayfront-The Islands (166),46
 2026-01-01,St.Andrew-Windfields (40),10
 2026-01-01,Steeles (116),10
 2026-01-01,Stonegate-Queensway (16),14
@@ -22884,23 +22884,23 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-01-01,Taylor-Massey (61),14
 2026-01-01,The Beaches (63),10
 2026-01-01,Thistletown-Beaumond Heights (3),7
-2026-01-01,Thorncliffe Park (55),20
+2026-01-01,Thorncliffe Park (55),22
 2026-01-01,Trinity-Bellwoods (81),20
 2026-01-01,University (79),19
 2026-01-01,Victoria Village (43),11
 2026-01-01,Wellington Place (164),36
-2026-01-01,West Hill (136),30
-2026-01-01,West Humber-Clairville (1),74
+2026-01-01,West Hill (136),31
+2026-01-01,West Humber-Clairville (1),76
 2026-01-01,West Queen West (162),6
 2026-01-01,West Rouge (143),12
 2026-01-01,Westminster-Branson (35),20
-2026-01-01,Weston (113),14
+2026-01-01,Weston (113),15
 2026-01-01,Weston-Pelham Park (91),10
 2026-01-01,Wexford/Maryvale (119),31
-2026-01-01,Willowdale West (37),14
-2026-01-01,Willowridge-Martingrove-Richview (7),15
-2026-01-01,Woburn North (142),32
-2026-01-01,Woodbine Corridor (64),9
+2026-01-01,Willowdale West (37),13
+2026-01-01,Willowridge-Martingrove-Richview (7),17
+2026-01-01,Woburn North (142),33
+2026-01-01,Woodbine Corridor (64),10
 2026-01-01,Woodbine-Lumsden (60),6
 2026-01-01,Wychwood (94),12
 2026-01-01,Yonge-Bay Corridor (170),54
@@ -22912,9 +22912,9 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Agincourt North (129),10
 2026-02-01,Agincourt South-Malvern West (128),17
 2026-02-01,Alderwood (20),6
-2026-02-01,Annex (95),45
+2026-02-01,Annex (95),46
 2026-02-01,Avondale (153),8
-2026-02-01,Banbury-Don Mills (42),16
+2026-02-01,Banbury-Don Mills (42),17
 2026-02-01,Bathurst Manor (34),10
 2026-02-01,Bay-Cloverhill (169),11
 2026-02-01,Bayview Village (52),16
@@ -22922,17 +22922,17 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Bedford Park-Nortown (39),14
 2026-02-01,Beechborough-Greenbrook (112),11
 2026-02-01,Bendale South (157),6
-2026-02-01,Bendale-Glen Andrew (156),21
-2026-02-01,Birchcliffe-Cliffside (122),25
+2026-02-01,Bendale-Glen Andrew (156),22
+2026-02-01,Birchcliffe-Cliffside (122),26
 2026-02-01,Black Creek (24),33
 2026-02-01,Blake-Jones (69),1
 2026-02-01,Briar Hill-Belgravia (108),12
 2026-02-01,Bridle Path-Sunnybrook-York Mills (41),6
 2026-02-01,Broadview North (57),5
-2026-02-01,Brookhaven-Amesbury (30),13
+2026-02-01,Brookhaven-Amesbury (30),14
 2026-02-01,Cabbagetown-South St.James Town (71),13
 2026-02-01,Caledonia-Fairbank (109),4
-2026-02-01,Casa Loma (96),8
+2026-02-01,Casa Loma (96),9
 2026-02-01,Centennial Scarborough (133),7
 2026-02-01,Church-Wellesley (167),31
 2026-02-01,Clairlea-Birchmount (120),52
@@ -22943,17 +22943,17 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Danforth East York (59),7
 2026-02-01,Don Valley Village (47),17
 2026-02-01,Dorset Park (126),19
-2026-02-01,Dovercourt Village (172),4
+2026-02-01,Dovercourt Village (172),5
 2026-02-01,Downsview (155),14
-2026-02-01,Downtown Yonge East (168),40
+2026-02-01,Downtown Yonge East (168),41
 2026-02-01,Dufferin Grove (83),14
-2026-02-01,East End-Danforth (62),20
-2026-02-01,East L'Amoreaux (148),15
-2026-02-01,East Willowdale (152),13
+2026-02-01,East End-Danforth (62),21
+2026-02-01,East L'Amoreaux (148),16
+2026-02-01,East Willowdale (152),14
 2026-02-01,Edenbridge-Humber Valley (9),13
 2026-02-01,Eglinton East (138),32
 2026-02-01,Elms-Old Rexdale (5),17
-2026-02-01,Englemount-Lawrence (32),12
+2026-02-01,Englemount-Lawrence (32),13
 2026-02-01,Eringate-Centennial-West Deane (11),8
 2026-02-01,Etobicoke City Centre (159),45
 2026-02-01,Etobicoke West Mall (13),6
@@ -22963,7 +22963,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Forest Hill South (101),5
 2026-02-01,Fort York-Liberty Village (163),14
 2026-02-01,Glenfield-Jane Heights (25),29
-2026-02-01,Golfdale-Cedarbrae-Woburn (141),19
+2026-02-01,Golfdale-Cedarbrae-Woburn (141),20
 2026-02-01,Greenwood-Coxwell (65),10
 2026-02-01,Guildwood (140),5
 2026-02-01,Harbourfront-CityPlace (165),14
@@ -22972,23 +22972,23 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,High Park-Swansea (87),18
 2026-02-01,Highland Creek (134),12
 2026-02-01,Hillcrest Village (48),11
-2026-02-01,Humber Bay Shores (161),17
+2026-02-01,Humber Bay Shores (161),18
 2026-02-01,Humber Heights-Westmount (8),8
 2026-02-01,Humber Summit (21),11
 2026-02-01,Humbermede (22),19
 2026-02-01,Humewood-Cedarvale (106),5
-2026-02-01,Ionview (125),13
+2026-02-01,Ionview (125),14
 2026-02-01,Islington (158),20
-2026-02-01,Junction Area (90),20
+2026-02-01,Junction Area (90),21
 2026-02-01,Junction-Wallace Emerson (171),18
-2026-02-01,Keelesdale-Eglinton West (110),8
+2026-02-01,Keelesdale-Eglinton West (110),9
 2026-02-01,Kennedy Park (124),25
-2026-02-01,Kensington-Chinatown (78),59
+2026-02-01,Kensington-Chinatown (78),60
 2026-02-01,Kingsview Village-The Westway (6),26
 2026-02-01,Kingsway South (15),8
 2026-02-01,L'Amoreaux West (147),13
 2026-02-01,Lambton Baby Point (114),3
-2026-02-01,Lansing-Westgate (38),10
+2026-02-01,Lansing-Westgate (38),11
 2026-02-01,Lawrence Park North (105),9
 2026-02-01,Lawrence Park South (103),12
 2026-02-01,Leaside-Bennington (56),16
@@ -23002,21 +23002,21 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Mimico-Queensway (160),71
 2026-02-01,Morningside (135),11
 2026-02-01,Morningside Heights (144),22
-2026-02-01,Moss Park (73),63
+2026-02-01,Moss Park (73),64
 2026-02-01,Mount Dennis (115),5
 2026-02-01,Mount Olive-Silverstone-Jamestown (2),29
 2026-02-01,Mount Pleasant East (99),11
 2026-02-01,New Toronto (18),14
 2026-02-01,Newtonbrook East (50),15
 2026-02-01,Newtonbrook West (36),42
-2026-02-01,North Riverdale (68),8
+2026-02-01,North Riverdale (68),7
 2026-02-01,North St.James Town (74),29
-2026-02-01,North Toronto (173),16
+2026-02-01,North Toronto (173),17
 2026-02-01,O'Connor-Parkview (54),13
 2026-02-01,Oakdale-Beverley Heights (154),18
 2026-02-01,Oakridge (121),15
-2026-02-01,Oakwood Village (107),11
-2026-02-01,Old East York (58),4
+2026-02-01,Oakwood Village (107),12
+2026-02-01,Old East York (58),5
 2026-02-01,Palmerston-Little Italy (80),9
 2026-02-01,Parkwoods-O'Connor Hills (149),9
 2026-02-01,Pelmo Park-Humberlea (23),13
@@ -23032,13 +23032,13 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Rustic (28),4
 2026-02-01,Scarborough Village (139),16
 2026-02-01,South Eglinton-Davisville (174),11
-2026-02-01,South Parkdale (85),32
+2026-02-01,South Parkdale (85),33
 2026-02-01,South Riverdale (70),30
 2026-02-01,St Lawrence-East Bayfront-The Islands (166),44
 2026-02-01,St.Andrew-Windfields (40),8
 2026-02-01,Steeles (116),4
-2026-02-01,Stonegate-Queensway (16),20
-2026-02-01,Tam O'Shanter-Sullivan (118),14
+2026-02-01,Stonegate-Queensway (16),19
+2026-02-01,Tam O'Shanter-Sullivan (118),15
 2026-02-01,Taylor-Massey (61),16
 2026-02-01,The Beaches (63),17
 2026-02-01,Thistletown-Beaumond Heights (3),9
@@ -23049,12 +23049,12 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Wellington Place (164),34
 2026-02-01,West Hill (136),40
 2026-02-01,West Humber-Clairville (1),57
-2026-02-01,West Queen West (162),6
+2026-02-01,West Queen West (162),7
 2026-02-01,West Rouge (143),15
 2026-02-01,Westminster-Branson (35),8
 2026-02-01,Weston (113),30
 2026-02-01,Weston-Pelham Park (91),5
-2026-02-01,Wexford/Maryvale (119),41
+2026-02-01,Wexford/Maryvale (119),40
 2026-02-01,Willowdale West (37),12
 2026-02-01,Willowridge-Martingrove-Richview (7),16
 2026-02-01,Woburn North (142),30
@@ -23066,7 +23066,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-02-01,Yonge-Eglinton (100),15
 2026-02-01,Yonge-St.Clair (97),2
 2026-02-01,York University Heights (27),52
-2026-02-01,Yorkdale-Glen Park (31),21
+2026-02-01,Yorkdale-Glen Park (31),23
 2026-03-01,Agincourt North (129),23
 2026-03-01,Agincourt South-Malvern West (128),26
 2026-03-01,Alderwood (20),5
@@ -23087,12 +23087,12 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Briar Hill-Belgravia (108),10
 2026-03-01,Bridle Path-Sunnybrook-York Mills (41),6
 2026-03-01,Broadview North (57),7
-2026-03-01,Brookhaven-Amesbury (30),16
+2026-03-01,Brookhaven-Amesbury (30),17
 2026-03-01,Cabbagetown-South St.James Town (71),13
 2026-03-01,Caledonia-Fairbank (109),6
 2026-03-01,Casa Loma (96),5
 2026-03-01,Centennial Scarborough (133),9
-2026-03-01,Church-Wellesley (167),44
+2026-03-01,Church-Wellesley (167),45
 2026-03-01,Clairlea-Birchmount (120),30
 2026-03-01,Clanton Park (33),12
 2026-03-01,Cliffcrest (123),18
@@ -23113,15 +23113,15 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Elms-Old Rexdale (5),10
 2026-03-01,Englemount-Lawrence (32),12
 2026-03-01,Eringate-Centennial-West Deane (11),20
-2026-03-01,Etobicoke City Centre (159),43
+2026-03-01,Etobicoke City Centre (159),44
 2026-03-01,Etobicoke West Mall (13),10
 2026-03-01,Fenside-Parkwoods (150),8
 2026-03-01,Flemingdon Park (44),22
 2026-03-01,Forest Hill North (102),9
-2026-03-01,Forest Hill South (101),7
+2026-03-01,Forest Hill South (101),8
 2026-03-01,Fort York-Liberty Village (163),17
 2026-03-01,Glenfield-Jane Heights (25),30
-2026-03-01,Golfdale-Cedarbrae-Woburn (141),33
+2026-03-01,Golfdale-Cedarbrae-Woburn (141),34
 2026-03-01,Greenwood-Coxwell (65),14
 2026-03-01,Guildwood (140),2
 2026-03-01,Harbourfront-CityPlace (165),29
@@ -23131,7 +23131,7 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Highland Creek (134),15
 2026-03-01,Hillcrest Village (48),13
 2026-03-01,Humber Bay Shores (161),21
-2026-03-01,Humber Heights-Westmount (8),5
+2026-03-01,Humber Heights-Westmount (8),6
 2026-03-01,Humber Summit (21),28
 2026-03-01,Humbermede (22),23
 2026-03-01,Humewood-Cedarvale (106),8
@@ -23141,16 +23141,16 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Junction-Wallace Emerson (171),20
 2026-03-01,Keelesdale-Eglinton West (110),8
 2026-03-01,Kennedy Park (124),25
-2026-03-01,Kensington-Chinatown (78),54
+2026-03-01,Kensington-Chinatown (78),55
 2026-03-01,Kingsview Village-The Westway (6),26
 2026-03-01,Kingsway South (15),6
 2026-03-01,L'Amoreaux West (147),20
 2026-03-01,Lambton Baby Point (114),3
-2026-03-01,Lansing-Westgate (38),15
+2026-03-01,Lansing-Westgate (38),16
 2026-03-01,Lawrence Park North (105),8
 2026-03-01,Lawrence Park South (103),9
 2026-03-01,Leaside-Bennington (56),7
-2026-03-01,Little Portugal (84),11
+2026-03-01,Little Portugal (84),10
 2026-03-01,Long Branch (19),11
 2026-03-01,Malvern East (146),24
 2026-03-01,Malvern West (145),22
@@ -23158,18 +23158,18 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Markland Wood (12),4
 2026-03-01,Milliken (130),24
 2026-03-01,Mimico-Queensway (160),85
-2026-03-01,Morningside (135),13
+2026-03-01,Morningside (135),14
 2026-03-01,Morningside Heights (144),27
-2026-03-01,Moss Park (73),55
+2026-03-01,Moss Park (73),56
 2026-03-01,Mount Dennis (115),15
-2026-03-01,Mount Olive-Silverstone-Jamestown (2),28
+2026-03-01,Mount Olive-Silverstone-Jamestown (2),27
 2026-03-01,Mount Pleasant East (99),11
 2026-03-01,New Toronto (18),24
 2026-03-01,Newtonbrook East (50),8
-2026-03-01,Newtonbrook West (36),39
+2026-03-01,Newtonbrook West (36),40
 2026-03-01,North Riverdale (68),6
 2026-03-01,North St.James Town (74),27
-2026-03-01,North Toronto (173),11
+2026-03-01,North Toronto (173),12
 2026-03-01,O'Connor-Parkview (54),14
 2026-03-01,Oakdale-Beverley Heights (154),34
 2026-03-01,Oakridge (121),19
@@ -23189,8 +23189,8 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Runnymede-Bloor West Village (89),8
 2026-03-01,Rustic (28),8
 2026-03-01,Scarborough Village (139),18
-2026-03-01,South Eglinton-Davisville (174),11
-2026-03-01,South Parkdale (85),29
+2026-03-01,South Eglinton-Davisville (174),12
+2026-03-01,South Parkdale (85),30
 2026-03-01,South Riverdale (70),24
 2026-03-01,St Lawrence-East Bayfront-The Islands (166),45
 2026-03-01,St.Andrew-Windfields (40),5
@@ -23204,9 +23204,9 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Trinity-Bellwoods (81),15
 2026-03-01,University (79),30
 2026-03-01,Victoria Village (43),12
-2026-03-01,Wellington Place (164),45
-2026-03-01,West Hill (136),44
-2026-03-01,West Humber-Clairville (1),82
+2026-03-01,Wellington Place (164),46
+2026-03-01,West Hill (136),45
+2026-03-01,West Humber-Clairville (1),83
 2026-03-01,West Queen West (162),13
 2026-03-01,West Rouge (143),14
 2026-03-01,Westminster-Branson (35),16
@@ -23214,23 +23214,23 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-03-01,Weston-Pelham Park (91),12
 2026-03-01,Wexford/Maryvale (119),61
 2026-03-01,Willowdale West (37),13
-2026-03-01,Willowridge-Martingrove-Richview (7),21
-2026-03-01,Woburn North (142),33
+2026-03-01,Willowridge-Martingrove-Richview (7),22
+2026-03-01,Woburn North (142),34
 2026-03-01,Woodbine Corridor (64),11
 2026-03-01,Woodbine-Lumsden (60),5
 2026-03-01,Wychwood (94),11
-2026-03-01,Yonge-Bay Corridor (170),75
+2026-03-01,Yonge-Bay Corridor (170),76
 2026-03-01,Yonge-Doris (151),10
 2026-03-01,Yonge-Eglinton (100),12
 2026-03-01,Yonge-St.Clair (97),10
-2026-03-01,York University Heights (27),74
-2026-03-01,Yorkdale-Glen Park (31),31
+2026-03-01,York University Heights (27),75
+2026-03-01,Yorkdale-Glen Park (31),32
 2026-04-01,Agincourt North (129),25
 2026-04-01,Agincourt South-Malvern West (128),34
 2026-04-01,Alderwood (20),7
-2026-04-01,Annex (95),53
+2026-04-01,Annex (95),54
 2026-04-01,Avondale (153),7
-2026-04-01,Banbury-Don Mills (42),14
+2026-04-01,Banbury-Don Mills (42),15
 2026-04-01,Bathurst Manor (34),13
 2026-04-01,Bay-Cloverhill (169),14
 2026-04-01,Bayview Village (52),11
@@ -23238,67 +23238,67 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-04-01,Bedford Park-Nortown (39),16
 2026-04-01,Beechborough-Greenbrook (112),13
 2026-04-01,Bendale South (157),14
-2026-04-01,Bendale-Glen Andrew (156),28
-2026-04-01,Birchcliffe-Cliffside (122),18
-2026-04-01,Black Creek (24),21
+2026-04-01,Bendale-Glen Andrew (156),27
+2026-04-01,Birchcliffe-Cliffside (122),20
+2026-04-01,Black Creek (24),20
 2026-04-01,Blake-Jones (69),6
-2026-04-01,Briar Hill-Belgravia (108),17
+2026-04-01,Briar Hill-Belgravia (108),18
 2026-04-01,Bridle Path-Sunnybrook-York Mills (41),6
-2026-04-01,Broadview North (57),7
+2026-04-01,Broadview North (57),6
 2026-04-01,Brookhaven-Amesbury (30),17
 2026-04-01,Cabbagetown-South St.James Town (71),21
 2026-04-01,Caledonia-Fairbank (109),5
 2026-04-01,Casa Loma (96),6
 2026-04-01,Centennial Scarborough (133),5
-2026-04-01,Church-Wellesley (167),41
+2026-04-01,Church-Wellesley (167),42
 2026-04-01,Clairlea-Birchmount (120),43
 2026-04-01,Clanton Park (33),12
 2026-04-01,Cliffcrest (123),17
-2026-04-01,Corso Italia-Davenport (92),9
+2026-04-01,Corso Italia-Davenport (92),10
 2026-04-01,Danforth (66),18
 2026-04-01,Danforth East York (59),9
 2026-04-01,Don Valley Village (47),24
 2026-04-01,Dorset Park (126),21
-2026-04-01,Dovercourt Village (172),8
-2026-04-01,Downsview (155),26
+2026-04-01,Dovercourt Village (172),9
+2026-04-01,Downsview (155),27
 2026-04-01,Downtown Yonge East (168),48
 2026-04-01,Dufferin Grove (83),11
-2026-04-01,East End-Danforth (62),29
+2026-04-01,East End-Danforth (62),30
 2026-04-01,East L'Amoreaux (148),15
-2026-04-01,East Willowdale (152),10
+2026-04-01,East Willowdale (152),11
 2026-04-01,Edenbridge-Humber Valley (9),7
-2026-04-01,Eglinton East (138),14
+2026-04-01,Eglinton East (138),15
 2026-04-01,Elms-Old Rexdale (5),11
 2026-04-01,Englemount-Lawrence (32),10
 2026-04-01,Eringate-Centennial-West Deane (11),18
 2026-04-01,Etobicoke City Centre (159),35
 2026-04-01,Etobicoke West Mall (13),6
-2026-04-01,Fenside-Parkwoods (150),13
+2026-04-01,Fenside-Parkwoods (150),14
 2026-04-01,Flemingdon Park (44),21
-2026-04-01,Forest Hill North (102),3
+2026-04-01,Forest Hill North (102),2
 2026-04-01,Forest Hill South (101),4
 2026-04-01,Fort York-Liberty Village (163),13
-2026-04-01,Glenfield-Jane Heights (25),35
-2026-04-01,Golfdale-Cedarbrae-Woburn (141),25
+2026-04-01,Glenfield-Jane Heights (25),34
+2026-04-01,Golfdale-Cedarbrae-Woburn (141),26
 2026-04-01,Greenwood-Coxwell (65),6
-2026-04-01,Guildwood (140),5
-2026-04-01,Harbourfront-CityPlace (165),23
-2026-04-01,Henry Farm (53),13
+2026-04-01,Guildwood (140),6
+2026-04-01,Harbourfront-CityPlace (165),22
+2026-04-01,Henry Farm (53),15
 2026-04-01,High Park North (88),30
 2026-04-01,High Park-Swansea (87),15
 2026-04-01,Highland Creek (134),12
 2026-04-01,Hillcrest Village (48),11
-2026-04-01,Humber Bay Shores (161),16
+2026-04-01,Humber Bay Shores (161),18
 2026-04-01,Humber Heights-Westmount (8),3
 2026-04-01,Humber Summit (21),26
-2026-04-01,Humbermede (22),24
-2026-04-01,Humewood-Cedarvale (106),9
-2026-04-01,Ionview (125),12
-2026-04-01,Islington (158),18
-2026-04-01,Junction Area (90),15
+2026-04-01,Humbermede (22),25
+2026-04-01,Humewood-Cedarvale (106),11
+2026-04-01,Ionview (125),13
+2026-04-01,Islington (158),19
+2026-04-01,Junction Area (90),16
 2026-04-01,Junction-Wallace Emerson (171),29
 2026-04-01,Keelesdale-Eglinton West (110),8
-2026-04-01,Kennedy Park (124),25
+2026-04-01,Kennedy Park (124),27
 2026-04-01,Kensington-Chinatown (78),41
 2026-04-01,Kingsview Village-The Westway (6),25
 2026-04-01,Kingsway South (15),5
@@ -23306,9 +23306,9 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-04-01,Lambton Baby Point (114),5
 2026-04-01,Lansing-Westgate (38),7
 2026-04-01,Lawrence Park North (105),7
-2026-04-01,Lawrence Park South (103),9
+2026-04-01,Lawrence Park South (103),10
 2026-04-01,Leaside-Bennington (56),10
-2026-04-01,Little Portugal (84),19
+2026-04-01,Little Portugal (84),20
 2026-04-01,Long Branch (19),7
 2026-04-01,Malvern East (146),13
 2026-04-01,Malvern West (145),17
@@ -23318,11 +23318,11 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-04-01,Mimico-Queensway (160),77
 2026-04-01,Morningside (135),15
 2026-04-01,Morningside Heights (144),27
-2026-04-01,Moss Park (73),54
-2026-04-01,Mount Dennis (115),15
+2026-04-01,Moss Park (73),55
+2026-04-01,Mount Dennis (115),14
 2026-04-01,Mount Olive-Silverstone-Jamestown (2),47
 2026-04-01,Mount Pleasant East (99),4
-2026-04-01,New Toronto (18),10
+2026-04-01,New Toronto (18),9
 2026-04-01,Newtonbrook East (50),11
 2026-04-01,Newtonbrook West (36),35
 2026-04-01,North Riverdale (68),13
@@ -23335,36 +23335,36 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-04-01,Old East York (58),7
 2026-04-01,Palmerston-Little Italy (80),14
 2026-04-01,Parkwoods-O'Connor Hills (149),9
-2026-04-01,Pelmo Park-Humberlea (23),15
+2026-04-01,Pelmo Park-Humberlea (23),14
 2026-04-01,Playter Estates-Danforth (67),7
 2026-04-01,Pleasant View (46),8
 2026-04-01,Princess-Rosethorn (10),7
 2026-04-01,Regent Park (72),18
 2026-04-01,Rexdale-Kipling (4),12
 2026-04-01,Rockcliffe-Smythe (111),14
-2026-04-01,Roncesvalles (86),11
+2026-04-01,Roncesvalles (86),12
 2026-04-01,Rosedale-Moore Park (98),19
 2026-04-01,Runnymede-Bloor West Village (89),12
 2026-04-01,Rustic (28),12
 2026-04-01,Scarborough Village (139),13
 2026-04-01,South Eglinton-Davisville (174),13
-2026-04-01,South Parkdale (85),24
-2026-04-01,South Riverdale (70),34
-2026-04-01,St Lawrence-East Bayfront-The Islands (166),43
+2026-04-01,South Parkdale (85),25
+2026-04-01,South Riverdale (70),35
+2026-04-01,St Lawrence-East Bayfront-The Islands (166),44
 2026-04-01,St.Andrew-Windfields (40),13
-2026-04-01,Steeles (116),20
-2026-04-01,Stonegate-Queensway (16),23
+2026-04-01,Steeles (116),21
+2026-04-01,Stonegate-Queensway (16),24
 2026-04-01,Tam O'Shanter-Sullivan (118),20
 2026-04-01,Taylor-Massey (61),10
 2026-04-01,The Beaches (63),29
 2026-04-01,Thistletown-Beaumond Heights (3),6
 2026-04-01,Thorncliffe Park (55),20
-2026-04-01,Trinity-Bellwoods (81),19
-2026-04-01,University (79),16
-2026-04-01,Victoria Village (43),13
+2026-04-01,Trinity-Bellwoods (81),20
+2026-04-01,University (79),17
+2026-04-01,Victoria Village (43),14
 2026-04-01,Wellington Place (164),56
 2026-04-01,West Hill (136),45
-2026-04-01,West Humber-Clairville (1),89
+2026-04-01,West Humber-Clairville (1),91
 2026-04-01,West Queen West (162),11
 2026-04-01,West Rouge (143),9
 2026-04-01,Westminster-Branson (35),13
@@ -23372,53 +23372,53 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-04-01,Weston-Pelham Park (91),12
 2026-04-01,Wexford/Maryvale (119),44
 2026-04-01,Willowdale West (37),16
-2026-04-01,Willowridge-Martingrove-Richview (7),28
+2026-04-01,Willowridge-Martingrove-Richview (7),29
 2026-04-01,Woburn North (142),29
 2026-04-01,Woodbine Corridor (64),16
 2026-04-01,Woodbine-Lumsden (60),6
 2026-04-01,Wychwood (94),7
-2026-04-01,Yonge-Bay Corridor (170),65
+2026-04-01,Yonge-Bay Corridor (170),66
 2026-04-01,Yonge-Doris (151),6
 2026-04-01,Yonge-Eglinton (100),15
 2026-04-01,Yonge-St.Clair (97),6
-2026-04-01,York University Heights (27),57
-2026-04-01,Yorkdale-Glen Park (31),27
+2026-04-01,York University Heights (27),59
+2026-04-01,Yorkdale-Glen Park (31),29
 2026-05-01,Agincourt North (129),11
 2026-05-01,Agincourt South-Malvern West (128),23
 2026-05-01,Alderwood (20),4
 2026-05-01,Annex (95),55
 2026-05-01,Avondale (153),5
-2026-05-01,Banbury-Don Mills (42),25
-2026-05-01,Bathurst Manor (34),14
+2026-05-01,Banbury-Don Mills (42),24
+2026-05-01,Bathurst Manor (34),15
 2026-05-01,Bay-Cloverhill (169),20
 2026-05-01,Bayview Village (52),19
 2026-05-01,Bayview Woods-Steeles (49),8
 2026-05-01,Bedford Park-Nortown (39),14
 2026-05-01,Beechborough-Greenbrook (112),9
-2026-05-01,Bendale South (157),13
-2026-05-01,Bendale-Glen Andrew (156),23
+2026-05-01,Bendale South (157),15
+2026-05-01,Bendale-Glen Andrew (156),24
 2026-05-01,Birchcliffe-Cliffside (122),16
 2026-05-01,Black Creek (24),36
 2026-05-01,Blake-Jones (69),7
 2026-05-01,Briar Hill-Belgravia (108),17
 2026-05-01,Bridle Path-Sunnybrook-York Mills (41),7
 2026-05-01,Broadview North (57),4
-2026-05-01,Brookhaven-Amesbury (30),18
+2026-05-01,Brookhaven-Amesbury (30),19
 2026-05-01,Cabbagetown-South St.James Town (71),10
-2026-05-01,Caledonia-Fairbank (109),8
+2026-05-01,Caledonia-Fairbank (109),9
 2026-05-01,Casa Loma (96),9
 2026-05-01,Centennial Scarborough (133),5
 2026-05-01,Church-Wellesley (167),30
-2026-05-01,Clairlea-Birchmount (120),42
+2026-05-01,Clairlea-Birchmount (120),45
 2026-05-01,Clanton Park (33),19
 2026-05-01,Cliffcrest (123),22
 2026-05-01,Corso Italia-Davenport (92),11
 2026-05-01,Danforth (66),14
 2026-05-01,Danforth East York (59),8
-2026-05-01,Don Valley Village (47),19
-2026-05-01,Dorset Park (126),32
-2026-05-01,Dovercourt Village (172),31
-2026-05-01,Downsview (155),22
+2026-05-01,Don Valley Village (47),20
+2026-05-01,Dorset Park (126),33
+2026-05-01,Dovercourt Village (172),30
+2026-05-01,Downsview (155),23
 2026-05-01,Downtown Yonge East (168),48
 2026-05-01,Dufferin Grove (83),20
 2026-05-01,East End-Danforth (62),30
@@ -23426,276 +23426,750 @@ OCC_DATE,NEIGHBOURHOOD_158,crime_count
 2026-05-01,East Willowdale (152),9
 2026-05-01,Edenbridge-Humber Valley (9),9
 2026-05-01,Eglinton East (138),28
-2026-05-01,Elms-Old Rexdale (5),12
+2026-05-01,Elms-Old Rexdale (5),13
 2026-05-01,Englemount-Lawrence (32),16
 2026-05-01,Eringate-Centennial-West Deane (11),12
-2026-05-01,Etobicoke City Centre (159),56
+2026-05-01,Etobicoke City Centre (159),57
 2026-05-01,Etobicoke West Mall (13),11
 2026-05-01,Fenside-Parkwoods (150),16
 2026-05-01,Flemingdon Park (44),17
 2026-05-01,Forest Hill North (102),16
-2026-05-01,Forest Hill South (101),2
+2026-05-01,Forest Hill South (101),3
 2026-05-01,Fort York-Liberty Village (163),15
-2026-05-01,Glenfield-Jane Heights (25),44
+2026-05-01,Glenfield-Jane Heights (25),46
 2026-05-01,Golfdale-Cedarbrae-Woburn (141),26
 2026-05-01,Greenwood-Coxwell (65),15
 2026-05-01,Guildwood (140),3
 2026-05-01,Harbourfront-CityPlace (165),36
 2026-05-01,Henry Farm (53),14
-2026-05-01,High Park North (88),19
-2026-05-01,High Park-Swansea (87),24
+2026-05-01,High Park North (88),20
+2026-05-01,High Park-Swansea (87),23
 2026-05-01,Highland Creek (134),8
-2026-05-01,Hillcrest Village (48),11
+2026-05-01,Hillcrest Village (48),13
 2026-05-01,Humber Bay Shores (161),10
-2026-05-01,Humber Heights-Westmount (8),6
+2026-05-01,Humber Heights-Westmount (8),8
 2026-05-01,Humber Summit (21),20
 2026-05-01,Humbermede (22),17
 2026-05-01,Humewood-Cedarvale (106),11
 2026-05-01,Ionview (125),13
-2026-05-01,Islington (158),13
+2026-05-01,Islington (158),14
 2026-05-01,Junction Area (90),14
 2026-05-01,Junction-Wallace Emerson (171),23
-2026-05-01,Keelesdale-Eglinton West (110),14
+2026-05-01,Keelesdale-Eglinton West (110),15
 2026-05-01,Kennedy Park (124),28
-2026-05-01,Kensington-Chinatown (78),60
-2026-05-01,Kingsview Village-The Westway (6),27
-2026-05-01,Kingsway South (15),6
+2026-05-01,Kensington-Chinatown (78),61
+2026-05-01,Kingsview Village-The Westway (6),28
+2026-05-01,Kingsway South (15),7
 2026-05-01,L'Amoreaux West (147),12
 2026-05-01,Lambton Baby Point (114),10
 2026-05-01,Lansing-Westgate (38),6
 2026-05-01,Lawrence Park North (105),7
 2026-05-01,Lawrence Park South (103),13
-2026-05-01,Leaside-Bennington (56),12
-2026-05-01,Little Portugal (84),15
-2026-05-01,Long Branch (19),4
-2026-05-01,Malvern East (146),11
-2026-05-01,Malvern West (145),21
-2026-05-01,Maple Leaf (29),12
-2026-05-01,Markland Wood (12),5
+2026-05-01,Leaside-Bennington (56),13
+2026-05-01,Little Portugal (84),16
+2026-05-01,Long Branch (19),5
+2026-05-01,Malvern East (146),12
+2026-05-01,Malvern West (145),22
+2026-05-01,Maple Leaf (29),13
+2026-05-01,Markland Wood (12),6
 2026-05-01,Milliken (130),46
-2026-05-01,Mimico-Queensway (160),75
+2026-05-01,Mimico-Queensway (160),73
 2026-05-01,Morningside (135),14
-2026-05-01,Morningside Heights (144),23
-2026-05-01,Moss Park (73),70
+2026-05-01,Morningside Heights (144),24
+2026-05-01,Moss Park (73),71
 2026-05-01,Mount Dennis (115),7
-2026-05-01,Mount Olive-Silverstone-Jamestown (2),37
+2026-05-01,Mount Olive-Silverstone-Jamestown (2),36
 2026-05-01,Mount Pleasant East (99),12
 2026-05-01,New Toronto (18),16
 2026-05-01,Newtonbrook East (50),15
 2026-05-01,Newtonbrook West (36),19
 2026-05-01,North Riverdale (68),6
-2026-05-01,North St.James Town (74),33
+2026-05-01,North St.James Town (74),34
 2026-05-01,North Toronto (173),10
 2026-05-01,O'Connor-Parkview (54),11
-2026-05-01,Oakdale-Beverley Heights (154),51
-2026-05-01,Oakridge (121),20
+2026-05-01,Oakdale-Beverley Heights (154),52
+2026-05-01,Oakridge (121),19
 2026-05-01,Oakwood Village (107),14
 2026-05-01,Old East York (58),9
-2026-05-01,Palmerston-Little Italy (80),19
+2026-05-01,Palmerston-Little Italy (80),20
 2026-05-01,Parkwoods-O'Connor Hills (149),8
-2026-05-01,Pelmo Park-Humberlea (23),18
-2026-05-01,Playter Estates-Danforth (67),11
+2026-05-01,Pelmo Park-Humberlea (23),19
+2026-05-01,Playter Estates-Danforth (67),10
 2026-05-01,Pleasant View (46),8
-2026-05-01,Princess-Rosethorn (10),9
-2026-05-01,Regent Park (72),12
-2026-05-01,Rexdale-Kipling (4),11
-2026-05-01,Rockcliffe-Smythe (111),18
-2026-05-01,Roncesvalles (86),22
+2026-05-01,Princess-Rosethorn (10),10
+2026-05-01,Regent Park (72),13
+2026-05-01,Rexdale-Kipling (4),12
+2026-05-01,Rockcliffe-Smythe (111),17
+2026-05-01,Roncesvalles (86),21
 2026-05-01,Rosedale-Moore Park (98),36
-2026-05-01,Runnymede-Bloor West Village (89),14
+2026-05-01,Runnymede-Bloor West Village (89),13
 2026-05-01,Rustic (28),6
 2026-05-01,Scarborough Village (139),17
 2026-05-01,South Eglinton-Davisville (174),10
-2026-05-01,South Parkdale (85),37
-2026-05-01,South Riverdale (70),44
-2026-05-01,St Lawrence-East Bayfront-The Islands (166),56
-2026-05-01,St.Andrew-Windfields (40),23
+2026-05-01,South Parkdale (85),38
+2026-05-01,South Riverdale (70),47
+2026-05-01,St Lawrence-East Bayfront-The Islands (166),57
+2026-05-01,St.Andrew-Windfields (40),24
 2026-05-01,Steeles (116),8
-2026-05-01,Stonegate-Queensway (16),16
-2026-05-01,Tam O'Shanter-Sullivan (118),20
-2026-05-01,Taylor-Massey (61),14
-2026-05-01,The Beaches (63),28
+2026-05-01,Stonegate-Queensway (16),17
+2026-05-01,Tam O'Shanter-Sullivan (118),21
+2026-05-01,Taylor-Massey (61),15
+2026-05-01,The Beaches (63),29
 2026-05-01,Thistletown-Beaumond Heights (3),9
-2026-05-01,Thorncliffe Park (55),24
-2026-05-01,Trinity-Bellwoods (81),27
+2026-05-01,Thorncliffe Park (55),26
+2026-05-01,Trinity-Bellwoods (81),28
 2026-05-01,University (79),19
 2026-05-01,Victoria Village (43),19
-2026-05-01,Wellington Place (164),56
+2026-05-01,Wellington Place (164),58
 2026-05-01,West Hill (136),40
-2026-05-01,West Humber-Clairville (1),90
+2026-05-01,West Humber-Clairville (1),93
 2026-05-01,West Queen West (162),16
 2026-05-01,West Rouge (143),14
-2026-05-01,Westminster-Branson (35),11
+2026-05-01,Westminster-Branson (35),10
 2026-05-01,Weston (113),22
 2026-05-01,Weston-Pelham Park (91),10
-2026-05-01,Wexford/Maryvale (119),36
+2026-05-01,Wexford/Maryvale (119),39
 2026-05-01,Willowdale West (37),8
-2026-05-01,Willowridge-Martingrove-Richview (7),12
+2026-05-01,Willowridge-Martingrove-Richview (7),13
 2026-05-01,Woburn North (142),30
-2026-05-01,Woodbine Corridor (64),8
+2026-05-01,Woodbine Corridor (64),7
 2026-05-01,Woodbine-Lumsden (60),9
 2026-05-01,Wychwood (94),14
-2026-05-01,Yonge-Bay Corridor (170),55
-2026-05-01,Yonge-Doris (151),8
+2026-05-01,Yonge-Bay Corridor (170),57
+2026-05-01,Yonge-Doris (151),9
 2026-05-01,Yonge-Eglinton (100),11
 2026-05-01,Yonge-St.Clair (97),4
-2026-05-01,York University Heights (27),61
+2026-05-01,York University Heights (27),62
 2026-05-01,Yorkdale-Glen Park (31),31
 2026-06-01,Agincourt North (129),13
-2026-06-01,Agincourt South-Malvern West (128),12
-2026-06-01,Alderwood (20),10
-2026-06-01,Annex (95),43
+2026-06-01,Agincourt South-Malvern West (128),15
+2026-06-01,Alderwood (20),11
+2026-06-01,Annex (95),49
 2026-06-01,Avondale (153),4
-2026-06-01,Banbury-Don Mills (42),30
-2026-06-01,Bathurst Manor (34),10
-2026-06-01,Bay-Cloverhill (169),15
-2026-06-01,Bayview Village (52),17
+2026-06-01,Banbury-Don Mills (42),29
+2026-06-01,Bathurst Manor (34),11
+2026-06-01,Bay-Cloverhill (169),16
+2026-06-01,Bayview Village (52),15
 2026-06-01,Bayview Woods-Steeles (49),11
-2026-06-01,Bedford Park-Nortown (39),23
+2026-06-01,Bedford Park-Nortown (39),26
 2026-06-01,Beechborough-Greenbrook (112),13
-2026-06-01,Bendale South (157),7
-2026-06-01,Bendale-Glen Andrew (156),23
-2026-06-01,Birchcliffe-Cliffside (122),15
-2026-06-01,Black Creek (24),23
+2026-06-01,Bendale South (157),8
+2026-06-01,Bendale-Glen Andrew (156),26
+2026-06-01,Birchcliffe-Cliffside (122),16
+2026-06-01,Black Creek (24),28
 2026-06-01,Blake-Jones (69),5
-2026-06-01,Briar Hill-Belgravia (108),28
+2026-06-01,Briar Hill-Belgravia (108),27
 2026-06-01,Bridle Path-Sunnybrook-York Mills (41),7
-2026-06-01,Broadview North (57),6
-2026-06-01,Brookhaven-Amesbury (30),24
-2026-06-01,Cabbagetown-South St.James Town (71),14
-2026-06-01,Caledonia-Fairbank (109),13
-2026-06-01,Casa Loma (96),10
+2026-06-01,Broadview North (57),7
+2026-06-01,Brookhaven-Amesbury (30),25
+2026-06-01,Cabbagetown-South St.James Town (71),13
+2026-06-01,Caledonia-Fairbank (109),14
+2026-06-01,Casa Loma (96),11
 2026-06-01,Centennial Scarborough (133),4
-2026-06-01,Church-Wellesley (167),48
-2026-06-01,Clairlea-Birchmount (120),46
-2026-06-01,Clanton Park (33),19
-2026-06-01,Cliffcrest (123),15
-2026-06-01,Corso Italia-Davenport (92),17
+2026-06-01,Church-Wellesley (167),51
+2026-06-01,Clairlea-Birchmount (120),50
+2026-06-01,Clanton Park (33),21
+2026-06-01,Cliffcrest (123),16
+2026-06-01,Corso Italia-Davenport (92),18
 2026-06-01,Danforth (66),14
-2026-06-01,Danforth East York (59),4
-2026-06-01,Don Valley Village (47),17
-2026-06-01,Dorset Park (126),30
+2026-06-01,Danforth East York (59),5
+2026-06-01,Don Valley Village (47),19
+2026-06-01,Dorset Park (126),32
 2026-06-01,Dovercourt Village (172),16
 2026-06-01,Downsview (155),13
-2026-06-01,Downtown Yonge East (168),61
+2026-06-01,Downtown Yonge East (168),67
 2026-06-01,Dufferin Grove (83),17
-2026-06-01,East End-Danforth (62),35
+2026-06-01,East End-Danforth (62),37
 2026-06-01,East L'Amoreaux (148),13
 2026-06-01,East Willowdale (152),4
 2026-06-01,Edenbridge-Humber Valley (9),6
-2026-06-01,Eglinton East (138),32
-2026-06-01,Elms-Old Rexdale (5),11
-2026-06-01,Englemount-Lawrence (32),17
+2026-06-01,Eglinton East (138),34
+2026-06-01,Elms-Old Rexdale (5),12
+2026-06-01,Englemount-Lawrence (32),18
 2026-06-01,Eringate-Centennial-West Deane (11),9
-2026-06-01,Etobicoke City Centre (159),36
-2026-06-01,Etobicoke West Mall (13),10
+2026-06-01,Etobicoke City Centre (159),37
+2026-06-01,Etobicoke West Mall (13),11
 2026-06-01,Fenside-Parkwoods (150),22
 2026-06-01,Flemingdon Park (44),15
-2026-06-01,Forest Hill North (102),8
+2026-06-01,Forest Hill North (102),9
 2026-06-01,Forest Hill South (101),6
-2026-06-01,Fort York-Liberty Village (163),35
-2026-06-01,Glenfield-Jane Heights (25),31
+2026-06-01,Fort York-Liberty Village (163),36
+2026-06-01,Glenfield-Jane Heights (25),34
 2026-06-01,Golfdale-Cedarbrae-Woburn (141),25
 2026-06-01,Greenwood-Coxwell (65),15
 2026-06-01,Guildwood (140),6
-2026-06-01,Harbourfront-CityPlace (165),36
-2026-06-01,Henry Farm (53),9
+2026-06-01,Harbourfront-CityPlace (165),37
+2026-06-01,Henry Farm (53),10
 2026-06-01,High Park North (88),15
-2026-06-01,High Park-Swansea (87),10
-2026-06-01,Highland Creek (134),11
+2026-06-01,High Park-Swansea (87),11
+2026-06-01,Highland Creek (134),12
 2026-06-01,Hillcrest Village (48),13
-2026-06-01,Humber Bay Shores (161),19
-2026-06-01,Humber Heights-Westmount (8),9
+2026-06-01,Humber Bay Shores (161),18
+2026-06-01,Humber Heights-Westmount (8),10
 2026-06-01,Humber Summit (21),19
-2026-06-01,Humbermede (22),31
-2026-06-01,Humewood-Cedarvale (106),9
+2026-06-01,Humbermede (22),32
+2026-06-01,Humewood-Cedarvale (106),8
 2026-06-01,Ionview (125),9
 2026-06-01,Islington (158),19
-2026-06-01,Junction Area (90),12
-2026-06-01,Junction-Wallace Emerson (171),24
-2026-06-01,Keelesdale-Eglinton West (110),5
-2026-06-01,Kennedy Park (124),27
-2026-06-01,Kensington-Chinatown (78),53
-2026-06-01,Kingsview Village-The Westway (6),17
-2026-06-01,Kingsway South (15),10
-2026-06-01,L'Amoreaux West (147),24
+2026-06-01,Junction Area (90),13
+2026-06-01,Junction-Wallace Emerson (171),26
+2026-06-01,Keelesdale-Eglinton West (110),7
+2026-06-01,Kennedy Park (124),28
+2026-06-01,Kensington-Chinatown (78),60
+2026-06-01,Kingsview Village-The Westway (6),18
+2026-06-01,Kingsway South (15),12
+2026-06-01,L'Amoreaux West (147),25
 2026-06-01,Lambton Baby Point (114),3
-2026-06-01,Lansing-Westgate (38),13
+2026-06-01,Lansing-Westgate (38),14
 2026-06-01,Lawrence Park North (105),3
-2026-06-01,Lawrence Park South (103),5
-2026-06-01,Leaside-Bennington (56),13
+2026-06-01,Lawrence Park South (103),6
+2026-06-01,Leaside-Bennington (56),15
 2026-06-01,Little Portugal (84),14
-2026-06-01,Long Branch (19),12
-2026-06-01,Malvern East (146),20
-2026-06-01,Malvern West (145),9
+2026-06-01,Long Branch (19),11
+2026-06-01,Malvern East (146),21
+2026-06-01,Malvern West (145),10
 2026-06-01,Maple Leaf (29),7
-2026-06-01,Markland Wood (12),5
+2026-06-01,Markland Wood (12),6
 2026-06-01,Milliken (130),19
-2026-06-01,Mimico-Queensway (160),55
+2026-06-01,Mimico-Queensway (160),56
 2026-06-01,Morningside (135),15
-2026-06-01,Morningside Heights (144),25
-2026-06-01,Moss Park (73),56
+2026-06-01,Morningside Heights (144),24
+2026-06-01,Moss Park (73),61
 2026-06-01,Mount Dennis (115),15
-2026-06-01,Mount Olive-Silverstone-Jamestown (2),46
+2026-06-01,Mount Olive-Silverstone-Jamestown (2),47
 2026-06-01,Mount Pleasant East (99),7
-2026-06-01,New Toronto (18),17
+2026-06-01,New Toronto (18),18
 2026-06-01,Newtonbrook East (50),12
-2026-06-01,Newtonbrook West (36),24
+2026-06-01,Newtonbrook West (36),26
 2026-06-01,North Riverdale (68),6
-2026-06-01,North St.James Town (74),25
-2026-06-01,North Toronto (173),5
-2026-06-01,O'Connor-Parkview (54),11
-2026-06-01,Oakdale-Beverley Heights (154),35
+2026-06-01,North St.James Town (74),26
+2026-06-01,North Toronto (173),8
+2026-06-01,O'Connor-Parkview (54),12
+2026-06-01,Oakdale-Beverley Heights (154),38
 2026-06-01,Oakridge (121),19
 2026-06-01,Oakwood Village (107),12
-2026-06-01,Old East York (58),3
-2026-06-01,Palmerston-Little Italy (80),18
-2026-06-01,Parkwoods-O'Connor Hills (149),8
-2026-06-01,Pelmo Park-Humberlea (23),16
+2026-06-01,Old East York (58),4
+2026-06-01,Palmerston-Little Italy (80),19
+2026-06-01,Parkwoods-O'Connor Hills (149),7
+2026-06-01,Pelmo Park-Humberlea (23),17
 2026-06-01,Playter Estates-Danforth (67),8
-2026-06-01,Pleasant View (46),12
+2026-06-01,Pleasant View (46),13
 2026-06-01,Princess-Rosethorn (10),5
-2026-06-01,Regent Park (72),22
-2026-06-01,Rexdale-Kipling (4),14
+2026-06-01,Regent Park (72),23
+2026-06-01,Rexdale-Kipling (4),15
 2026-06-01,Rockcliffe-Smythe (111),19
-2026-06-01,Roncesvalles (86),16
-2026-06-01,Rosedale-Moore Park (98),29
+2026-06-01,Roncesvalles (86),17
+2026-06-01,Rosedale-Moore Park (98),30
 2026-06-01,Runnymede-Bloor West Village (89),5
 2026-06-01,Rustic (28),12
-2026-06-01,Scarborough Village (139),21
-2026-06-01,South Eglinton-Davisville (174),9
-2026-06-01,South Parkdale (85),21
-2026-06-01,South Riverdale (70),44
-2026-06-01,St Lawrence-East Bayfront-The Islands (166),47
-2026-06-01,St.Andrew-Windfields (40),14
+2026-06-01,Scarborough Village (139),22
+2026-06-01,South Eglinton-Davisville (174),12
+2026-06-01,South Parkdale (85),24
+2026-06-01,South Riverdale (70),48
+2026-06-01,St Lawrence-East Bayfront-The Islands (166),53
+2026-06-01,St.Andrew-Windfields (40),15
 2026-06-01,Steeles (116),15
-2026-06-01,Stonegate-Queensway (16),15
-2026-06-01,Tam O'Shanter-Sullivan (118),27
-2026-06-01,Taylor-Massey (61),16
-2026-06-01,The Beaches (63),22
+2026-06-01,Stonegate-Queensway (16),20
+2026-06-01,Tam O'Shanter-Sullivan (118),26
+2026-06-01,Taylor-Massey (61),18
+2026-06-01,The Beaches (63),24
 2026-06-01,Thistletown-Beaumond Heights (3),14
-2026-06-01,Thorncliffe Park (55),13
-2026-06-01,Trinity-Bellwoods (81),28
-2026-06-01,University (79),19
+2026-06-01,Thorncliffe Park (55),15
+2026-06-01,Trinity-Bellwoods (81),30
+2026-06-01,University (79),20
 2026-06-01,Victoria Village (43),21
-2026-06-01,Wellington Place (164),62
-2026-06-01,West Hill (136),31
-2026-06-01,West Humber-Clairville (1),69
+2026-06-01,Wellington Place (164),63
+2026-06-01,West Hill (136),30
+2026-06-01,West Humber-Clairville (1),75
 2026-06-01,West Queen West (162),16
-2026-06-01,West Rouge (143),13
-2026-06-01,Westminster-Branson (35),20
-2026-06-01,Weston (113),29
-2026-06-01,Weston-Pelham Park (91),8
-2026-06-01,Wexford/Maryvale (119),48
-2026-06-01,Willowdale West (37),11
-2026-06-01,Willowridge-Martingrove-Richview (7),11
-2026-06-01,Woburn North (142),26
-2026-06-01,Woodbine Corridor (64),10
+2026-06-01,West Rouge (143),14
+2026-06-01,Westminster-Branson (35),19
+2026-06-01,Weston (113),30
+2026-06-01,Weston-Pelham Park (91),9
+2026-06-01,Wexford/Maryvale (119),55
+2026-06-01,Willowdale West (37),12
+2026-06-01,Willowridge-Martingrove-Richview (7),13
+2026-06-01,Woburn North (142),28
+2026-06-01,Woodbine Corridor (64),9
 2026-06-01,Woodbine-Lumsden (60),8
-2026-06-01,Wychwood (94),13
-2026-06-01,Yonge-Bay Corridor (170),51
+2026-06-01,Wychwood (94),15
+2026-06-01,Yonge-Bay Corridor (170),59
 2026-06-01,Yonge-Doris (151),12
 2026-06-01,Yonge-Eglinton (100),8
-2026-06-01,Yonge-St.Clair (97),6
-2026-06-01,York University Heights (27),70
+2026-06-01,Yonge-St.Clair (97),7
+2026-06-01,York University Heights (27),75
 2026-06-01,Yorkdale-Glen Park (31),39
+2026-07-01,Agincourt North (129),14
+2026-07-01,Agincourt South-Malvern West (128),20
+2026-07-01,Alderwood (20),10
+2026-07-01,Annex (95),51
+2026-07-01,Avondale (153),6
+2026-07-01,Banbury-Don Mills (42),34
+2026-07-01,Bathurst Manor (34),17
+2026-07-01,Bay-Cloverhill (169),15
+2026-07-01,Bayview Village (52),14
+2026-07-01,Bayview Woods-Steeles (49),6
+2026-07-01,Bedford Park-Nortown (39),13
+2026-07-01,Beechborough-Greenbrook (112),13
+2026-07-01,Bendale South (157),5
+2026-07-01,Bendale-Glen Andrew (156),19
+2026-07-01,Birchcliffe-Cliffside (122),26
+2026-07-01,Black Creek (24),39
+2026-07-01,Blake-Jones (69),4
+2026-07-01,Briar Hill-Belgravia (108),18
+2026-07-01,Bridle Path-Sunnybrook-York Mills (41),11
+2026-07-01,Broadview North (57),5
+2026-07-01,Brookhaven-Amesbury (30),18
+2026-07-01,Cabbagetown-South St.James Town (71),20
+2026-07-01,Caledonia-Fairbank (109),13
+2026-07-01,Casa Loma (96),13
+2026-07-01,Centennial Scarborough (133),5
+2026-07-01,Church-Wellesley (167),33
+2026-07-01,Clairlea-Birchmount (120),39
+2026-07-01,Clanton Park (33),18
+2026-07-01,Cliffcrest (123),25
+2026-07-01,Corso Italia-Davenport (92),12
+2026-07-01,Danforth (66),15
+2026-07-01,Danforth East York (59),12
+2026-07-01,Don Valley Village (47),18
+2026-07-01,Dorset Park (126),34
+2026-07-01,Dovercourt Village (172),21
+2026-07-01,Downsview (155),30
+2026-07-01,Downtown Yonge East (168),74
+2026-07-01,Dufferin Grove (83),15
+2026-07-01,East End-Danforth (62),31
+2026-07-01,East L'Amoreaux (148),10
+2026-07-01,East Willowdale (152),10
+2026-07-01,Edenbridge-Humber Valley (9),9
+2026-07-01,Eglinton East (138),22
+2026-07-01,Elms-Old Rexdale (5),20
+2026-07-01,Englemount-Lawrence (32),13
+2026-07-01,Eringate-Centennial-West Deane (11),17
+2026-07-01,Etobicoke City Centre (159),31
+2026-07-01,Etobicoke West Mall (13),11
+2026-07-01,Fenside-Parkwoods (150),16
+2026-07-01,Flemingdon Park (44),27
+2026-07-01,Forest Hill North (102),5
+2026-07-01,Forest Hill South (101),5
+2026-07-01,Fort York-Liberty Village (163),28
+2026-07-01,Glenfield-Jane Heights (25),36
+2026-07-01,Golfdale-Cedarbrae-Woburn (141),27
+2026-07-01,Greenwood-Coxwell (65),17
+2026-07-01,Guildwood (140),2
+2026-07-01,Harbourfront-CityPlace (165),28
+2026-07-01,Henry Farm (53),11
+2026-07-01,High Park North (88),14
+2026-07-01,High Park-Swansea (87),19
+2026-07-01,Highland Creek (134),7
+2026-07-01,Hillcrest Village (48),16
+2026-07-01,Humber Bay Shores (161),17
+2026-07-01,Humber Heights-Westmount (8),5
+2026-07-01,Humber Summit (21),24
+2026-07-01,Humbermede (22),23
+2026-07-01,Humewood-Cedarvale (106),10
+2026-07-01,Ionview (125),15
+2026-07-01,Islington (158),19
+2026-07-01,Junction Area (90),18
+2026-07-01,Junction-Wallace Emerson (171),20
+2026-07-01,Keelesdale-Eglinton West (110),8
+2026-07-01,Kennedy Park (124),29
+2026-07-01,Kensington-Chinatown (78),74
+2026-07-01,Kingsview Village-The Westway (6),23
+2026-07-01,Kingsway South (15),7
+2026-07-01,L'Amoreaux West (147),10
+2026-07-01,Lambton Baby Point (114),5
+2026-07-01,Lansing-Westgate (38),10
+2026-07-01,Lawrence Park North (105),5
+2026-07-01,Lawrence Park South (103),8
+2026-07-01,Leaside-Bennington (56),6
+2026-07-01,Little Portugal (84),16
+2026-07-01,Long Branch (19),11
+2026-07-01,Malvern East (146),19
+2026-07-01,Malvern West (145),17
+2026-07-01,Maple Leaf (29),9
+2026-07-01,Markland Wood (12),7
+2026-07-01,Milliken (130),17
+2026-07-01,Mimico-Queensway (160),82
+2026-07-01,Morningside (135),13
+2026-07-01,Morningside Heights (144),24
+2026-07-01,Moss Park (73),71
+2026-07-01,Mount Dennis (115),16
+2026-07-01,Mount Olive-Silverstone-Jamestown (2),27
+2026-07-01,Mount Pleasant East (99),8
+2026-07-01,New Toronto (18),15
+2026-07-01,Newtonbrook East (50),9
+2026-07-01,Newtonbrook West (36),14
+2026-07-01,North Riverdale (68),11
+2026-07-01,North St.James Town (74),26
+2026-07-01,North Toronto (173),14
+2026-07-01,O'Connor-Parkview (54),11
+2026-07-01,Oakdale-Beverley Heights (154),42
+2026-07-01,Oakridge (121),29
+2026-07-01,Oakwood Village (107),18
+2026-07-01,Old East York (58),4
+2026-07-01,Palmerston-Little Italy (80),5
+2026-07-01,Parkwoods-O'Connor Hills (149),11
+2026-07-01,Pelmo Park-Humberlea (23),15
+2026-07-01,Playter Estates-Danforth (67),17
+2026-07-01,Pleasant View (46),10
+2026-07-01,Princess-Rosethorn (10),7
+2026-07-01,Regent Park (72),21
+2026-07-01,Rexdale-Kipling (4),15
+2026-07-01,Rockcliffe-Smythe (111),25
+2026-07-01,Roncesvalles (86),21
+2026-07-01,Rosedale-Moore Park (98),25
+2026-07-01,Runnymede-Bloor West Village (89),6
+2026-07-01,Rustic (28),8
+2026-07-01,Scarborough Village (139),17
+2026-07-01,South Eglinton-Davisville (174),14
+2026-07-01,South Parkdale (85),35
+2026-07-01,South Riverdale (70),48
+2026-07-01,St Lawrence-East Bayfront-The Islands (166),48
+2026-07-01,St.Andrew-Windfields (40),22
+2026-07-01,Steeles (116),10
+2026-07-01,Stonegate-Queensway (16),18
+2026-07-01,Tam O'Shanter-Sullivan (118),14
+2026-07-01,Taylor-Massey (61),15
+2026-07-01,The Beaches (63),23
+2026-07-01,Thistletown-Beaumond Heights (3),13
+2026-07-01,Thorncliffe Park (55),15
+2026-07-01,Trinity-Bellwoods (81),16
+2026-07-01,University (79),17
+2026-07-01,Victoria Village (43),20
+2026-07-01,Wellington Place (164),60
+2026-07-01,West Hill (136),57
+2026-07-01,West Humber-Clairville (1),90
+2026-07-01,West Queen West (162),25
+2026-07-01,West Rouge (143),12
+2026-07-01,Westminster-Branson (35),12
+2026-07-01,Weston (113),27
+2026-07-01,Weston-Pelham Park (91),15
+2026-07-01,Wexford/Maryvale (119),38
+2026-07-01,Willowdale West (37),14
+2026-07-01,Willowridge-Martingrove-Richview (7),20
+2026-07-01,Woburn North (142),22
+2026-07-01,Woodbine Corridor (64),7
+2026-07-01,Woodbine-Lumsden (60),3
+2026-07-01,Wychwood (94),14
+2026-07-01,Yonge-Bay Corridor (170),45
+2026-07-01,Yonge-Doris (151),17
+2026-07-01,Yonge-Eglinton (100),14
+2026-07-01,Yonge-St.Clair (97),12
+2026-07-01,York University Heights (27),55
+2026-07-01,Yorkdale-Glen Park (31),48
+2026-08-01,Agincourt North (129),10
+2026-08-01,Agincourt South-Malvern West (128),10
+2026-08-01,Alderwood (20),11
+2026-08-01,Annex (95),61
+2026-08-01,Avondale (153),5
+2026-08-01,Banbury-Don Mills (42),17
+2026-08-01,Bathurst Manor (34),12
+2026-08-01,Bay-Cloverhill (169),15
+2026-08-01,Bayview Village (52),22
+2026-08-01,Bayview Woods-Steeles (49),6
+2026-08-01,Bedford Park-Nortown (39),18
+2026-08-01,Beechborough-Greenbrook (112),9
+2026-08-01,Bendale South (157),8
+2026-08-01,Bendale-Glen Andrew (156),18
+2026-08-01,Birchcliffe-Cliffside (122),25
+2026-08-01,Black Creek (24),22
+2026-08-01,Blake-Jones (69),1
+2026-08-01,Briar Hill-Belgravia (108),13
+2026-08-01,Bridle Path-Sunnybrook-York Mills (41),6
+2026-08-01,Broadview North (57),6
+2026-08-01,Brookhaven-Amesbury (30),14
+2026-08-01,Cabbagetown-South St.James Town (71),18
+2026-08-01,Caledonia-Fairbank (109),5
+2026-08-01,Casa Loma (96),11
+2026-08-01,Centennial Scarborough (133),2
+2026-08-01,Church-Wellesley (167),47
+2026-08-01,Clairlea-Birchmount (120),38
+2026-08-01,Clanton Park (33),18
+2026-08-01,Cliffcrest (123),18
+2026-08-01,Corso Italia-Davenport (92),11
+2026-08-01,Danforth (66),13
+2026-08-01,Danforth East York (59),10
+2026-08-01,Don Valley Village (47),17
+2026-08-01,Dorset Park (126),26
+2026-08-01,Dovercourt Village (172),16
+2026-08-01,Downsview (155),32
+2026-08-01,Downtown Yonge East (168),57
+2026-08-01,Dufferin Grove (83),10
+2026-08-01,East End-Danforth (62),21
+2026-08-01,East L'Amoreaux (148),17
+2026-08-01,East Willowdale (152),15
+2026-08-01,Edenbridge-Humber Valley (9),13
+2026-08-01,Eglinton East (138),43
+2026-08-01,Elms-Old Rexdale (5),12
+2026-08-01,Englemount-Lawrence (32),14
+2026-08-01,Eringate-Centennial-West Deane (11),20
+2026-08-01,Etobicoke City Centre (159),40
+2026-08-01,Etobicoke West Mall (13),8
+2026-08-01,Fenside-Parkwoods (150),13
+2026-08-01,Flemingdon Park (44),19
+2026-08-01,Forest Hill North (102),7
+2026-08-01,Forest Hill South (101),8
+2026-08-01,Fort York-Liberty Village (163),24
+2026-08-01,Glenfield-Jane Heights (25),36
+2026-08-01,Golfdale-Cedarbrae-Woburn (141),20
+2026-08-01,Greenwood-Coxwell (65),14
+2026-08-01,Guildwood (140),2
+2026-08-01,Harbourfront-CityPlace (165),38
+2026-08-01,Henry Farm (53),15
+2026-08-01,High Park North (88),14
+2026-08-01,High Park-Swansea (87),12
+2026-08-01,Highland Creek (134),6
+2026-08-01,Hillcrest Village (48),8
+2026-08-01,Humber Bay Shores (161),20
+2026-08-01,Humber Heights-Westmount (8),8
+2026-08-01,Humber Summit (21),22
+2026-08-01,Humbermede (22),23
+2026-08-01,Humewood-Cedarvale (106),10
+2026-08-01,Ionview (125),11
+2026-08-01,Islington (158),14
+2026-08-01,Junction Area (90),15
+2026-08-01,Junction-Wallace Emerson (171),25
+2026-08-01,Keelesdale-Eglinton West (110),8
+2026-08-01,Kennedy Park (124),30
+2026-08-01,Kensington-Chinatown (78),53
+2026-08-01,Kingsview Village-The Westway (6),18
+2026-08-01,Kingsway South (15),11
+2026-08-01,L'Amoreaux West (147),15
+2026-08-01,Lambton Baby Point (114),7
+2026-08-01,Lansing-Westgate (38),12
+2026-08-01,Lawrence Park North (105),8
+2026-08-01,Lawrence Park South (103),4
+2026-08-01,Leaside-Bennington (56),7
+2026-08-01,Little Portugal (84),16
+2026-08-01,Long Branch (19),12
+2026-08-01,Malvern East (146),28
+2026-08-01,Malvern West (145),9
+2026-08-01,Maple Leaf (29),3
+2026-08-01,Markland Wood (12),11
+2026-08-01,Milliken (130),20
+2026-08-01,Mimico-Queensway (160),89
+2026-08-01,Morningside (135),12
+2026-08-01,Morningside Heights (144),21
+2026-08-01,Moss Park (73),59
+2026-08-01,Mount Dennis (115),14
+2026-08-01,Mount Olive-Silverstone-Jamestown (2),34
+2026-08-01,Mount Pleasant East (99),12
+2026-08-01,New Toronto (18),4
+2026-08-01,Newtonbrook East (50),14
+2026-08-01,Newtonbrook West (36),16
+2026-08-01,North Riverdale (68),6
+2026-08-01,North St.James Town (74),31
+2026-08-01,North Toronto (173),13
+2026-08-01,O'Connor-Parkview (54),8
+2026-08-01,Oakdale-Beverley Heights (154),36
+2026-08-01,Oakridge (121),25
+2026-08-01,Oakwood Village (107),12
+2026-08-01,Old East York (58),11
+2026-08-01,Palmerston-Little Italy (80),8
+2026-08-01,Parkwoods-O'Connor Hills (149),13
+2026-08-01,Pelmo Park-Humberlea (23),9
+2026-08-01,Playter Estates-Danforth (67),10
+2026-08-01,Pleasant View (46),5
+2026-08-01,Princess-Rosethorn (10),13
+2026-08-01,Regent Park (72),13
+2026-08-01,Rexdale-Kipling (4),19
+2026-08-01,Rockcliffe-Smythe (111),22
+2026-08-01,Roncesvalles (86),25
+2026-08-01,Rosedale-Moore Park (98),35
+2026-08-01,Runnymede-Bloor West Village (89),7
+2026-08-01,Rustic (28),11
+2026-08-01,Scarborough Village (139),30
+2026-08-01,South Eglinton-Davisville (174),9
+2026-08-01,South Parkdale (85),27
+2026-08-01,South Riverdale (70),38
+2026-08-01,St Lawrence-East Bayfront-The Islands (166),50
+2026-08-01,St.Andrew-Windfields (40),17
+2026-08-01,Steeles (116),7
+2026-08-01,Stonegate-Queensway (16),21
+2026-08-01,Tam O'Shanter-Sullivan (118),14
+2026-08-01,Taylor-Massey (61),18
+2026-08-01,The Beaches (63),16
+2026-08-01,Thistletown-Beaumond Heights (3),8
+2026-08-01,Thorncliffe Park (55),18
+2026-08-01,Trinity-Bellwoods (81),23
+2026-08-01,University (79),20
+2026-08-01,Victoria Village (43),24
+2026-08-01,Wellington Place (164),39
+2026-08-01,West Hill (136),42
+2026-08-01,West Humber-Clairville (1),60
+2026-08-01,West Queen West (162),10
+2026-08-01,West Rouge (143),20
+2026-08-01,Westminster-Branson (35),18
+2026-08-01,Weston (113),26
+2026-08-01,Weston-Pelham Park (91),9
+2026-08-01,Wexford/Maryvale (119),39
+2026-08-01,Willowdale West (37),18
+2026-08-01,Willowridge-Martingrove-Richview (7),23
+2026-08-01,Woburn North (142),24
+2026-08-01,Woodbine Corridor (64),8
+2026-08-01,Woodbine-Lumsden (60),7
+2026-08-01,Wychwood (94),14
+2026-08-01,Yonge-Bay Corridor (170),60
+2026-08-01,Yonge-Doris (151),13
+2026-08-01,Yonge-Eglinton (100),13
+2026-08-01,Yonge-St.Clair (97),4
+2026-08-01,York University Heights (27),53
+2026-08-01,Yorkdale-Glen Park (31),25
+2026-09-01,Agincourt North (129),28
+2026-09-01,Agincourt South-Malvern West (128),20
+2026-09-01,Alderwood (20),8
+2026-09-01,Annex (95),33
+2026-09-01,Avondale (153),3
+2026-09-01,Banbury-Don Mills (42),23
+2026-09-01,Bathurst Manor (34),6
+2026-09-01,Bay-Cloverhill (169),9
+2026-09-01,Bayview Village (52),18
+2026-09-01,Bayview Woods-Steeles (49),8
+2026-09-01,Bedford Park-Nortown (39),16
+2026-09-01,Beechborough-Greenbrook (112),4
+2026-09-01,Bendale South (157),12
+2026-09-01,Bendale-Glen Andrew (156),13
+2026-09-01,Birchcliffe-Cliffside (122),21
+2026-09-01,Black Creek (24),28
+2026-09-01,Blake-Jones (69),5
+2026-09-01,Briar Hill-Belgravia (108),17
+2026-09-01,Bridle Path-Sunnybrook-York Mills (41),5
+2026-09-01,Broadview North (57),12
+2026-09-01,Brookhaven-Amesbury (30),17
+2026-09-01,Cabbagetown-South St.James Town (71),14
+2026-09-01,Caledonia-Fairbank (109),8
+2026-09-01,Casa Loma (96),4
+2026-09-01,Centennial Scarborough (133),7
+2026-09-01,Church-Wellesley (167),29
+2026-09-01,Clairlea-Birchmount (120),19
+2026-09-01,Clanton Park (33),13
+2026-09-01,Cliffcrest (123),17
+2026-09-01,Corso Italia-Davenport (92),10
+2026-09-01,Danforth (66),10
+2026-09-01,Danforth East York (59),7
+2026-09-01,Don Valley Village (47),21
+2026-09-01,Dorset Park (126),34
+2026-09-01,Dovercourt Village (172),14
+2026-09-01,Downsview (155),26
+2026-09-01,Downtown Yonge East (168),49
+2026-09-01,Dufferin Grove (83),13
+2026-09-01,East End-Danforth (62),26
+2026-09-01,East L'Amoreaux (148),11
+2026-09-01,East Willowdale (152),9
+2026-09-01,Edenbridge-Humber Valley (9),9
+2026-09-01,Eglinton East (138),33
+2026-09-01,Elms-Old Rexdale (5),14
+2026-09-01,Englemount-Lawrence (32),13
+2026-09-01,Eringate-Centennial-West Deane (11),20
+2026-09-01,Etobicoke City Centre (159),33
+2026-09-01,Etobicoke West Mall (13),5
+2026-09-01,Fenside-Parkwoods (150),22
+2026-09-01,Flemingdon Park (44),11
+2026-09-01,Forest Hill North (102),11
+2026-09-01,Forest Hill South (101),2
+2026-09-01,Fort York-Liberty Village (163),21
+2026-09-01,Glenfield-Jane Heights (25),27
+2026-09-01,Golfdale-Cedarbrae-Woburn (141),30
+2026-09-01,Greenwood-Coxwell (65),10
+2026-09-01,Guildwood (140),6
+2026-09-01,Harbourfront-CityPlace (165),20
+2026-09-01,Henry Farm (53),9
+2026-09-01,High Park North (88),13
+2026-09-01,High Park-Swansea (87),11
+2026-09-01,Highland Creek (134),11
+2026-09-01,Hillcrest Village (48),10
+2026-09-01,Humber Bay Shores (161),15
+2026-09-01,Humber Heights-Westmount (8),7
+2026-09-01,Humber Summit (21),22
+2026-09-01,Humbermede (22),14
+2026-09-01,Humewood-Cedarvale (106),9
+2026-09-01,Ionview (125),8
+2026-09-01,Islington (158),14
+2026-09-01,Junction Area (90),16
+2026-09-01,Junction-Wallace Emerson (171),27
+2026-09-01,Keelesdale-Eglinton West (110),13
+2026-09-01,Kennedy Park (124),23
+2026-09-01,Kensington-Chinatown (78),52
+2026-09-01,Kingsview Village-The Westway (6),17
+2026-09-01,Kingsway South (15),4
+2026-09-01,L'Amoreaux West (147),13
+2026-09-01,Lambton Baby Point (114),5
+2026-09-01,Lansing-Westgate (38),15
+2026-09-01,Lawrence Park North (105),5
+2026-09-01,Lawrence Park South (103),10
+2026-09-01,Leaside-Bennington (56),6
+2026-09-01,Little Portugal (84),9
+2026-09-01,Long Branch (19),6
+2026-09-01,Malvern East (146),24
+2026-09-01,Malvern West (145),15
+2026-09-01,Maple Leaf (29),8
+2026-09-01,Markland Wood (12),2
+2026-09-01,Milliken (130),28
+2026-09-01,Mimico-Queensway (160),78
+2026-09-01,Morningside (135),12
+2026-09-01,Morningside Heights (144),30
+2026-09-01,Moss Park (73),67
+2026-09-01,Mount Dennis (115),13
+2026-09-01,Mount Olive-Silverstone-Jamestown (2),24
+2026-09-01,Mount Pleasant East (99),15
+2026-09-01,New Toronto (18),9
+2026-09-01,Newtonbrook East (50),12
+2026-09-01,Newtonbrook West (36),31
+2026-09-01,North Riverdale (68),9
+2026-09-01,North St.James Town (74),24
+2026-09-01,North Toronto (173),14
+2026-09-01,O'Connor-Parkview (54),10
+2026-09-01,Oakdale-Beverley Heights (154),29
+2026-09-01,Oakridge (121),18
+2026-09-01,Oakwood Village (107),9
+2026-09-01,Old East York (58),13
+2026-09-01,Palmerston-Little Italy (80),8
+2026-09-01,Parkwoods-O'Connor Hills (149),12
+2026-09-01,Pelmo Park-Humberlea (23),13
+2026-09-01,Playter Estates-Danforth (67),11
+2026-09-01,Pleasant View (46),11
+2026-09-01,Princess-Rosethorn (10),7
+2026-09-01,Regent Park (72),21
+2026-09-01,Rexdale-Kipling (4),15
+2026-09-01,Rockcliffe-Smythe (111),18
+2026-09-01,Roncesvalles (86),19
+2026-09-01,Rosedale-Moore Park (98),32
+2026-09-01,Runnymede-Bloor West Village (89),11
+2026-09-01,Rustic (28),7
+2026-09-01,Scarborough Village (139),20
+2026-09-01,South Eglinton-Davisville (174),16
+2026-09-01,South Parkdale (85),28
+2026-09-01,South Riverdale (70),41
+2026-09-01,St Lawrence-East Bayfront-The Islands (166),38
+2026-09-01,St.Andrew-Windfields (40),14
+2026-09-01,Steeles (116),13
+2026-09-01,Stonegate-Queensway (16),17
+2026-09-01,Tam O'Shanter-Sullivan (118),20
+2026-09-01,Taylor-Massey (61),15
+2026-09-01,The Beaches (63),15
+2026-09-01,Thistletown-Beaumond Heights (3),7
+2026-09-01,Thorncliffe Park (55),10
+2026-09-01,Trinity-Bellwoods (81),27
+2026-09-01,University (79),17
+2026-09-01,Victoria Village (43),15
+2026-09-01,Wellington Place (164),42
+2026-09-01,West Hill (136),43
+2026-09-01,West Humber-Clairville (1),76
+2026-09-01,West Queen West (162),9
+2026-09-01,West Rouge (143),23
+2026-09-01,Westminster-Branson (35),13
+2026-09-01,Weston (113),27
+2026-09-01,Weston-Pelham Park (91),13
+2026-09-01,Wexford/Maryvale (119),48
+2026-09-01,Willowdale West (37),13
+2026-09-01,Willowridge-Martingrove-Richview (7),9
+2026-09-01,Woburn North (142),22
+2026-09-01,Woodbine Corridor (64),13
+2026-09-01,Woodbine-Lumsden (60),5
+2026-09-01,Wychwood (94),7
+2026-09-01,Yonge-Bay Corridor (170),39
+2026-09-01,Yonge-Doris (151),9
+2026-09-01,Yonge-Eglinton (100),9
+2026-09-01,Yonge-St.Clair (97),6
+2026-09-01,York University Heights (27),59
+2026-09-01,Yorkdale-Glen Park (31),24

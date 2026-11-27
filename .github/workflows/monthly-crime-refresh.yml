@@ -1,0 +1,49 @@
+
+name: Monthly Toronto Crime Data Refresh
+
+on:
+  schedule:
+    - cron: "0 8 1 * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-and-forecast:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Refresh data and generate forecasts
+        run: python src/refresh_and_forecast.py
+
+      - name: Commit updated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/processed/monthly_neighbourhood_crime.csv
+          git add data/processed/neighbourhood_crime_forecasts.csv
+          git add data/processed/neighbourhood_crime_forecast_summary.csv
+          git add models/neighbourhood_crime_model.pkl
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Automated monthly crime data and forecast update"
+            git push
+          else
+            echo "No changes to commit."
+          fi
