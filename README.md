@@ -1,12 +1,18 @@
 # Toronto Neighbourhood Crime Forecasting
 
+## Live Demo
+
+- **Interactive dashboard:** https://toronto-crime-forecasting-1.onrender.com
+
+The dashboard is hosted on Render's free tier, so the first visit after a quiet period can take about a minute to load.
+
 ## Project Overview
 
 This project uses historical Toronto police-reported crime data to analyse crime patterns and forecast monthly recorded crime counts across Toronto's 158 neighbourhoods.
 
 The objective is to explore how machine learning can identify historical patterns and generate neighbourhood-level forecasts using time-based features.
 
-The project covers data preparation, exploratory data analysis, feature engineering, model development, chronological evaluation, and recursive forecasting.
+The project covers data preparation, exploratory data analysis, feature engineering, model development, chronological evaluation, recursive forecasting, an automated monthly data refresh, a forecast API, and an interactive dashboard.
 
 ## Objectives
 
@@ -16,6 +22,7 @@ The project covers data preparation, exploratory data analysis, feature engineer
 - Compare baseline forecasting methods with machine learning algorithms.
 - Evaluate model performance using chronological data splits.
 - Analyse prediction errors and neighbourhood-level model limitations.
+- Keep the data and forecasts current through an automated pipeline.
 - Explore responsible applications of public safety data.
 
 ## Data Source
@@ -36,26 +43,27 @@ The five crime categories include:
 
 ### Data Preparation
 
-- Analysed the original dataset containing 486,204 records.
+- Initial exploration used a download of 486,204 records.
 - Filtered records from January 2014 onward.
 - Excluded records with an unspecified neighbourhood (`NSA`).
 - Aggregated distinct crime event IDs by neighbourhood and month.
 - Created a complete monthly dataset covering 158 neighbourhoods.
-- Generated 23,700 neighbourhood-month records from January 2014 to June 2026.
+- The current processed dataset has 24,174 neighbourhood-month records from January 2014 to September 2026.
 
 The forecasting target is the monthly count of distinct recorded crime events per neighbourhood.
 
-Raw datasets are not included in this repository. Refer to the official Toronto Open Data source.
+Raw datasets are not included in this repository. The refresh script downloads the data directly from the official Toronto Police open data service.
 
 ## Technologies
 
 - Python
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- SciPy
-- Statsmodels
+- NumPy and Pandas
+- Matplotlib and Plotly
+- Scikit-learn, SciPy and Statsmodels
+- Streamlit (dashboard)
+- FastAPI and Uvicorn (API)
+- GitHub Actions (automated refresh)
+- Render (hosting)
 - Jupyter Notebook
 - Git and GitHub
 
@@ -74,6 +82,7 @@ The project follows these stages:
 9. Machine learning model development.
 10. Model evaluation and error analysis.
 11. Recursive six-month neighbourhood forecasting.
+12. Automation, API and dashboard.
 
 ## Forecasting Approaches
 
@@ -90,7 +99,7 @@ The project follows these stages:
 - Random Forest Regressor.
 - Gradient Boosting Regressor.
 
-Gradient Boosting was selected for the final neighbourhood-level forecasting model.
+Gradient Boosting was selected for the final neighbourhood-level forecasting model (200 trees, learning rate 0.05, maximum depth 2, Huber loss).
 
 ## Feature Engineering
 
@@ -128,37 +137,100 @@ The selected Gradient Boosting model uses chronological data splits:
 The model was evaluated using rolling one-step-ahead predictions: actual historical observations become available as each subsequent month is predicted, while model weights remain fixed.
 
 These results should not be interpreted as the expected error of a six-month recursive forecast.
-
 ## Neighbourhood-Level Forecasting
 
-The final model was retrained using all prepared historical records through June 2026.
+The final model is retrained on all prepared historical records every time the data is refreshed.
 
-It generated six monthly predictions for each of the 158 neighbourhoods:
+It generates six monthly predictions for each of the 158 neighbourhoods using recursive multi-step forecasting: each predicted month is fed back in as an input for the next.
 
-- Forecast period: July–December 2026.
-- Total predictions: 948.
-- Forecast approach: Recursive multi-step forecasting.
+The current forecasts cover **October 2026 – March 2027** (948 predictions), based on data through September 2026.
 
-The forecast outputs are saved in:
+Outputs are saved in:
 
-- `data/processed/neighbourhood_crime_forecasts_2026.csv`
-- `data/processed/neighbourhood_crime_forecast_summary_2026.csv`
+- `data/processed/neighbourhood_crime_forecasts.csv`
+- `data/processed/neighbourhood_crime_forecast_summary.csv`
+- `models/neighbourhood_crime_model.pkl`
 
 The summary ranks neighbourhoods by their predicted six-month recorded crime totals.
 
-**Important:** These projections use data only through June 2026. They are not updated forecasts based on information available after that date.
+## Automated Monthly Refresh
+
+A GitHub Actions workflow (`.github/workflows/monthly-crime-refresh.yml`) runs on the first day of every month, and can also be started manually.
+
+It runs `src/refresh_and_forecast.py`, which:
+
+1. Downloads the latest records from the Toronto Police open data service (`src/update_crime_data.py`).
+2. Rebuilds the monthly neighbourhood dataset.
+3. Retrains the model and generates new forecasts (`src/run_forecasting.py`).
+4. Commits the updated data, forecasts and model back to the repository.
+
+The hosted dashboard redeploys automatically when the repository changes.
+
+## Interactive Dashboard
+
+The Streamlit dashboard (`dashboard/app.py`) lets you:
+
+- Select any of the 158 neighbourhoods.
+- Compare actual history with the six-month forecast on one chart.
+- See the forecast against the same months last year.
+- View the neighbourhood's rank among all 158.
+- Browse the top neighbourhoods by forecast total.
+- Download the forecasts as CSV.
+
+Run it locally:
+
+```bash
+python -m streamlit run dashboard/app.py
+```
+
+When hosting on Render, use this start command:
+
+```bash
+streamlit run dashboard/app.py --server.port $PORT --server.address 0.0.0.0
+```
+
+## API
+
+The FastAPI service (`api/main.py`) exposes the forecasts:
+
+| Endpoint | Description |
+|---|---|
+| `/` | Health check |
+| `/neighbourhoods` | List of all neighbourhoods |
+| `/forecast-summary` | Six-month totals for every neighbourhood |
+| `/forecast/{neighbourhood}` | Monthly forecast for one neighbourhood |
+
+Run it locally:
+
+```bash
+uvicorn api.main:app --reload
+```
+
+Interactive API documentation is available at `http://127.0.0.1:8000/docs`.
 
 ## Repository Structure
 
 ```text
 toronto-crime-forecasting/
 │
+├── .github/workflows/
+│   └── monthly-crime-refresh.yml
+│
+├── api/
+│   └── main.py
+│
+├── dashboard/
+│   └── app.py
+│
 ├── data/
 │   ├── raw/
 │   └── processed/
 │       ├── monthly_neighbourhood_crime.csv
-│       ├── neighbourhood_crime_forecasts_2026.csv
-│       └── neighbourhood_crime_forecast_summary_2026.csv
+│       ├── neighbourhood_crime_forecasts.csv
+│       └── neighbourhood_crime_forecast_summary.csv
+│
+├── models/
+│   └── neighbourhood_crime_model.pkl
 │
 ├── notebooks/
 │   ├── 01_toronto_crime_data_exploration.ipynb
@@ -166,6 +238,9 @@ toronto-crime-forecasting/
 │   └── 03_neighbourhood_crime_forecasting.ipynb
 │
 ├── src/
+│   ├── update_crime_data.py
+│   ├── run_forecasting.py
+│   └── refresh_and_forecast.py
 │
 ├── README.md
 ├── requirements.txt
@@ -182,11 +257,15 @@ toronto-crime-forecasting/
 pip install -r requirements.txt
 ```
 
-4. Download the official Toronto crime dataset.
-5. Place the raw dataset in the appropriate local data directory.
-6. Run the notebooks in numerical order.
+4. Refresh the data and regenerate the forecasts:
 
-Raw data is excluded from Git tracking. The processed data and forecast outputs are included in the project workflow.
+```bash
+python src/refresh_and_forecast.py
+```
+
+5. Start the dashboard or the API using the commands above.
+
+The notebooks can be run in numerical order to reproduce the exploration and model development.
 
 ## Data Limitations and Ethical Considerations
 
@@ -199,6 +278,7 @@ Potential limitations include:
 - Missing or incomplete geographic information.
 - Changes in crime patterns over time.
 - Bias in recorded crime data.
+- Incidents being added to the dataset after a delay, so the most recent months may be undercounted.
 - Increasing uncertainty in recursive multi-step forecasts.
 
 The forecasts represent aggregate recorded crime counts, not individual risk or neighbourhood safety scores.
@@ -207,12 +287,11 @@ Predictions should not be used to label individuals or communities, justify disc
 
 ## Future Improvements
 
-- Update the dataset and generate forecasts using the latest available observations.
+- Backtest the six-month recursive forecasts and report their real error.
+- Add prediction intervals to the forecasts and dashboard.
 - Develop neighbourhood and crime-category-specific forecasting models.
 - Incorporate relevant demographic and socioeconomic indicators.
 - Explore geospatial analysis.
-- Improve forecast uncertainty estimation.
-- Develop an interactive forecasting dashboard.
 
 ## Author
 
