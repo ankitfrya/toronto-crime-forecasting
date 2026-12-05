@@ -137,6 +137,34 @@ The selected Gradient Boosting model uses chronological data splits:
 The model was evaluated using rolling one-step-ahead predictions: actual historical observations become available as each subsequent month is predicted, while model weights remain fixed.
 
 These results should not be interpreted as the expected error of a six-month recursive forecast.
+
+
+## Backtest of the Six-Month Forecasts
+
+The one-step-ahead test above does not measure the six-month recursive forecast that the project actually produces, so `src/backtest.py` tests it directly. At each of 40 past forecast origins (December 2022 – March 2026) the model is retrained using only the data available at that time, forecasts the next six months for all 158 neighbourhoods, and is compared with what was later recorded (about 38,000 forecasts).
+
+Mean absolute error (incidents per neighbourhood per month, lower is better):
+
+| Months ahead | Gradient Boosting | 12-month average | Same month last year |
+|---:|---:|---:|---:|
+| 1 | 4.28 | 4.42 | 6.06 |
+| 2 | 4.38 | 4.50 | 6.02 |
+| 3 | 4.49 | 4.59 | 6.00 |
+| 4 | 4.57 | 4.66 | 5.98 |
+| 5 | 4.64 | 4.72 | 5.96 |
+| 6 | 4.65 | 4.73 | 5.94 |
+
+Key findings:
+
+- Error grows slowly with the forecast horizon: from 4.28 at one month ahead to 4.65 at six months.
+- The model beats last year's same month by 22–29% and a 3-month average by 7–8%, but beats a plain trailing 12-month average by only 2–3%. Most of the forecast signal comes from each neighbourhood's recent level.
+- Error scales with neighbourhood size: at six months ahead the average error is 3.0 incidents in the smallest quarter of neighbourhoods (about 9 incidents a month) and 7.4 in the largest quarter (about 40).
+- The model slightly over-predicts and drifts upward with the horizon (+0.45 incidents per neighbourhood-month at six months). City-wide monthly totals are off by about 5% at one month ahead and 8% at six months.
+- Recent months are back-filled in the source data. June 2026 counts rose by 5.8% between two downloads about four weeks apart, so the latest month is likely undercounted. This lowers the forecast starting point and exaggerates apparent over-prediction in the newest months.
+
+### Forecast Ranges
+
+Because errors grow with the level of crime, the dashboard shows an 80% range of `forecast ± q × √forecast`, where `q` comes from the backtest for each forecast horizon (`src/make_intervals.py`). Actual values fell inside the range 75–83% of the time depending on neighbourhood size. The ranges are not refreshed by the monthly automation; re-run the backtest to update them.
 ## Neighbourhood-Level Forecasting
 
 The final model is retrained on all prepared historical records every time the data is refreshed.
@@ -227,7 +255,8 @@ toronto-crime-forecasting/
 │   └── processed/
 │       ├── monthly_neighbourhood_crime.csv
 │       ├── neighbourhood_crime_forecasts.csv
-│       └── neighbourhood_crime_forecast_summary.csv
+│       ├── neighbourhood_crime_forecast_summary.csv
+│       └── forecast_intervals.csv
 │
 ├── models/
 │   └── neighbourhood_crime_model.pkl
@@ -240,7 +269,9 @@ toronto-crime-forecasting/
 ├── src/
 │   ├── update_crime_data.py
 │   ├── run_forecasting.py
-│   └── refresh_and_forecast.py
+│   ├── refresh_and_forecast.py
+│   ├── backtest.py
+│   └── make_intervals.py
 │
 ├── README.md
 ├── requirements.txt
@@ -263,7 +294,14 @@ pip install -r requirements.txt
 python src/refresh_and_forecast.py
 ```
 
-5. Start the dashboard or the API using the commands above.
+5. Optionally re-run the backtest and rebuild the forecast ranges (the backtest writes `data/processed/backtest_results.csv`, which is not tracked in Git):
+
+```bash
+python src/backtest.py
+python src/make_intervals.py
+```
+
+6. Start the dashboard or the API using the commands above.
 
 The notebooks can be run in numerical order to reproduce the exploration and model development.
 
@@ -287,9 +325,9 @@ Predictions should not be used to label individuals or communities, justify disc
 
 ## Future Improvements
 
-- Backtest the six-month recursive forecasts and report their real error.
-- Add prediction intervals to the forecasts and dashboard.
-- Develop neighbourhood and crime-category-specific forecasting models.
+- Treat the most recent month as provisional (or forecast from the last complete month) and test whether this improves accuracy.
+- Re-run the backtest on a schedule so the forecast ranges stay current.
+- Develop crime-category-specific models and add neighbourhood-level features, to try to beat the trailing 12-month average by a wider margin.
 - Incorporate relevant demographic and socioeconomic indicators.
 - Explore geospatial analysis.
 
